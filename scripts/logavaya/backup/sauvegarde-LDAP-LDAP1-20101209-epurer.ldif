@@ -1,0 +1,3439 @@
+dn: o=VirtualExpo
+objectClass: organization
+objectClass: top
+o: VirtualExpo
+
+dn: cn=replicant,o=VirtualExpo
+objectClass: person
+objectClass: top
+cn: replicant
+sn: replica manager
+userPassword:: e01ENX1RUkJNQzNNeUdndWc2OHQ3TUVjZG5BPT0=
+
+dn: cn=replicants,o=VirtualExpo
+objectClass: groupOfNames
+objectClass: top
+cn: replicants
+member: cn=replicant,o=VirtualExpo
+member: uid=christophe.campuzan,ou=Direction,o=VirtualExpo
+member: uid=delphine.lara-martil,ou=Popfactory,o=VirtualExpo
+
+dn: cn=visions,o=VirtualExpo
+objectClass: groupOfNames
+objectClass: top
+cn: visions
+member: cn=replicant,o=VirtualExpo
+member: cn=pam,ou=Sysop,o=VirtualExpo
+
+dn: ou=Administration,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Administration
+
+dn: cn=administration,ou=Administration,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: administration
+gidNumber: 3000
+memberUid: sylvie.vincent
+memberUid: annabel.vicaire
+
+dn: cn=facture,ou=Administration,o=VirtualExpo
+objectClass: groupOfNames
+objectClass: top
+cn: facture
+member: uid=christophe.campuzan,ou=Direction,o=VirtualExpo
+member: uid=corentin.thiercelin,ou=Direction,o=VirtualExpo
+member: uid=delphine.lara-martil,ou=Popfactory,o=VirtualExpo
+member: uid=francois.ducret,ou=Direction,o=VirtualExpo
+member: uid=jean-francois.joly,ou=Popfactory,o=VirtualExpo
+member: uid=pascal.bancel,ou=Popfactory,o=VirtualExpo
+member: uid=olivier.pariselle,ou=Popfactory,o=VirtualExpo
+member: uid=sebastien.lechevretel,ou=Popfactory,o=VirtualExpo
+member: uid=sylvie.vincent,ou=Administration,o=VirtualExpo
+member: uid=vincent.gerard,ou=Direction,o=VirtualExpo
+member: uid=vincent.lemeltier,ou=Popfactory,o=VirtualExpo
+member: uid=cedric.dahlem,ou=Developpement,o=VirtualExpo
+member: uid=francois.farge,ou=Direction,o=VirtualExpo
+member: uid=christophe.caron,ou=Developpement,o=VirtualExpo
+member: uid=mickael.dehez,ou=Popfactory,o=VirtualExpo
+member: uid=kevin.villanueva,ou=Popfactory,o=VirtualExpo
+member: uid=thin.aung,ou=Popfactory,o=VirtualExpo
+member: uid=annabel.vicaire,ou=Administration,o=VirtualExpo
+member: uid=didier.segura,ou=Popfactory,o=VirtualExpo
+member: uid=betti.wu,ou=Popfactory,o=VirtualExpo
+member: uid=lilyjoy.regalado,ou=Popfactory,o=VirtualExpo
+member: uid=stephane.vado,ou=sysop,o=VirtualExpo
+member: uid=skyo.xin,ou=Popfactory,o=VirtualExpo
+member: uid=kc.goh,ou=Popfactory,o=VirtualExpo
+member: uid=abhishek.dujari,ou=Popfactory,o=VirtualExpo
+member: uid=daniel.neo,ou=Popfactory,o=VirtualExpo
+member: uid=irish.arong,ou=Popfactory,o=VirtualExpo
+member: uid=jean-baptiste.beurive,ou=Popfactory,o=VirtualExpo
+member: uid=kk.lee,ou=Popfactory,o=VirtualExpo
+member: cn=popfactory,ou=Popfactory,o=VirtualExpo
+member: uid=mokhtar.chougrani,ou=Popfactory,o=VirtualExpo
+member: uid=chivu.luong,ou=Popfactory,o=VirtualExpo
+member: uid=lusiana.lo,ou=Popfactory,o=VirtualExpo
+member: uid=nwe.ni,ou=Popfactory,o=VirtualExpo
+member: uid=vaibhav.malushte,ou=Popfactory,o=VirtualExpo
+member: uid=giovanni.petrache,ou=Popfactory,o=VirtualExpo
+
+dn: uid=sylvie.vincent,ou=Administration,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: sylvie.vincent
+displayName: sylvie.vincent
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: sylvie.vincent
+homeDirectory: /vol/vol_home/sylvie.vincent
+initials: SV
+loginShell: /sbin/nologin
+mail: sylvie.vincent@virtual-expo.com
+mail: sylvie.vincent@directindustry.com
+shadowLastChange: 14313
+shadowMax: 3650
+sn: sylvie.vincent
+uid: sylvie.vincent
+uidNumber: 3002
+userPassword:: e0NSWVBUfWgweUJRWURRbFByNlk=
+
+dn: ou=Direction,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Direction
+
+dn: cn=direction,ou=Direction,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: direction
+gidNumber: 9000
+memberUid: christophe.campuzan
+memberUid: corentin.thiercelin
+memberUid: francois.ducret
+memberUid: vincent.gerard
+memberUid: francois.farge
+memberUid: stephane.vado
+memberUid: dimitri.francois
+memberUid: sylvie.vincent
+memberUid: cedric.dahlem
+
+dn: uid=christophe.campuzan,ou=Direction,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: christophe.campuzan
+displayName: christophe.campuzan
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: christophe.campuzan
+homeDirectory: /vol/vol_home/christophe.campuzan
+initials: CC
+loginShell: /sbin/nologin
+mail: christophe.campuzan@virtual-expo.com
+mail: christophe.campuzan@directindustry.com
+shadowLastChange: 14313
+shadowMax: 3650
+sn: christophe.campuzan
+uid: christophe.campuzan
+uidNumber: 9001
+userPassword:: e0NSWVBUfWtHS2NGbnByUTBGeVE=
+
+dn: uid=corentin.thiercelin,ou=Direction,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: corentin.thiercelin
+displayName: corentin.thiercelin
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: corentin.thiercelin
+homeDirectory: /vol/vol_home/corentin.thiercelin
+initials: CT
+loginShell: /sbin/nologin
+mail: corentin.thiercelin@virtual-expo.com
+mail: corentin.thiercelin@directindustry.com
+shadowLastChange: 14308
+shadowMax: 3650
+sn: corentin.thiercelin
+uid: corentin.thiercelin
+uidNumber: 9002
+userPassword:: e0NSWVBUfXJ4bXlka29PMzBvcjI=
+
+dn: uid=francois.ducret,ou=Direction,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: francois.ducret
+displayName: francois.ducret
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: francois.ducret
+homeDirectory: /vol/vol_home/francois.ducret
+initials: FD
+loginShell: /sbin/nologin
+mail: francois.ducret@virtual-expo.com
+mail: francois.ducret@directindustry.com
+shadowLastChange: 14315
+shadowMax: 3650
+sn: francois.ducret
+uid: francois.ducret
+uidNumber: 9003
+userPassword:: e0NSWVBUfVVxY25mMGJQNUZtb0k=
+
+dn: uid=vincent.gerard,ou=Direction,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: vincent.gerard
+displayName: vincent.gerard
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: vincent.gerard
+homeDirectory: /vol/vol_home/vincent.gerard
+initials: VG
+loginShell: /sbin/nologin
+mail: vincent.gerard@virtual-expo.com
+mail: vincent.gerard@directindustry.com
+shadowLastChange: 14319
+shadowMax: 3650
+sn: vincent.gerard
+uid: vincent.gerard
+uidNumber: 9004
+userPassword:: e0NSWVBUfWcxbVJjWmxxbU1OTlk=
+
+dn: ou=Popfactory,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Popfactory
+
+dn: cn=popfactory,ou=Popfactory,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: popfactory
+gidNumber: 2000
+memberUid: delphine.lara-martil
+memberUid: jean-francois.joly
+memberUid: olivier.pariselle
+memberUid: vincent.lemeltier
+memberUid: sebastien.lechevretel
+memberUid: frederic.laudet
+memberUid: pascal.bancel
+memberUid: didier.segura
+memberUid: christophe.caron
+memberUid: samir.chtioui
+memberUid: mickael.dehez
+memberUid: kevin.villanueva
+memberUid: certiliance
+memberUid: betti.wu
+memberUid: lilyjoy.regalado
+memberUid: skyo.xin
+memberUid: nicolas.gilles
+memberUid: abhishek.dujar
+memberUid: daniel.neo
+memberUid: jean-baptiste.beurive
+memberUid: gilles.ronsin
+memberUid: giovanni.petrache
+memberUid: richard.song
+memberUid: kk.lee
+memberUid: margaret.choo
+memberUid: mokhtar.chougrani
+memberUid: chivu.luong
+memberUid: lusiana.lo
+memberUid: nwe.ni
+memberUid: vaibhav.malushte
+
+dn: uid=delphine.lara-martil,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Delphine LARA-MARTIL
+displayName: Delphine LARA-MARTIL
+gidNumber: 100
+givenName: Delphine
+homeDirectory: /home/dirind
+initials: DLM
+loginShell: /bin/bash
+mail: delphine.lara-martil@directindustry.com
+mail: delphine.lara-martil@popfactory.fr
+sn: LARA-MARTIL
+uid: delphine.lara-martil
+uidNumber: 2004
+userPassword:: e0NSWVBUfTlhd21ZYjF1LktrUlk=
+
+dn: uid=frederic.laudet,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+cn: Frederic LAUDET
+displayName: Frederic LAUDET
+gidNumber: 100
+givenName: Frederic
+homeDirectory: /home/dirind
+initials: FL
+loginShell: /sbin/nologin
+mail: frederic.laudet@pop-development.com
+sn: FL
+uid: frederic.laudet
+uidNumber: 2012
+userPassword:: e0NSWVBUfWFrbW5CcVZkLzlVejY=
+
+dn: uid=jean-francois.joly,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Jean-Francois JOLY
+displayName: Jean-Francois JOLY
+gidNumber: 100
+givenName: Jean-Francois
+homeDirectory: /home/dirind
+initials: JFJ
+loginShell: /bin/zsh
+mail: deva@directindustry.com
+mail: jean-francois.joly@directindustry.com
+sn: JOLY
+uid: jean-francois.joly
+uidNumber: 2007
+userPassword:: e0NSWVBUfXhDZm13WnB3RTNuMHc=
+
+dn: uid=chivu.luong,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Chivu LUONG
+displayName: Chivu LUONG
+gidNumber: 100
+givenName: Chivu
+homeDirectory: /home/dirind
+initials: CL
+loginShell: /bin/bash
+mail: devu@directindustry.com
+mail: chivu.luong@directindustry.com
+sn: LUONG
+uid: chivu.luong
+uidNumber: 2005
+userPassword:: e0NSWVBUfU1haU1FUEdvYnJ6MUU=
+
+dn: uid=olivier.pariselle,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Olivier PARISELLE
+displayName: Olivier PARISELLE
+gidNumber: 100
+givenName: Olivier
+homeDirectory: /home/dirind
+initials: OP
+loginShell: /bin/bash
+mail: olivier.pariselle@directindustry.com
+mail: olivier.pariselle@popfactory.fr
+sn: PARISELLE
+uid: olivier.pariselle
+uidNumber: 2009
+userPassword:: e0NSWVBUfUg2bDJTeWFpOEtGaUk=
+
+dn: uid=pascal.bancel,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Pascal BANCEL
+displayName: Pascal BANCEL
+gidNumber: 100
+givenName: Pascal
+homeDirectory: /home/dirind
+initials: PB
+loginShell: /bin/bash
+mail: pascal.bancel@directindustry.com
+mail: devf@directindustry.com
+sn: BANCEL
+uid: pascal.bancel
+uidNumber: 2011
+userPassword:: e0NSWVBUfTZPRXR5Zno0aDNGcU0=
+
+dn: uid=sebastien.lechevretel,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Sebastien LECHEVRETEL
+displayName: Sebastien LECHEVRETEL
+gidNumber: 100
+givenName: Sebastien
+homeDirectory: /home/dirind
+initials: SL
+loginShell: /bin/bash
+mail: sebastien.lechevretel@directindustry.com
+mail: devl@directindustry.com
+sn: LECHEVRETEL
+uid: sebastien.lechevretel
+uidNumber: 2010
+userPassword:: e0NSWVBUfThwM2hzb0FGZ1c2aEU=
+
+dn: uid=vincent.lemeltier,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Vincent LEMELTIER
+displayName: Vincent LEMELTIER
+gidNumber: 100
+givenName: Vincent
+homeDirectory: /home/dirind
+initials: VL
+loginShell: /bin/bash
+mail: vincent.lemeltier@directindustry.com
+mail: devj@directindustry.com
+sn: LEMELTIER
+uid: vincent.lemeltier
+uidNumber: 2003
+userPassword:: e0NSWVBUfU1temdiOGxtSzJjSGc=
+
+dn: ou=Stage,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Stage
+
+dn: cn=stage,ou=Stage,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: stage
+gidNumber: 7000
+memberUid: dan.mu
+memberUid: jezabel.baudo
+memberUid: sandra.ducassou
+memberUid: lylia.ait-kaci
+
+dn: uid=dan.mu,ou=Stage,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+cn: Dan MU
+displayName: Dan MU
+employeeType: stage
+gidNumber: 100
+givenName: Dan
+homeDirectory: /home/dan.mu
+initials: DM
+mail: dan.mu@virtual-expo.com
+mail: dan.mu@directindustry.com
+sn: MU
+uid: dan.mu
+uidNumber: 7003
+userPassword:: e0NSWVBUfVR6QkUvS29mQm5hOS4=
+
+dn: uid=jezabel.baudo,ou=Stage,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+cn: Jezabel BAUDO
+displayName: Jezabel BAUDO
+employeeType: stage
+gidNumber: 100
+givenName: Jezabel
+homeDirectory: /home/jezabel.baudo
+initials: JB
+mail: jezabel.baudo@virtual-expo.com
+mail: jezabel.baudo@archiexpo.com
+sn: BAUDO
+uid: jezabel.baudo
+uidNumber: 7013
+userPassword:: e0NSWVBUfXNTaFZDdWYxS3VQczY=
+
+dn: uid=lylia.ait-kaci,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: lylia.ait-kaci
+displayName: lylia.ait-kaci
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: lylia.ait-kaci
+homeDirectory: /vol/vol_home/lylia.ait-kaci
+initials: LAK
+loginShell: /sbin/nologin
+mail: lylia.ait-kaci@virtual-expo.com
+mail: lylia.ait-kaci@directindustry.com
+shadowLastChange: 14378
+shadowMax: 3650
+sn: lylia.ait-kaci
+uid: lylia.ait-kaci
+uidNumber: 7028
+userPassword:: e0NSWVBUfU9aeFdtak5UQ0pUeDY=
+
+dn: ou=Sysop,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: sysop
+
+dn: cn=apache,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: apache
+gidNumber: 81
+memberUid: cedric.dahlem
+memberUid: delphine.lara-martil
+memberUid: dirind
+memberUid: jean-francois.joly
+memberUid: mathieu.austruy
+memberUid: olivier.pariselle
+memberUid: sebastien.lechevretel
+memberUid: vincent.lemeltier
+memberUid: virexp
+memberUid: pascal.bancel
+memberUid: didier.segura
+memberUid: christophe.caron
+memberUid: samir.chtioui
+memberUid: mickael.dehez
+memberUid: kevin.villanueva
+memberUid: thin.aung
+memberUid: stephane.vado
+memberUid: skyo.xin
+memberUid: giovanni.petrache
+memberUid: abhishek.dujari
+memberUid: betti.wu
+memberUid: daniel.neo
+memberUid: gilles.ronsin
+memberUid: irish.arong
+memberUid: jean-baptiste.beurive
+memberUid: kc.goh
+memberUid: kk.lee
+memberUid: lilyjoy.regalado
+memberUid: richard.song
+memberUid: alexandre.tiperez
+memberUid: nwe.ni
+memberUid: lusiana.lo
+
+dn: cn=pam,ou=Sysop,o=VirtualExpo
+objectClass: person
+objectClass: top
+cn: pam
+sn: Authentification manager
+userPassword:: e01ENX1rb0UweU56eHROZmM2OHhYNVNtM0t3PT0=
+
+dn: cn=supervisors,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: supervisors
+gidNumber: 10
+memberUid: delphine.lara-martil
+memberUid: olivier.pariselle
+memberUid: root
+memberUid: vincent.lemeltier
+memberUid: didier.segura
+memberUid: stephane.vado
+memberUid: christophe.caron
+memberUid: benoit.timoz
+memberUid: fabien.roffet
+memberUid: mathieu.austruy
+memberUid: jean-francois.joly
+memberUid: sebastien.lechevretel
+memberUid: gilles.ronsin
+memberUid: mokhtar.chougrani
+memberUid: nicolas.fontaine
+memberUid: alexandre.tiperez
+
+dn: cn=sysop,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: sysop
+gidNumber: 10000
+memberUid: cedric.dahlem
+memberUid: stephane.vado
+memberUid: benoit.timoz
+memberUid: fabien.roffet
+memberUid: nicolas.fontaine
+memberUid: alexandre.tiperez
+memberUid: didier.segura
+
+dn: uid=root,ou=sysop,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: root
+displayName: root
+gidNumber: 0
+givenName: root
+homeDirectory: /root
+initials: root
+loginShell: /bin/zsh
+mail: sysop@virtual-expo.com
+sn: root
+uid: root
+uidNumber: 0
+userPassword:: e0NSWVBUfWlWbTJDZnpyd2tOQjI=
+
+dn: uid=uploadve,ou=Sysop,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: uploadve
+displayName: uploadve
+gidNumber: 100
+givenName: uploadve
+homeDirectory: /home/dirind/www/uploaddi
+initials: VE
+loginShell: /sbin/nologin
+sn: uploadve
+uid: uploadve
+uidNumber: 1001
+userPassword:: e0NSWVBUfUZVN3dSLjhEVjluc3c=
+
+dn: uid=virexp,ou=Sysop,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: virexp
+displayName: virexp
+gidNumber: 100
+givenName: virexp
+homeDirectory: /home/dirind
+initials: VE
+loginShell: /sbin/nologin
+sn: virexp
+uid: virexp
+uidNumber: 1000
+userPassword:: e0NSWVBUfUNYaTFYMVZpQTRuNG8=
+
+dn: ou=Marketing,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Marketing
+
+dn: cn=communication,ou=Marketing,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: communication
+gidNumber: 5000
+memberUid: nathalie.lomonaco
+memberUid: eva.de-braal
+memberUid: sandra.ducassou
+memberUid: viktoria.kanto
+
+dn: uid=eva.de-braal,ou=Marketing,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: eva.de-braal
+displayName: eva.de-braal
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: eva.de-braal
+homeDirectory: /vol/vol_home/eva.de-braal
+initials: EDB
+loginShell: /sbin/nologin
+mail: eva.de-braal@virtual-expo.com
+mail: eva.de-braal@directindustry.com
+shadowLastChange: 14355
+shadowMax: 3650
+sn: eva.de-braal
+uid: eva.de-braal
+uidNumber: 5002
+userPassword:: e0NSWVBUfW1VU3FRemRpOC4yRS4=
+
+dn: uid=nathalie.lomonaco,ou=Marketing,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: nathalie.lomonaco
+displayName: nathalie.lomonaco
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: nathalie.lomonaco
+homeDirectory: /vol/vol_home/nathalie.lomonaco
+initials: NL
+loginShell: /sbin/nologin
+mail: nathalie.lomonaco@virtual-expo.com
+mail: nathalie.lomonaco@directindustry.com
+shadowLastChange: 14355
+shadowMax: 3650
+sn: nathalie.lomonaco
+uid: nathalie.lomonaco
+uidNumber: 5001
+userPassword:: e0NSWVBUfTBXeGlBdFkuVWlrY00=
+
+dn: uid=francois.farge,ou=Direction,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: francois.farge
+displayName: francois.farge
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: francois.farge
+homeDirectory: /vol/vol_home/francois.farge
+initials: FF
+loginShell: /sbin/nologin
+mail: francois.farge@virtual-expo.com
+mail: francois.farge@directindustry.com
+shadowLastChange: 14315
+shadowMax: 3650
+sn: francois.farge
+uid: francois.farge
+uidNumber: 9005
+userPassword:: e0NSWVBUfWFTd3FhTkxrb2pZa2c=
+
+
+dn: ou=Contenu,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Contenu
+
+dn: cn=contenu,ou=Contenu,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: contenu
+gidNumber: 6000
+memberUid: alain.cruz
+memberUid: sylvain.triquet
+memberUid: caroline.rollin
+memberUid: christiane.bourgue
+memberUid: etienne.piccio
+memberUid: jason.fonseca
+memberUid: marta.stalla
+memberUid: stefano.braghini
+memberUid: stephen.raggatt
+memberUid: vincent.vilarrasa
+memberUid: yannick.choplin
+memberUid: hicham.dhouibi
+memberUid: cesare.migliaccio
+memberUid: conor.fitzgerald
+memberUid: yann.rocherieux
+memberUid: angelika.seidl
+memberUid: ciro.coppola
+memberUid: lylia.ait-kaci
+memberUid: alessia.buonvino
+memberUid: pascal.braud
+memberUid: yermeth.garrido
+memberUid: gauthier.dubos
+memberUid: giulia.zero
+
+dn: uid=alain.cruz,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: alain.cruz
+displayName: alain.cruz
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: alain.cruz
+homeDirectory: /vol/vol_home/alain.cruz
+initials: AC
+loginShell: /sbin/nologin
+mail: alain.cruz@virtual-expo.com
+mail: alain.cruz@directindustry.com
+shadowLastChange: 14344
+shadowMax: 3650
+sn: alain.cruz
+uid: alain.cruz
+uidNumber: 6005
+userPassword:: e0NSWVBUfTduZE8yVGNlQ2lCTWc=
+
+dn: uid=caroline.rollin,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: caroline.rollin
+displayName: caroline.rollin
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: caroline.rollin
+homeDirectory: /vol/vol_home/caroline.rollin
+initials: SR
+loginShell: /sbin/nologin
+mail: caroline.rollin@virtual-expo.com
+mail: caroline.rollin@directindustry.com
+shadowLastChange: 14406
+shadowMax: 3650
+sn: caroline.rollin
+uid: caroline.rollin
+uidNumber: 6002
+userPassword:: e0NSWVBUfTUvVHVpd00wQUZ3em8=
+
+dn: uid=christiane.bourgue,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: christiane.bourgue
+displayName: christiane.bourgue
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: christiane.bourgue
+homeDirectory: /vol/vol_home/christiane.bourgue
+initials: AC
+loginShell: /sbin/nologin
+mail: christiane.bourgue@virtual-expo.com
+mail: christiane.bourgue@directindustry.com
+shadowLastChange: 14382
+shadowMax: 3650
+sn: christiane.bourgue
+uid: christiane.bourgue
+uidNumber: 6006
+userPassword:: e0NSWVBUfXpNNS5jbG95ZXIxSmc=
+
+dn: uid=conor.fitzgerald,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: conor.fitzgerald
+displayName: conor.fitzgerald
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: conor.fitzgerald
+homeDirectory: /vol/vol_home/conor.fitzgerald
+initials: CF
+loginShell: /sbin/nologin
+mail: conor.fitzgerald@virtual-expo.com
+mail: conor.fitzgerald@directindustry.com
+shadowLastChange: 14381
+shadowMax: 3650
+sn: conor.fitzgerald
+uid: conor.fitzgerald
+uidNumber: 6014
+userPassword:: e0NSWVBUfXRVQVJ5L1djQmk4WGc=
+
+dn: uid=etienne.piccio,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: etienne.piccio
+displayName: etienne.piccio
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: etienne.piccio
+homeDirectory: /vol/vol_home/etienne.piccio
+initials: EP
+loginShell: /sbin/nologin
+mail: etienne.piccio@virtual-expo.com
+mail: etienne.piccio@directindustry.com
+shadowLastChange: 14350
+shadowMax: 3650
+sn: etienne.piccio
+uid: etienne.piccio
+uidNumber: 6007
+userPassword:: e0NSWVBUfXpUYmppc2xScWpKb0U=
+
+dn: uid=hicham.dhouibi,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: hicham.dhouibi
+displayName: hicham.dhouibi
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: hicham.dhouibi
+homeDirectory: /vol/vol_home/hicham.dhouibi
+initials: HD
+loginShell: /sbin/nologin
+mail: hicham.dhouibi@virtual-expo.com
+mail: hicham.dhouibi@directindustry.com
+shadowLastChange: 14377
+shadowMax: 3650
+sn: hicham.dhouibi
+uid: hicham.dhouibi
+uidNumber: 6012
+userPassword:: e0NSWVBUfU9MY1Q5U2hqLkZBZlU=
+
+dn: uid=jason.fonseca,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: jason.fonseca
+displayName: jason.fonseca
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: jason.fonseca
+homeDirectory: /vol/vol_home/jason.fonseca
+initials: JF
+loginShell: /sbin/nologin
+mail: jason.fonseca@virtual-expo.com
+mail: jason.fonseca@directindustry.com
+shadowLastChange: 14371
+shadowMax: 3650
+sn: jason.fonseca
+uid: jason.fonseca
+uidNumber: 6004
+userPassword:: e0NSWVBUfUJyZ1UzY242aDhEbGM=
+
+dn: uid=marta.stalla,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: marta.stalla
+displayName: marta.stalla
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: marta.stalla
+homeDirectory: /vol/vol_home/marta.stalla
+initials: MS
+loginShell: /sbin/nologin
+mail: marta.stalla@virtual-expo.com
+mail: marta.stalla@directindustry.com
+shadowLastChange: 14371
+shadowMax: 3650
+sn: marta.stalla
+uid: marta.stalla
+uidNumber: 6009
+userPassword:: e0NSWVBUfVhSZFlvdDFlWi93OHM=
+
+dn: uid=stefano.braghini,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: stefano.braghini
+displayName: stefano.braghini
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: stefano.braghini
+homeDirectory: /vol/vol_home/stefano.braghini
+initials: SB
+loginShell: /sbin/nologin
+mail: stefano.braghini@virtual-expo.com
+mail: stefano.braghini@directindustry.com
+shadowLastChange: 14386
+shadowMax: 3650
+sn: stefano.braghini
+uid: stefano.braghini
+uidNumber: 6008
+userPassword:: e0NSWVBUfVpTZ1lQSkhzbGxjODY=
+
+dn: uid=stephen.raggatt,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: stephen.raggatt
+displayName: stephen.raggatt
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: stephen.raggatt
+homeDirectory: /vol/vol_home/stephen.raggatt
+initials: SR
+loginShell: /sbin/nologin
+mail: stephen.raggatt@virtual-expo.com
+mail: stephen.raggatt@directindustry.com
+shadowLastChange: 14389
+shadowMax: 3650
+sn: stephen.raggatt
+uid: stephen.raggatt
+uidNumber: 6001
+userPassword:: e0NSWVBUfU1ONU9GeFE5U3A5Tms=
+
+dn: uid=vincent.vilarrasa,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: vincent.vilarrasa
+displayName: vincent.vilarrasa
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: vincent.vilarrasa
+homeDirectory: /vol/vol_home/vincent.vilarrasa
+initials: VV
+loginShell: /sbin/nologin
+mail: vincent.vilarrasa@virtual-expo.com
+mail: vincent.vilarrasa@directindustry.com
+shadowLastChange: 14381
+shadowMax: 3650
+sn: vincent.vilarrasa
+uid: vincent.vilarrasa
+uidNumber: 6011
+userPassword:: e0NSWVBUfXZ2L0hMY0JFOE5tMFU=
+
+dn: uid=yannick.choplin,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: yannick.choplin
+displayName: yannick.choplin
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: yannick.choplin
+homeDirectory: /vol/vol_home/yannick.choplin
+initials: MS
+loginShell: /sbin/nologin
+mail: yannick.choplin@virtual-expo.com
+mail: yannick.choplin@directindustry.com
+shadowLastChange: 14386
+shadowMax: 3650
+sn: yannick.choplin
+uid: yannick.choplin
+uidNumber: 6010
+userPassword:: e0NSWVBUfTBoM2kyM2FRdTJPLzY=
+
+dn: uid=yann.rocherieux,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: yann.rocherieux
+displayName: yann.rocherieux
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: yann.rocherieux
+homeDirectory: /vol/vol_home/yann.rocherieux
+loginShell: /sbin/nologin
+shadowLastChange: 14327
+shadowMax: 3650
+sn: yann.rocherieux
+uid: yann.rocherieux
+uidNumber: 6015
+userPassword:: e0NSWVBUfXFoRVlQb2pVUzcuakk=
+
+dn: uid=ciro.coppola,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: ciro.coppola
+displayName: ciro.coppola
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: ciro.coppola
+homeDirectory: /vol/vol_home/ciro.coppola
+loginShell: /sbin/nologin
+shadowLastChange: 14335
+shadowMax: 3650
+sn: ciro.coppola
+uid: ciro.coppola
+uidNumber: 6017
+userPassword:: e01ENX1OYTZkcFVFU2pHR1JWTnlkTEF0VUxRPT0=
+
+dn: ou=Developpement,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Developpement
+
+dn: cn=developpement,ou=Developpement,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: developpement
+gidNumber: 8000
+memberUid: cedric.dahlem
+memberUid: christophe.caron
+memberUid: samir.chtioui
+
+dn: uid=christophe.caron,ou=Developpement,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: christophe.caron
+displayName: christophe.caron
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: christophe.caron
+homeDirectory: /home/dirind
+loginShell: /bin/zsh
+mail: christophe.caron@virtual-expo.com
+mail: christophe.caron@directindustry.com
+shadowLastChange: 14340
+shadowMax: 3650
+sn: christophe.caron
+uid: christophe.caron
+uidNumber: 8002
+userPassword:: e0NSWVBUfWJQSGw1NENRS0Q5SWc=
+
+dn: uid=didier.segura,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Didier SEGURA
+displayName: Didier SEGURA
+gidNumber: 100
+givenName: Didier
+homeDirectory: /home/didier.segura
+initials: DS
+loginShell: /bin/zsh
+mail: didier.segura@virtual-expo.com
+mail: didier.segura@directindustry.com
+sn: SEGURA
+uid: didier.segura
+uidNumber: 2014
+userPassword:: e0NSWVBUfWVRdnVKbExGSUIxSXc=
+
+dn: uid=samir.chtioui,ou=Developpement,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: samir.chtioui
+displayName: samir.chtioui
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: samir.chtioui
+homeDirectory: /home/dirind
+loginShell: /sbin/nologin
+shadowLastChange: 14348
+shadowMax: 3650
+sn: samir.chtioui
+uid: samir.chtioui
+uidNumber: 8003
+userPassword:: e0NSWVBUfVBreVI3NFg1N0hOa0U=
+
+dn: cn=users,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: users
+gidNumber: 100
+memberUid: christophe.caron
+memberUid: cedric.dahlem
+memberUid: samir.chtioui
+
+dn: uid=sandra.ducassou,ou=Marketing,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: sandra.ducassou
+displayName: sandra.ducassou
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: sandra.ducassou
+homeDirectory: /vol/vol_home/sandra.ducassou
+loginShell: /sbin/nologin
+shadowLastChange: 14355
+shadowMax: 3650
+sn: sandra.ducassou
+uid: sandra.ducassou
+uidNumber: 7008
+userPassword:: e0NSWVBUfVNSWVR5dmlDaDlhRTY=
+
+dn: uid=mickael.dehez,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Mickael DEHEZ
+displayName: Mickael DEHEZ
+gidNumber: 100
+givenName: Mickael
+homeDirectory: /home/dirind
+initials: MD
+loginShell: /bin/bash
+mail: mickael.dehez@directindustry.com
+mail: devp@directindustry.com
+sn: DEHEZ
+uid: mickael.dehez
+uidNumber: 2018
+userPassword:: e0NSWVBUfUkzcGRaUEV2bk9md2s=
+
+dn: uid=irish.arong,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Irish ARONG
+displayName: Irish ARONG
+gidNumber: 100
+givenName: Irish
+homeDirectory: /home/dirind
+initials: IA
+loginShell: /bin/zsh
+mail: devq@directindustry.com
+mail: irish.arong@directindustry.com
+sn: ARONG
+uid: irish.arong
+uidNumber: 2019
+userPassword:: e0NSWVBUfUlxR0dCdVU1N3hwdTI=
+
+dn: uid=kevin.villanueva,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Kevin VILLANUEVA
+displayName: Kevin VILLANUEVA
+gidNumber: 100
+givenName: Kevin
+homeDirectory: /home/dirind
+initials: KV
+loginShell: /bin/bash
+mail: kevin.villanueva@directindustry.com
+mail: devr@directindustry.com
+sn: VILLANUEVA
+uid: kevin.villanueva
+uidNumber: 2020
+userPassword:: e0NSWVBUfUxuNjRqMDZxU0t3dU0=
+
+dn: uid=angelika.seidl,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: angelika.seidl
+displayName: angelika.seidl
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: angelika.seidl
+homeDirectory: /vol/vol_home/angelika.seidl
+loginShell: /sbin/nologin
+shadowLastChange: 14369
+shadowMax: 3650
+sn: angelika.seidl
+uid: angelika.seidl
+uidNumber: 6016
+userPassword:: e0NSWVBUfUdkMzkxZVJRL0NWUmM=
+
+dn: uid=annabel.vicaire,ou=Administration,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: annabel.vicaire
+displayName: annabel.vicaire
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: annabel.vicaire
+homeDirectory: /vol/vol_home/annabel.vicaire
+loginShell: /sbin/nologin
+shadowLastChange: 14370
+shadowMax: 3650
+sn: annabel.vicaire
+uid: annabel.vicaire
+uidNumber: 3003
+userPassword:: e0NSWVBUfXM0aDRLd093TmxOcVU=
+
+dn: uid=cesare.migliaccio,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: cesare.migliaccio
+displayName: cesare.migliaccio
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: cesare.migliaccio
+homeDirectory: /vol/vol_home/cesare.migliaccio
+loginShell: /sbin/nologin
+shadowLastChange: 14370
+shadowMax: 3650
+sn: cesare.migliaccio
+uid: cesare.migliaccio
+uidNumber: 6013
+userPassword:: e0NSWVBUfXNuWi9JUk51SHlEcEE=
+
+dn: uid=betti.wu,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Betti WU
+displayName: Betti WU
+gidNumber: 100
+givenName: Betti
+homeDirectory: /home/dirind
+initials: BW
+loginShell: /bin/bash
+mail: devs@directindustry.com
+mail: betti.wu@directindustry.com
+sn: WU
+uid: betti.wu
+uidNumber: 2021
+userPassword:: e0NSWVBUfWkvQnQubEtGQW01RS4=
+
+dn: uid=michele.contrucci,ou=Administration,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: michele.contrucci
+displayName: michele.contrucci
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: michele.contrucci
+homeDirectory: /vol/vol_home/michele.contrucci
+loginShell: /sbin/nologin
+shadowLastChange: 14406
+shadowMax: 3650
+sn: michele.contrucci
+uid: michele.contrucci
+uidNumber: 3004
+userPassword:: e0NSWVBUfWs3MXQyLnlmYVBNS2s=
+
+dn: uid=stephane.vado,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: stephane.vado
+displayName: stephane.vado
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: stephane.vado
+homeDirectory: /vol/vol_home/stephane.vado
+loginShell: /bin/zsh
+mail: stephane.vado@virtual-expo.com
+shadowLastChange: 14410
+shadowMax: 3650
+sn: stephane.vado
+uid: stephane.vado
+uidNumber: 10004
+userPassword:: e0NSWVBUfVVwaThMUkhmalB5RWs=
+
+dn: uid=cedric.dahlem,ou=Developpement,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: cedric.dahlem
+displayName: cedric.dahlem
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: cedric.dahlem
+homeDirectory: /home/dirind
+loginShell: /bin/zsh
+mail: cedric.dahlem@directindustry.com
+shadowLastChange: 14314
+shadowMax: 3650
+sn: cedric.dahlem
+uid: cedric.dahlem
+uidNumber: 8001
+userPassword:: e0NSWVBUfUdMRDJ4aUtXS0ZZQjY=
+
+dn: uid=lilyjoy.regalado,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Lilyjoy REGALADO
+displayName: Lilyjoy REGALADO
+gidNumber: 100
+givenName: lilyjoy
+homeDirectory: /home/dirind
+initials: LR
+loginShell: /bin/bash
+mail: devt@directindustry.com
+mail: lilyjoy.regalado@directindustry.com
+sn: REGALADO
+uid: lilyjoy.regalado
+uidNumber: 2022
+userPassword:: e0NSWVBUfWJnaUtQclBzT1kxRXc=
+
+dn: cn=intranet,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: intranet
+gidNumber: 11000
+memberUid: christophe.campuzan
+memberUid: corentin.thiercelin
+memberUid: francois.ducret
+memberUid: vincent.gerard
+memberUid: francois.farge
+memberUid: stephane.vado
+memberUid: annabel.vicaire
+memberUid: sylvie.vincent
+memberUid: christophe.caron
+memberUid: cedric.dahlem
+memberUid: dimitri.francois
+memberUid: benoit.timoz
+memberUid: jason.fonseca
+memberUid: stephen.raggatt
+memberUid: etienne.piccio
+memberUid: nicolas.fontaine
+memberUid: alexandre.tiperez
+
+dn: uid=alessia.buonvino,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: alessia.buonvino
+displayName: alessia.buonvino
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: alessia.buonvino
+homeDirectory: /vol/vol_home/alessia.buonvino
+loginShell: /sbin/nologin
+shadowLastChange: 14445
+shadowMax: 3650
+sn: alessia.buonvino
+uid: alessia.buonvino
+uidNumber: 6018
+userPassword:: e0NSWVBUfVFFdm1pcDQ4YTl4aDY=
+
+dn: ou=Commercial,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Commercial
+
+dn: uid=andra.anizan,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: andra.anizan
+displayName: andra.anizan
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: andra.anizan
+homeDirectory: /vol/vol_home/andra.anizan
+initials: AA
+loginShell: /sbin/nologin
+mail: andra.anizan@virtual-expo.com
+mail: andra.anizan@directindustry.com
+shadowLastChange: 14375
+shadowMax: 3650
+sn: andra.anizan
+uid: andra.anizan
+uidNumber: 4009
+userPassword:: e0NSWVBUfXZUZ2FybnhSbklVZGM=
+
+dn: uid=antonio.esposito,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: antonio.esposito
+displayName: antonio.esposito
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: antonio.esposito
+homeDirectory: /vol/vol_home/antonio.esposito
+initials: AE
+loginShell: /sbin/nologin
+mail: antonio.esposito@virtual-expo.com
+mail: antonio.esposito@directindustry.com
+shadowLastChange: 14375
+shadowMax: 3650
+sn: antonio.esposito
+uid: antonio.esposito
+uidNumber: 4014
+userPassword:: e0NSWVBUfURiMFRFZ285YS42TS4=
+
+dn: uid=cassio.de-figueiredo,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: cassio.de-figueiredo
+displayName: cassio.de-figueiredo
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: cassio.de-figueiredo
+homeDirectory: /vol/vol_home/cassio.de-figueiredo
+initials: CDF
+loginShell: /sbin/nologin
+mail: cassio.de-figueiredo@virtual-expo.com
+mail: cassio.de-figueiredo@directindustry.com
+shadowLastChange: 14361
+shadowMax: 3650
+sn: cassio.de-figueiredo
+uid: cassio.de-figueiredo
+uidNumber: 4016
+userPassword:: e0NSWVBUfWdIR3VJT0VNWGdjcGM=
+
+dn: uid=claire.wilson,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: claire.wilson
+displayName: claire.wilson
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: claire.wilson
+homeDirectory: /vol/vol_home/claire.wilson
+initials: CW
+loginShell: /sbin/nologin
+mail: claire.wilson@virtual-expo.com
+mail: claire.wilson@directindustry.com
+shadowLastChange: 14350
+shadowMax: 3650
+sn: claire.wilson
+uid: claire.wilson
+uidNumber: 4007
+userPassword:: e0NSWVBUfXNtdjhYclNhbkJFUHc=
+
+dn: uid=dante.swift,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: dante.swift
+displayName: dante.swift
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: dante.swift
+homeDirectory: /vol/vol_home/dante.swift
+initials: DS
+loginShell: /sbin/nologin
+mail: dante.swift@virtual-expo.com
+mail: dante.swift@directindustry.com
+shadowLastChange: 14404
+shadowMax: 3650
+sn: dante.swift
+uid: dante.swift
+uidNumber: 4004
+userPassword:: e0NSWVBUfTFTdWtOZzBnYVB5WkU=
+
+dn: uid=david.grand,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: david.grand
+displayName: david.grand
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: david.grand
+homeDirectory: /vol/vol_home/david.grand
+initials: DG
+loginShell: /sbin/nologin
+mail: david.grand@virtual-expo.com
+mail: david.grand@directindustry.com
+shadowLastChange: 14378
+shadowMax: 3650
+sn: david.grand
+uid: david.grand
+uidNumber: 4019
+userPassword:: e0NSWVBUfXF5RHh1UU02aklrVEU=
+
+dn: uid=dirk.winkler,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: dirk.winkler
+displayName: dirk.winkler
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: dirk.winkler
+homeDirectory: /vol/vol_home/dirk.winkler
+initials: DW
+loginShell: /sbin/nologin
+mail: dirk.winkler@virtual-expo.com
+mail: dirk.winkler@directindustry.com
+shadowLastChange: 14382
+shadowMax: 3650
+sn: dirk.winkler
+uid: dirk.winkler
+uidNumber: 4010
+userPassword:: e0NSWVBUfU1qa1NqL0FwR2FMVlk=
+
+dn: uid=emilio.migliarese-caputi,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: emilio.migliarese-caputi
+displayName: emilio.migliarese-caputi
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: emilio.migliarese-caputi
+homeDirectory: /vol/vol_home/emilio.migliarese-caputi
+initials: EMC
+loginShell: /sbin/nologin
+mail: emilio.migliarese-caputi@virtual-expo.com
+mail: emilio.migliarese-caputi@directindustry.com
+shadowLastChange: 14404
+shadowMax: 3650
+sn: emilio.migliarese-caputi
+uid: emilio.migliarese-caputi
+uidNumber: 4008
+userPassword:: e0NSWVBUfXhPTi5nODBnc3NJQ0U=
+
+dn: uid=fabienne.monthuy,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: fabienne.monthuy
+displayName: fabienne.monthuy
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: fabienne.monthuy
+homeDirectory: /vol/vol_home/fabienne.monthuy
+initials: FM
+loginShell: /sbin/nologin
+mail: fabienne.monthuy@virtual-expo.com
+mail: fabienne.monthuy@directindustry.com
+shadowLastChange: 14382
+shadowMax: 3650
+sn: fabienne.monthuy
+uid: fabienne.monthuy
+uidNumber: 4006
+userPassword:: e0NSWVBUfXRtQkZMQW03d2drcHc=
+
+dn: uid=georgina.cintas,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: georgina.cintas
+displayName: georgina.cintas
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: georgina.cintas
+homeDirectory: /vol/vol_home/georgina.cintas
+initials: GC
+loginShell: /sbin/nologin
+mail: georgina.cintas@virtual-expo.com
+mail: georgina.cintas@directindustry.com
+shadowLastChange: 14381
+shadowMax: 3650
+sn: georgina.cintas
+uid: georgina.cintas
+uidNumber: 4001
+userPassword:: e0NSWVBUfTlrVUR1OGFIWm0zNHM=
+
+dn: uid=jean.casini,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: jean.casini
+displayName: jean.casini
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: jean.casini
+homeDirectory: /vol/vol_home/jean.casini
+initials: JC
+loginShell: /sbin/nologin
+mail: jean.casini@virtual-expo.com
+mail: jean.casini@directindustry.com
+shadowLastChange: 14375
+shadowMax: 3650
+sn: jean.casini
+uid: jean.casini
+uidNumber: 4021
+userPassword:: e0NSWVBUfW0uTjJkMDR6bC8zdWM=
+
+dn: uid=jean.opheij,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: jean.opheij
+displayName: jean.opheij
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: jean.opheij
+homeDirectory: /vol/vol_home/jean.opheij
+initials: JO
+loginShell: /sbin/nologin
+mail: jean.opheij@virtual-expo.com
+mail: jean.opheij@directindustry.com
+shadowLastChange: 14369
+shadowMax: 3650
+sn: jean.opheij
+uid: jean.opheij
+uidNumber: 4011
+userPassword:: e0NSWVBUfUltZGNENFpma2d5dEU=
+
+dn: uid=joseph.curto,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: joseph.curto
+displayName: joseph.curto
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: joseph.curto
+homeDirectory: /vol/vol_home/joseph.curto
+initials: JC
+loginShell: /sbin/nologin
+mail: joseph.curto@virtual-expo.com
+mail: joseph.curto@directindustry.com
+shadowLastChange: 14403
+shadowMax: 3650
+sn: joseph.curto
+uid: joseph.curto
+uidNumber: 4018
+userPassword:: e0NSWVBUfUloVmxFWExIUkV0RFk=
+
+dn: uid=juliette.rowling,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: juliette.rowling
+displayName: juliette.rowling
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: juliette.rowling
+homeDirectory: /vol/vol_home/juliette.rowling
+initials: JR
+loginShell: /sbin/nologin
+mail: juliette.rowling@virtual-expo.com
+mail: juliette.rowling@directindustry.com
+shadowLastChange: 14377
+shadowMax: 3650
+sn: juliette.rowling
+uid: juliette.rowling
+uidNumber: 4005
+userPassword:: e0NSWVBUfVBFRU52ZmRzanNXMWs=
+
+dn: uid=laurent.simon,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: laurent.simon
+displayName: laurent.simon
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: laurent.simon
+homeDirectory: /vol/vol_home/laurent.simon
+initials: LS
+loginShell: /sbin/nologin
+mail: laurent.simon@virtual-expo.com
+mail: laurent.simon@directindustry.com
+shadowLastChange: 14378
+shadowMax: 3650
+sn: laurent.simon
+uid: laurent.simon
+uidNumber: 4013
+userPassword:: e0NSWVBUfVZ6SkZYSzlmSmZnN3c=
+
+dn: uid=marianna.grossi,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: marianna.grossi
+displayName: marianna.grossi
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: marianna.grossi
+homeDirectory: /vol/vol_home/marianna.grossi
+initials: MG
+loginShell: /sbin/nologin
+mail: marianna.grossi@virtual-expo.com
+mail: marianna.grossi@directindustry.com
+shadowLastChange: 14368
+shadowMax: 3650
+sn: marianna.grossi
+uid: marianna.grossi
+uidNumber: 4017
+userPassword:: e0NSWVBUfW1tOEtDUFJZRi4xeEk=
+
+dn: uid=quentin.raymond,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: quentin.raymond
+displayName: quentin.raymond
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: quentin.raymond
+homeDirectory: /vol/vol_home/quentin.raymond
+initials: QR
+loginShell: /sbin/nologin
+mail: quentin.raymond@virtual-expo.com
+mail: quentin.raymond@directindustry.com
+shadowLastChange: 14350
+shadowMax: 3650
+sn: quentin.raymond
+uid: quentin.raymond
+uidNumber: 4002
+userPassword:: e0NSWVBUfThaRng5TWMvMXJxVm8=
+
+dn: uid=richard.stubbs,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: richard.stubbs
+displayName: richard.stubbs
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: richard.stubbs
+homeDirectory: /vol/vol_home/richard.stubbs
+initials: RS
+loginShell: /sbin/nologin
+mail: richard.stubbs@virtual-expo.com
+mail: richard.stubbs@directindustry.com
+shadowLastChange: 14371
+shadowMax: 3650
+sn: richard.stubbs
+uid: richard.stubbs
+uidNumber: 4012
+userPassword:: e0NSWVBUfU5Wc1pBdlhlUEZHY3M=
+
+dn: uid=stephane.chetboun,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: stephane.chetboun
+displayName: stephane.chetboun
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: stephane.chetboun
+homeDirectory: /vol/vol_home/stephane.chetboun
+initials: SC
+loginShell: /sbin/nologin
+mail: stephane.chetboun@virtual-expo.com
+mail: stephane.chetboun@directindustry.com
+shadowLastChange: 14336
+shadowMax: 3650
+sn: stephane.chetboun
+uid: stephane.chetboun
+uidNumber: 4020
+userPassword:: e0NSWVBUfUthZ3QuZzkuOFRMLlU=
+
+dn: uid=fabrice.treziny,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: fabrice.treziny
+displayName: fabrice.treziny
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: fabrice.treziny
+homeDirectory: /vol/vol_home/fabrice.treziny
+loginShell: /sbin/nologin
+shadowLastChange: 14355
+shadowMax: 3650
+sn: fabrice.treziny
+uid: fabrice.treziny
+uidNumber: 4003
+userPassword:: e0NSWVBUfXlLZ2RvSFBiM3FRcEE=
+
+dn: uid=marc.weltersbach,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: marc.weltersbach
+displayName: marc.weltersbach
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: marc.weltersbach
+homeDirectory: /vol/vol_home/marc.weltersbach
+loginShell: /sbin/nologin
+shadowLastChange: 14370
+shadowMax: 3650
+sn: marc.weltersbach
+uid: marc.weltersbach
+uidNumber: 4023
+userPassword:: e0NSWVBUfVQwLk1FdkE1NnV4YVE=
+
+dn: cn=commercial,ou=Commercial,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: commercial
+gidNumber: 4000
+memberUid: andra.anizan
+memberUid: cassio.de-figueiredo
+memberUid: claire.wilson
+memberUid: dante.swift
+memberUid: dirk.winkler
+memberUid: emilio.migliarese-caputi
+memberUid: fabienne.monthuy
+memberUid: fabrice.treziny
+memberUid: georgina.cintas
+memberUid: jean.opheij
+memberUid: joseph.curto
+memberUid: juliette.rowling
+memberUid: marco.ternullo
+memberUid: marianna.grossi
+memberUid: quentin.raymond
+memberUid: richard.stubbs
+memberUid: david.grand
+memberUid: stephane.chetboun
+memberUid: antonio.esposito
+memberUid: jean.casini
+memberUid: laurent.simon
+memberUid: marc.weltersbach
+memberUid: simonetta.camilloni
+memberUid: guillaume.lamazere
+memberUid: jan.jorek
+memberUid: maria.tortorelli
+
+dn: uid=simonetta.camilloni,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: simonetta.camilloni
+displayName: simonetta.camilloni
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: simonetta.camilloni
+homeDirectory: /vol/vol_home/simonetta.camilloni
+loginShell: /sbin/nologin
+shadowLastChange: 14454
+shadowMax: 3650
+sn: simonetta.camilloni
+uid: simonetta.camilloni
+uidNumber: 4015
+userPassword:: e0NSWVBUfXp2QUxRMloyNVlSRXc=
+
+dn: uid=skyo.xin,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Skyo XIN
+displayName: Skyo XIN
+gidNumber: 100
+givenName: Skyo
+homeDirectory: /home/dirind
+initials: SX
+loginShell: /bin/bash
+mail: devu@directindustry.com
+mail: skyo.xin@directindustry.com
+sn: XIN
+uid: skyo.xin
+uidNumber: 2023
+userPassword:: e0NSWVBUfXAzbk51L2tLblI1OEk=
+
+dn: uid=nicolas.gilles,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+cn: Nicolas GILLES
+displayName: Nicolas GILLES
+gidNumber: 100
+givenName: Nicolas
+homeDirectory: /home/dirind
+initials: NG
+loginShell: /sbin/nologin
+mail: nicolas.gilles@pop-development.fr
+sn: FL
+uid: nicolas.gilles
+uidNumber: 2012
+userPassword:: e0NSWVBUfTBIMy5rZzYwMlRhaTI=
+
+dn: uid=pascal.braud,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: pascal.braud
+displayName: pascal.braud
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: pascal.braud
+homeDirectory: /vol/vol_home/pascal.braud
+loginShell: /sbin/nologin
+shadowLastChange: 14481
+shadowMax: 3650
+sn: pascal.braud
+uid: pascal.braud
+uidNumber: 6019
+userPassword:: e0NSWVBUfVhjOXFhaE1jRUJWN2s=
+
+dn: uid=dimitri.francois,ou=Direction,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: dimitri.francois
+displayName: dimitri.francois
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: dimitri.francois
+homeDirectory: /vol/vol_home/dimitri.francois
+loginShell: /sbin/nologin
+shadowLastChange: 14481
+shadowMax: 3650
+sn: dimitri.francois
+uid: dimitri.francois
+uidNumber: 9006
+userPassword:: e0NSWVBUfUh1YmdiSW1iRGpqNXM=
+
+dn: uid=yermeth.garrido,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: yermeth.garrido
+displayName: yermeth.garrido
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: yermeth.garrido
+homeDirectory: /vol/vol_home/yermeth.garrido
+loginShell: /sbin/nologin
+shadowLastChange: 14488
+shadowMax: 3650
+sn: yermeth.garrido
+uid: yermeth.garrido
+uidNumber: 6020
+userPassword:: e0NSWVBUfTZMejhWWnQ2RHNKOVk=
+
+dn: uid=guillaume.lamazere,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: guillaume.lamazere
+displayName: guillaume.lamazere
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: guillaume.lamazere
+homeDirectory: /vol/vol_home/guillaume.lamazere
+loginShell: /sbin/nologin
+shadowLastChange: 14508
+shadowMax: 3650
+sn: guillaume.lamazere
+uid: guillaume.lamazere
+uidNumber: 4024
+userPassword:: e0NSWVBUfXNaNHFXUDM0NzVxRnM=
+
+dn: ou=Outsourceurs,o=VirtualExpo
+objectClass: organizationalUnit
+objectClass: top
+ou: Outsourceurs
+
+dn: cn=outsourceurs,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: outsourceurs
+gidNumber: 6500
+memberUid: kashmira.ismael
+memberUid: sami.naiken
+memberUid: jean-alain.sawmy
+memberUid: raiza.gooljar
+memberUid: test.user1
+memberUid: test.user2
+
+dn: uid=kashmira.ismael,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Kashmira ISMAEL
+displayName: Kashmira ISMAEL
+gidNumber: 6500
+givenName: kashmira
+homeDirectory: /home/kashmira.ismael
+initials: KI
+loginShell: /bin/bash
+mail: kashmira.ismael@directindustry.com
+sn: ISMAEL
+uid: kashmira.ismael
+uidNumber: 6500
+
+dn: uid=sami.naiken,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Sami NAIKEN
+displayName: Sami NAIKEN
+gidNumber: 6500
+givenName: sami
+homeDirectory: /home/sami.naiken
+initials: SN
+loginShell: /bin/bash
+mail: sami.naiken@directindustry.com
+sn: NAIKEN
+uid: sami.naiken
+uidNumber: 6501
+
+dn: uid=jean-alain.sawmy,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Jean-alain SAWMY
+displayName: Jean-alain SAWMY
+gidNumber: 6500
+givenName: jean-alain
+homeDirectory: /home/jean-alain.sawmy
+initials: JS
+loginShell: /bin/bash
+mail: jean-alain.sawmy@directindustry.com
+sn: SAWMY
+uid: jean-alain.sawmy
+uidNumber: 6502
+
+dn: uid=raiza.gooljar,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Raiza GOOLJAR
+displayName: Raiza GOOLJAR
+gidNumber: 6500
+givenName: sami
+homeDirectory: /home/raiza.gooljar
+initials: SN
+loginShell: /bin/bash
+mail: raiza.gooljar@directindustry.com
+sn: GOOLJAR
+uid: raiza.gooljar
+uidNumber: 6503
+
+dn: uid=devi.ramsurrun,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Devi RAMSURRUN
+displayName: Devi RAMSURRUN
+gidNumber: 6500
+givenName: devi
+homeDirectory: /home/devi.ramsurrun
+initials: SN
+loginShell: /bin/bash
+mail: devi.ramsurrun@directindustry.com
+sn: RAMSURRUN
+uid: devi.ramsurrun
+uidNumber: 6504
+userPassword:: e0NSWVBUfUJmWjlYOEl3bUlJMkE=
+
+dn: uid=kevin.curpen,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Kevin CURPEN
+displayName: Kevin CURPEN
+gidNumber: 6500
+givenName: kevin
+homeDirectory: /home/kevin.curpen
+initials: KC
+loginShell: /bin/bash
+mail: kevin.curpen@directindustry.com
+sn: CURPEN
+uid: kevin.curpen
+uidNumber: 6505
+
+dn: uid=jan.jorek,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: jan.jorek
+displayName: jan.jorek
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: jan.jorek
+homeDirectory: /vol/vol_home/jan.jorek
+loginShell: /sbin/nologin
+shadowLastChange: 14550
+shadowMax: 3650
+sn: jan.jorek
+uid: jan.jorek
+uidNumber: 4025
+userPassword:: e0NSWVBUfXdnT0h1WkFUTEs1Q2s=
+
+dn: uid=gauthier.dubos,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: gauthier.dubos
+displayName: gauthier.dubos
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: gauthier.dubos
+homeDirectory: /vol/vol_home/gauthier.dubos
+loginShell: /sbin/nologin
+shadowLastChange: 14571
+shadowMax: 3650
+sn: gauthier.dubos
+uid: gauthier.dubos
+uidNumber: 6021
+userPassword:: e0NSWVBUfUZUanQ0NDVrTmRqZG8=
+
+dn: uid=sylvain.triquet,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: sylvain.triquet
+displayName: sylvain.triquet
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: sylvain.triquet
+homeDirectory: /vol/vol_home/sylvain.triquet
+initials: ST
+loginShell: /sbin/nologin
+mail: sylvain.triquet@virtual-expo.com
+mail: sylvain.triquet@directindustry.com
+shadowLastChange: 14356
+shadowMax: 3650
+sn: sylvain.triquet
+uid: sylvain.triquet
+uidNumber: 6003
+userPassword:: e0NSWVBUfWhCVFpFSXBEWjA5TEU=
+
+dn: cn=operators,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: operators
+gidNumber: 6600
+memberUid: test.user1
+memberUid: n%e9jia.hedhli
+memberUid: n.hedhli
+memberUid: nejia.hedhli
+memberUid: test.user13
+memberUid: test.user14
+memberUid: test.user15
+memberUid: test.user16
+memberUid: test.user17
+memberUid: %fbser%e9.j%efop%f9
+memberUid:: IHVzZXJlamUub3Nsb2Eg
+memberUid: teti.tato
+
+dn: cn=supervisors,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: supervisors
+gidNumber: 6700
+memberUid: test.user2
+memberUid: test.user12
+memberUid: meriam%20.maaloul
+memberUid: meriam.maaloul
+
+dn: uid=test.user3,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER3
+displayName: Test USER3
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/test.user3
+initials: TU3
+loginShell: /bin/bash
+mail: test.user3@directindustry.com
+sn: TEST.USER3
+uid: test.user3
+uidNumber: 6801
+userPassword:: e0NSWVBUfW4za0lZczllanZWQlk=
+
+dn: uid=test.user2,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER2
+displayName: Test USER2
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/test.user2
+initials: TU2
+loginShell: /bin/bash
+mail: test.user2@directindustry.com
+sn: TEST.USER3
+uid: test.user2
+uidNumber: 6801
+userPassword:: e0NSWVBUfXgwbzh2WGdRbXR6MjI=
+
+dn: uid=test.user1,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER1
+displayName: Test USER1
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/test.user1
+initials: TU1
+loginShell: /bin/bash
+mail: test.user1@directindustry.com
+sn: TEST.USER1
+uid: test.user1
+uidNumber: 6801
+userPassword:: e0NSWVBUfVhRNFo3UnhwYWZhb2c=
+
+dn: uid=login_interface,ou=Sysop,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: login_interface
+displayName: login_interface
+gidNumber: 100
+givenName: login_interface
+homeDirectory: /home/dirind
+initials: LI
+loginShell: /sbin/nologin
+sn: login_interface
+uid: login_interface
+uidNumber: 1003
+userPassword:: e0NSWVBUfWpjYTZaTVh0aThtQ1U=
+
+dn: uid=abhishek.dujari,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Abhishek DUJARI
+displayName: Abhishek DUJARI
+gidNumber: 100
+givenName: Abhishek
+homeDirectory: /home/dirind
+initials: AD
+loginShell: /bin/bash
+mail: devb@directindustry.com
+mail: abhishek.dujari@directindustry.com
+sn: DUJARI
+uid: abhishek.dujari
+uidNumber: 2024
+userPassword:: e0NSWVBUfTd0TlZnVEpxSTZ1RVk=
+
+dn: uid=daniel.neo,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Daniel Neo
+displayName: Daniel Neo
+gidNumber: 100
+givenName: Daniel
+homeDirectory: /home/dirind
+initials: DN
+loginShell: /bin/bash
+mail: daniel.neo@directindustry.com
+mail: deve@directindustry.com
+sn: NEO
+uid: daniel.neo
+uidNumber: 2025
+userPassword:: e0NSWVBUfXp3RXVYQk03LzFxcXM=
+
+dn: uid=maria.tortorelli,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: maria.tortorelli
+displayName: maria.tortorelli
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: maria.tortorelli
+homeDirectory: /vol/vol_home/maria.tortorelli
+loginShell: /sbin/nologin
+shadowLastChange: 14630
+shadowMax: 3650
+sn: maria.tortorelli
+uid: maria.tortorelli
+uidNumber: 4026
+userPassword:: e0NSWVBUfXRDZDRXR2luUG5vTS4=
+
+dn: uid=viktoria.kanto,ou=Marketing,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: viktoria.kanto
+displayName: viktoria.kanto
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: viktoria.kanto
+homeDirectory: /vol/vol_home/viktoria.kanto
+loginShell: /sbin/nologin
+shadowLastChange: 14629
+shadowMax: 3650
+sn: viktoria.kanto
+uid: viktoria.kanto
+uidNumber: 5003
+userPassword:: e0NSWVBUfU9RUi94Ly5na25hNGs=
+
+dn: cn=marketing,ou=Marketing,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: marketing
+gidNumber: 5000
+memberUid: nathalie.lomonaco
+memberUid: eva.de-braal
+memberUid: sandra.ducassou
+memberUid: viktoria.kanto
+
+dn: uid=benoit.timoz,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: benoit.timoz
+displayName: benoit.timoz
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: benoit.timoz
+homeDirectory: /vol/vol_home/benoit.timoz
+loginShell: /bin/zsh
+shadowLastChange: 14655
+shadowMax: 3650
+sn: benoit.timoz
+uid: benoit.timoz
+uidNumber: 4027
+userPassword:: e0NSWVBUfThZclN2YVN0bDZzcUE=
+
+dn: uid=jb,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Jean-Baptiste BEURIVE
+displayName: Jean-Baptiste BEURIVE
+gidNumber: 100
+givenName: Jean-Baptiste
+homeDirectory: /home/jean-baptiste.beurive
+initials: JB
+loginShell: /bin/zsh
+mail: jean-baptiste.beurive@pop-development.fr
+sn: BEURIVE
+uid: jb
+uidNumber: 2026
+userPassword:: e0NSWVBUfUEweWZXdTdMR3NDam8=
+
+dn: uid=giulia.zero,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: giulia.zero
+displayName: giulia.zero
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: giulia.zero
+homeDirectory: /vol/vol_home/giulia.zero
+loginShell: /sbin/nologin
+shadowLastChange: 14701
+shadowMax: 3650
+sn: giulia.zero
+uid: giulia.zero
+uidNumber: 6023
+userPassword:: e0NSWVBUfWtWN0VaNWhPLlJYa00=
+
+dn: uid=kc.goh,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Kc GOH
+displayName: Kc GOH
+gidNumber: 100
+givenName: Kc
+homeDirectory: /home/dirind
+initials: KG
+loginShell: /bin/bash
+mail: kc.goh@directindustry.com
+mail: devk@directindustry.com
+sn: GOH
+uid: kc.goh
+uidNumber: 2027
+userPassword:: e0NSWVBUfVdyZmkudkd2MU9mVVk=
+
+dn: uid=fabien.roffet,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: fabien.roffet
+displayName: fabien.roffet
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: fabien.roffet
+homeDirectory: /vol/vol_home/fabien.roffet
+loginShell: /bin/zsh
+shadowLastChange: 14680
+shadowMax: 3650
+sn: fabien.roffet
+uid: fabien.roffet
+uidNumber: 10005
+userPassword:: e0NSWVBUfTdUZFNId1pBcEd6SEU=
+
+dn: uid=pipo,ou=Marketing,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: pipo
+displayName: pipo
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: pipo
+homeDirectory: /vol/vol_home/pipo
+loginShell: /sbin/nologin
+shadowLastChange: 14693
+shadowMax: 3650
+sn: pipo
+uid: pipo
+uidNumber: 5004
+userPassword:: e0NSWVBUfUVJM0NQcmhUSGRkcFU=
+
+dn: uid=kk.lee,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Kin Koon Lee
+displayName: Kin Koon Lee
+gidNumber: 100
+givenName: Kin Koon
+homeDirectory: /home/dirind
+initials: KKL
+loginShell: /bin/bash
+mail: kinkoon.lee@directindustry.com
+mail: devo@directindustry.com
+sn: LEE
+uid: kk.lee
+uidNumber: 2026
+userPassword:: e0NSWVBUfVlieTQ4RTFlVUUzTHM=
+
+dn: uid=gilles.ronsin,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Gilles RONSIN
+displayName: Gilles RONSIN
+gidNumber: 100
+givenName: Gilles
+homeDirectory: /home/dirind
+initials: GR
+loginShell: /bin/bash
+mail: gilles.ronsin@directindustry.com
+mail: devc@directindustry.com
+sn: RONSIN
+uid: gilles.ronsin
+uidNumber: 2028
+userPassword:: e0NSWVBUfTFNNEdpWElEcjVySm8=
+
+dn: uid=giovanni.petrache,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Giovanni PETRACHE
+displayName: Giovanni PETRACHE
+gidNumber: 100
+givenName: Giovanni
+homeDirectory: /home/dirind
+initials: GP
+loginShell: /bin/zsh
+mail: devi@directindustry.com
+mail: giovanni.petrache@directindustry.com
+sn: PETRACHE
+uid: giovanni.petrache
+uidNumber: 2029
+userPassword:: e0NSWVBUfS9XNWQuczgxZnhmNWs=
+
+dn: uid=fabiano.schirro,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: fabiano.schirro
+displayName: fabiano.schirro
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: fabiano.schirro
+homeDirectory: /vol/vol_home/fabiano.schirro
+loginShell: /sbin/nologin
+shadowLastChange: 14725
+shadowMax: 3650
+sn: fabiano.schirro
+uid: fabiano.schirro
+uidNumber: 4028
+userPassword:: e0NSWVBUfWxKcWhlLjBpQ2YwbzY=
+
+dn: uid=fabiano.schirru,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: fabiano.schirru
+displayName: fabiano.schirru
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: fabiano.schirru
+homeDirectory: /vol/vol_home/fabiano.schirru
+loginShell: /sbin/nologin
+shadowLastChange: 14726
+shadowMax: 3650
+sn: fabiano.schirru
+uid: fabiano.schirru
+uidNumber: 4029
+userPassword:: e0NSWVBUfS9FaGI0d0N2QjBqMFk=
+
+dn: cn=AdminVE,ou=Administration,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: AdminVE
+gidNumber: 6000
+memberUid: test.admin
+
+dn: uid=test.admin,ou=Administration,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test ADMIN
+displayName: Test ADMIN
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/test.admin
+initials: TA
+loginShell: /bin/bash
+mail: test.admin@directindustry.com
+sn: TEST.ADMIN
+uid: test.admin
+uidNumber: 6810
+userPassword:: e0NSWVBUfWJZMkZXSmVUQnIvRzY=
+
+dn: uid=test.user12,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER12
+displayName: Test USER12
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/users/
+loginShell: /sbin/nologin
+mail: bla@lompo.gt
+sn: USER12
+uid: test.user12
+uidNumber: 10006
+userPassword:: e01ENX16YVQ2WkFrdTNzKzdnaWlqYkJlMEZnPT0=
+
+dn: uid=richard.song,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn:: UmljaGFyZCBTT05HIA==
+displayName:: UmljaGFyZCBTT05HIA==
+gidNumber: 100
+givenName: Richard
+homeDirectory: /home/dirind
+initials: RS
+loginShell: /bin/zsh
+mail: richard.song@pop-development.sg
+sn:: U09ORyA=
+uid: richard.song
+uidNumber: 2030
+userPassword:: e0NSWVBUfTM5RmZ6TE43OXd1WC4=
+
+dn: uid=lyesse.baziz,ou=Stage,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: lyesse.baziz
+displayName: lyesse.baziz
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: lyesse.baziz
+homeDirectory: /vol/vol_home/lyesse.baziz
+loginShell: /sbin/nologin
+shadowLastChange: 14746
+shadowMax: 3650
+sn: lyesse.baziz
+uid: lyesse.baziz
+uidNumber: 7015
+userPassword:: e0NSWVBUfTNMMmJ4ZWlUcVEvYms=
+
+dn: uid=olga.sterkhova,ou=Stage,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: olga.sterkhova
+displayName: olga.sterkhova
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: olga.sterkhova
+homeDirectory: /vol/vol_home/olga.sterkhova
+loginShell: /sbin/nologin
+shadowLastChange: 14746
+shadowMax: 3650
+sn: olga.sterkhova
+uid: olga.sterkhova
+uidNumber: 7014
+userPassword:: e0NSWVBUfXZiMXZVa0pOWVh0SUE=
+
+dn: cn=admindir,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: admindir
+gidNumber: 11888
+memberUid: corentin.thiercelin
+memberUid: francois.ducret
+memberUid: vincent.gerard
+memberUid: francois.farge
+memberUid: stephane.vado
+memberUid: annabel.vicaire
+memberUid: sylvie.vincent
+memberUid: dimitri.francois
+
+dn: cn=dir,ou=Sysop,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: dir
+gidNumber: 11999
+memberUid: corentin.thiercelin
+memberUid: francois.ducret
+memberUid: vincent.gerard
+memberUid: francois.farge
+memberUid: stephane.vado
+memberUid: dimitri.francois
+
+dn: uid=authority,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: authority
+displayName: authority
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: authority
+homeDirectory: /vol/vol_home/authority
+loginShell: /sbin/nologin
+sn: authority
+uid: authority
+uidNumber: 10006
+userPassword:: e2NyeXB0fXg=
+
+dn: uid=scriptmaster,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: scriptmaster
+displayName: scriptmaster
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: scriptmaster
+homeDirectory: /vol/vol_home/scriptmaster
+loginShell: /bin/zsh
+shadowLastChange: 14747
+shadowMax: 3650
+sn: scriptmaster
+uid: scriptmaster
+uidNumber: 10008
+userPassword:: e0NSWVBUfS9NWmJNMVhaQi5oME0=
+
+dn: cn=chef-equipe-commercial,ou=Commercial,o=VirtualExpo
+objectClass: posixGroup
+objectClass: top
+cn: chef-equipe-commercial
+gidNumber: 4100
+memberUid: dante.swift
+memberUid: fabienne.monthuy
+memberUid: georgina.cintas
+memberUid: emilio.migliarese-caputi
+memberUid: gerard.bouchard
+
+dn: uid=yohann.behi,ou=Stage,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: yohann.behi
+displayName: yohann.behi
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: yohann.behi
+homeDirectory: /vol/vol_home/yohann.behi
+loginShell: /sbin/nologin
+shadowLastChange: 14755
+shadowMax: 3650
+sn: yohann.behi
+uid: yohann.behi
+uidNumber: 7016
+userPassword:: e0NSWVBUfTlKRUNDbDRNNy9JT0E=
+
+dn: uid=meriam.maaloul,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Meriam MAALOUL
+displayName: Meriam MAALOUL
+gidNumber: 6800
+givenName: Meriam
+homeDirectory: /home/users/
+loginShell: /sbin/nologin
+mail: meriam.maaloul@waoo.com.tn
+sn: MAALOUL
+uid: meriam.maaloul
+uidNumber: 10010
+userPassword:: e01ENX1qWnU5ZWhJSkxQMGc4TTRMbWhLQ0tBPT0=
+
+dn: uid=nejia.hedhli,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Nejia HEDHLI
+displayName: Nejia HEDHLI
+gidNumber: 6800
+givenName: Nejia
+homeDirectory: /home/users/
+loginShell: /sbin/nologin
+mail: nejia-hedhli@live.fr
+sn: HEDHLI
+uid: nejia.hedhli
+uidNumber: 10011
+userPassword:: e01ENX1vdWdib0hLanRPVEZKaXdiZEpsTFh3PT0=
+
+dn: uid=anna.hoglund,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: anna.hoglund
+displayName: anna.hoglund
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: anna.hoglund
+homeDirectory: /vol/vol_home/anna.hoglund
+loginShell: /sbin/nologin
+shadowLastChange: 14761
+shadowMax: 3650
+sn: anna.hoglund
+uid: anna.hoglund
+uidNumber: 4030
+userPassword:: e0NSWVBUfThSbkp4VWg3ZDU3eG8=
+
+dn: uid=emmanuelle.omin,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: emmanuelle.omin
+displayName: emmanuelle.omin
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: emmanuelle.omin
+homeDirectory: /vol/vol_home/emmanuelle.omin
+loginShell: /sbin/nologin
+shadowLastChange: 14761
+shadowMax: 3650
+sn: emmanuelle.omin
+uid: emmanuelle.omin
+uidNumber: 4031
+userPassword:: e0NSWVBUfU9lL1guZW96ZDZaRUU=
+
+dn: uid=margaret.choo,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Margaret CHOO
+displayName: Margaret CHOO
+gidNumber: 100
+givenName: Margaret
+homeDirectory: /home/dirind
+initials: MC
+loginShell: /bin/zsh
+mail: margaret.choo@pop-development.sg
+sn: CHOO
+uid: margaret.choo
+uidNumber: 2031
+userPassword:: e0NSWVBUfWZlN2V1aHU3S3R6QWM=
+
+dn: uid=mokhtar.chougrani,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Mokhtar CHOUGRANI
+displayName: Mokhtar CHOUGRANI
+gidNumber: 100
+givenName: Mokhtar
+homeDirectory: /home/dirind
+initials: MC
+loginShell: /bin/zsh
+mail: mokhtar.chougrani@pop-development.fr
+sn: CHOUGRANI
+uid: mokhtar.chougrani
+uidNumber: 2032
+userPassword:: e0NSWVBUfTVtOUJISUZWL2VyRGs=
+
+dn: uid=sebastien.ollivier,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: sebastien.ollivier
+displayName: sebastien.ollivier
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: sebastien.ollivier
+homeDirectory: /vol/vol_home/sebastien.ollivier
+loginShell: /sbin/nologin
+shadowLastChange: 14785
+shadowMax: 3650
+sn: sebastien.ollivier
+uid: sebastien.ollivier
+uidNumber: 10009
+userPassword:: e0NSWVBUfUVZYVhuMjJNWTF2SkE=
+
+dn: uid=test.user13,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER13
+displayName: Test USER13
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/users/
+loginShell: /sbin/nologin
+mail: test.user13@directindustry.com
+sn: USER13
+uid: test.user13
+uidNumber: 10012
+userPassword:: e01ENX1NL3c5dlZHb3M0bzRzYmhiYW5hMEt3PT0=
+
+dn: uid=test.user14,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER14
+displayName: Test USER14
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/users/test.user14
+loginShell: /sbin/nologin
+mail: test.user14@directindustry.com
+sn: USER14
+uid: test.user14
+uidNumber: 10013
+userPassword:: e0NSWVBUfVF4NG9wQXNFNERhNE0=
+
+dn: uid=test.user15,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER15
+displayName: Test USER15
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/users/test.user15
+loginShell: /sbin/nologin
+mail: test.user15@directindustry.com
+sn: USER15
+uid: test.user15
+uidNumber: 10014
+userPassword:: e01ENX1TemQ5SXpDZFR0T2NuYVY1RkJldS93PT0=
+
+dn: uid=test.user16,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER16
+displayName: Test USER16
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/users/test.user16
+loginShell: /sbin/nologin
+mail: tets.user16@test.test
+sn: USER16
+uid: test.user16
+uidNumber: 10015
+userPassword:: e01ENX1EQnpQbUdadTFRVXhEQVJ4VXBRcDJ3PT0=
+
+dn: uid=test.user17,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Test USER17
+displayName: Test USER17
+gidNumber: 6800
+givenName: Test
+homeDirectory: /home/users/test.user17
+loginShell: /sbin/nologin
+mail: test.user17@directindustry.com
+sn: USER17
+uid: test.user17
+uidNumber: 10016
+userPassword:: e01ENX0vTEdudStDUnRPNTRkSWxHeTNZcWhBPT0=
+
+dn: uid=usereje.osloa,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn:: IHVzZXJlamUgT1NMT0Eg
+displayName:: IHVzZXJlamUgT1NMT0Eg
+gidNumber: 6800
+givenName:: IHVzZXJlamU=
+homeDirectory:: L2hvbWUvdXNlcnMvIHVzZXJlamUub3Nsb2Eg
+loginShell: /sbin/nologin
+mail: test.user19@directindustry.com
+sn:: T1NMT0Eg
+uid:: IHVzZXJlamUub3Nsb2Eg
+uidNumber: 10018
+userPassword:: e01ENX0zMTZpbVNUVG5Edm9lRmMwOFRGcHhnPT0=
+
+dn: uid=teti.tato,ou=Outsourceurs,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Teti TATO
+displayName: Teti TATO
+gidNumber: 6800
+givenName: Teti
+homeDirectory: /home/users/teti.tato
+loginShell: /sbin/nologin
+mail: teti.tato@test.cvom
+sn: TATO
+uid: teti.tato
+uidNumber: 10019
+userPassword:: e01ENX1SSytIWFBoM0t5d21VeG1JWWV4aFdRPT0=
+
+dn: uid=christophe.jeannel,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: christophe.jeannel
+displayName: christophe.jeannel
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: christophe.jeannel
+homeDirectory: /vol/vol_home/christophe.jeannel
+loginShell: /sbin/nologin
+shadowLastChange: 14795
+shadowMax: 3650
+sn: christophe.jeannel
+uid: christophe.jeannel
+uidNumber: 6024
+userPassword:: e0NSWVBUfVJvLmFNSUMuUC5UeDY=
+
+dn: uid=federico.brivio,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: federico.brivio
+displayName: federico.brivio
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: federico.brivio
+homeDirectory: /vol/vol_home/federico.brivio
+loginShell: /sbin/nologin
+shadowLastChange: 14795
+shadowMax: 3650
+sn: federico.brivio
+uid: federico.brivio
+uidNumber: 6025
+userPassword:: e0NSWVBUfW1XQVg4QVkxaUp5bnM=
+
+dn: uid=jerome.laigle,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: jerome.laigle
+displayName: jerome.laigle
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: jerome.laigle
+homeDirectory: /vol/vol_home/jerome.laigle
+loginShell: /sbin/nologin
+shadowLastChange: 14795
+shadowMax: 3650
+sn: jerome.laigle
+uid: jerome.laigle
+uidNumber: 6026
+userPassword:: e0NSWVBUfWczLkpNSTdBRS5HdzY=
+
+dn: uid=elena.nappi,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: elena.nappi
+displayName: elena.nappi
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: elena.nappi
+homeDirectory: /vol/vol_home/elena.nappi
+loginShell: /sbin/nologin
+shadowLastChange: 14823
+shadowMax: 3650
+sn: elena.nappi
+uid: elena.nappi
+uidNumber: 6027
+userPassword:: e0NSWVBUfXByYnJ2b085bjJ1VS4=
+
+dn: uid=nicolas.fontaine,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: nicolas.fontaine
+displayName: nicolas.fontaine
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: nicolas.fontaine
+homeDirectory: /vol/vol_home/nicolas.fontaine
+loginShell: /bin/zsh
+shadowLastChange: 14844
+shadowMax: 3650
+sn: nicolas.fontaine
+uid: nicolas.fontaine
+uidNumber: 10022
+userPassword:: e0NSWVBUfUg3dlVaT0tGTWJ1Tms=
+
+dn: uid=friederike.schmidt,ou=Contenu,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: friederike.schmidt
+displayName: friederike.schmidt
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: friederike.schmidt
+homeDirectory: /vol/vol_home/friederike.schmidt
+loginShell: /sbin/nologin
+shadowLastChange: 14858
+shadowMax: 3650
+sn: friederike.schmidt
+uid: friederike.schmidt
+uidNumber: 6028
+userPassword:: e0NSWVBUfWNEVHM4NlZoaVlEdm8=
+
+dn: uid=alexandre.tiperez,ou=Sysop,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: alexandre.tiperez
+displayName: alexandre.tiperez
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: alexandre.tiperez
+homeDirectory: /vol/vol_home/alexandre.tiperez
+loginShell: /bin/zsh
+shadowLastChange: 14886
+shadowMax: 3650
+sn: alexandre.tiperez
+uid: alexandre.tiperez
+uidNumber: 10023
+userPassword:: e0NSWVBUfWIxSDAxSUhYaHlwb00=
+
+dn: uid=charlotte.badamo,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: charlotte.badamo
+displayName: charlotte.badamo
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: charlotte.badamo
+homeDirectory: /vol/vol_home/charlotte.badamo
+loginShell: /sbin/nologin
+shadowLastChange: 14867
+shadowMax: 3650
+sn: charlotte.badamo
+uid: charlotte.badamo
+uidNumber: 4032
+userPassword:: e0NSWVBUfXFIamtPWHVHWi92VVE=
+
+dn: uid=renu.jhugaroo,ou=Commercial,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: renu.jhugaroo
+displayName: renu.jhugaroo
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: renu.jhugaroo
+homeDirectory: /vol/vol_home/renu.jhugaroo
+loginShell: /sbin/nologin
+shadowLastChange: 14872
+shadowMax: 3650
+sn: renu.jhugaroo
+uid: renu.jhugaroo
+uidNumber: 4033
+userPassword:: e0NSWVBUfS5kQlVKMG9DZHVBc0k=
+
+dn: uid=fabiolla.cisneros,ou=Stage,o=VirtualExpo
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: fabiolla.cisneros
+displayName: fabiolla.cisneros
+gecos: VirtualExpo User
+gidNumber: 513
+givenName: fabiolla.cisneros
+homeDirectory: /vol/vol_home/fabiolla.cisneros
+loginShell: /sbin/nologin
+shadowLastChange: 14796
+shadowMax: 3650
+sn: fabiolla.cisneros
+uid: fabiolla.cisneros
+uidNumber: 7017
+userPassword:: e0NSWVBUfXFBTDVMTS9USU1MUk0=
+
+dn: uid=nwe.ni,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Nwe NI
+displayName: Nwe NI
+gidNumber: 100
+givenName: Nwe
+homeDirectory: /home/dirind
+initials: NN
+loginShell: /bin/bash
+mail: devd@directindustry.com
+mail: nwe.ni@directindustry.com
+sn: NI
+uid: nwe.ni
+uidNumber: 2007
+userPassword:: e0NSWVBUfW5QcU1RR3lvWGs1S0U=
+
+dn: uid=lusiana.lo,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Lusiana LO
+displayName: Lusiana LO
+gidNumber: 100
+givenName: Lusiana
+homeDirectory: /home/dirind
+initials: LL
+loginShell: /bin/bash
+mail: devg@directindustry.com
+mail: lusiana.lo@directindustry.com
+sn: LO
+uid: lusiana.lo
+uidNumber: 2006
+userPassword:: e0NSWVBUfWJyTXczejJMNHZHMnM=
+
+dn: uid=vaibhav.malushte,ou=Popfactory,o=VirtualExpo
+objectClass: posixAccount
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: shadowAccount
+cn: Vaibhav MALUSHTE
+displayName: Vaibhav MALUSHTE
+gidNumber: 100
+givenName: Vaibhav
+homeDirectory: /home/dirind
+initials: VM
+loginShell: /bin/zsh
+mail: vaibhav.malushte@pop-development.sg
+sn: MALUSHTE
+uid: vaibhav.malushte
+uidNumber: 2033
+userPassword:: e1NIQX1kUThwZDU0ZGhGU3drakFjMXd2T1N4K28zb009
+

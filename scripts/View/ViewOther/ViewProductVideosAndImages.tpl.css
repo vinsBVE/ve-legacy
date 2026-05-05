@@ -1,0 +1,77 @@
+div#PopupProductMedia {
+	background-color: white;
+	padding: 15px;
+}
+
+td#productMediaName  {
+	vertical-align: bottom;
+	padding-left: 15px;
+	text-align: left;
+	font-size: 15px;
+	color: #828282;
+}
+
+td#productMediaName div{
+	width: 665px;
+	border-bottom: 1px solid black;
+	padding-bottom: 10px;
+}
+
+td#ProductMediaListArea, td#MediaIndexArea {
+	padding-top: 15px;
+}
+
+td#MediaIndexArea {
+	text-align: center;
+}
+
+td#ProductMediaListArea {
+	width: 155px;
+	vertical-align: top;
+}
+
+div.product-media ul {
+	height: 425px;
+	overflow:auto;
+}
+
+div.product-media li{
+	list-style-type:none;
+	width: 115px;
+	margin: 6px;
+	padding: 5px 0;
+	border: 2px solid #DCDCDC;
+}
+
+div.product-media li.highlightmedia{
+	border: 2px solid #F4AC43;
+}
+
+div#media-index-container {
+	text-align:center;
+	width: 700px;
+	margin: 0 auto;
+}
+
+/* next media btn */
+.mediashow-btn {
+	position: absolute;
+	top: 200px;
+	display: none;
+	width: 50px;
+	height: 50px;
+	background: url('/images_di/layout/prev-next.png') no-repeat;
+	border: none;
+	z-index: 1;
+	cursor: pointer;
+}
+
+div.mediashow-btn-prev {
+	left: 195px;
+	background-position: -50px 50%;
+}
+
+div.mediashow-btn-next {
+	right: 50px;
+	background-position: 0px 50%;
+}

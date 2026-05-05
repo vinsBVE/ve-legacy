@@ -1,0 +1,95 @@
+/******************** Text specific style *********************/
+.bold { font-weight: bold; }
+
+.white { color: #FFFFFF; }
+.light-gray { color: [TEXT_LIGHT_GRAY]; }
+.gray { color: [TEXT_GRAY]; }
+.dark-gray { color: [TEXT_DARK_GRAY]; }
+
+.x-small { font-size: [TEXT_X-SMALL_SIZE]; }
+.small { font-size: [TEXT_SMALL_SIZE]; }
+.large { font-size: [TEXT_LARGE_SIZE]; }
+
+.align-left { text-align: left; }
+.align-center { text-align: center; }
+.align-right { text-align: right; }
+.align-justify { text-align: justify; }
+/**************************************************************/
+
+/******************** Block specific style ********************/
+.main-div {
+	width: 100%;
+	padding: 10px 0;
+	text-align:center;
+}
+.wrapper {
+	overflow: auto;
+	padding: 0.5em 0;
+}
+
+.hidden{ display:none; }
+
+.left { float: left; }
+.right { float: right; }
+.clean { overflow: auto; }
+.clear { clear: both; }
+.thin-border { border: 1px solid [SITE_GRAY]; padding: 0.3em; }
+.thin-border-bottom { border-bottom: 1px solid [SITE_GRAY]; padding: 0.3em 0; }
+
+.bg-light-gray { background-color: [SITE_LIGHT_GRAY]; }
+.bg-gray { background-color: [SITE_GRAY]; }
+.bg-dark-gray { background-color: [SITE_DARK_GRAY]; }
+/**************************************************************/
+
+/******************** Block & Text style **********************/
+h1 {
+	padding-bottom: 1em;
+	font-size: [TEXT_TITLE_SIZE];
+	font-weight: bold;
+}
+h1.as-title {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.as-title {
+	font: [TEXT_LARGE_SIZE] [TEXT_TITLE_FAMILY];
+	font-weight: bold;
+	color: [TEXT_DARK_GRAY];
+}
+
+.as-description {
+	font: 14px [TEXT_TITLE_FAMILY];
+	color: [TEXT_GRAY];
+	}
+/**************************************************************/
+
+.rollovered{
+	background-color:[SITE_LIGHT_GRAY]	!important;
+	color:[FG_COLOR]					!important;
+	cursor:pointer						!important;
+	border:2px solid [FG_COLOR]			!important;
+}
+
+.rolloveredNoCadre{
+	border:2px solid transparent		!important;
+}
+.regexpToCss-DontMatch{color:#770000;}
+.regexpToCss-Match{color:#007700;}
+
+#standBottom{
+	text-align: left;
+	font: 10px Verdana;
+	display:inline-block;
+}
+.pointer{
+ cursor:pointer;
+}
+.share-buttons {
+	margin-top: 5px;
+}
+
+.rolloverNoBorders {
+    background: [SITE_LIGHT_GRAY];
+    cursor: pointer;
+}

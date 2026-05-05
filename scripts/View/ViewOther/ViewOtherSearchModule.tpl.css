@@ -1,0 +1,234 @@
+#header-search {
+    width: 355px;
+    height: 21px;
+    padding: 14px 0;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/search/header-search.png') no-repeat 4px -71px;
+    position: absolute;
+    right: 20px;
+    bottom: -17px;
+    z-index: 10;
+}
+
+#header-search .search-select {
+    cursor: pointer;
+    float: left;
+    height: 31px;
+    margin: -5px 1px 0 15px;
+    position: relative;
+}
+
+#header-search .search-select .selected {
+    display: none;
+}
+
+#header-search .search-select:hover .search-select-menu {
+    /*display: block!important;*/
+    visibility: visible!important;
+}
+
+#header-search .search-select .search-select-menu.forced {
+    /*display: block;*/
+    visibility: visible;
+}
+
+#header-search .search-select-menu {
+    background-color: #F2F2F2;
+    border: 1px solid #DADBDF;
+    /*display: none;*/
+    visibility: hidden;
+    left: -3px;
+    position: absolute;
+    top: 32px;
+
+    -webkit-transition: visibility linear 0.5s;
+    -o-transition: visibility linear 0.5s;
+    -moz-transition: visibility linear 0.5s;
+    -ms-transition: visibility linear 0.5s;
+    transition: visibility linear 0.5s;
+}
+
+#header-search .search-select-menu {
+    list-style-type: none;
+}
+
+#header-search .search-select-item {
+    clear: both;
+    color: #A3A4A5;
+    overflow: hidden;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer!important;
+    padding-left: 25px;
+    width: 250px;
+}
+
+#header-search .search-select-item:hover {
+    background-color: #E5E5E5;
+}
+
+#header-search input[type="radio"] {
+    display: none;
+}
+
+#header-search .item-label {
+    position: relative;
+    left: 7px;
+    top: 8px;
+    cursor: pointer;
+}
+
+#header-search i {
+    background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/search/header-search.png');
+    background-repeat: no-repeat;
+    float: left;
+    height: 32px;
+    width: 16px;
+    margin: 0 4px;
+    cursor: pointer;
+}
+
+#header-search i.arrow {
+    background-position: -48px 14px;
+}
+
+#header-search i.product {
+    background-position: -96px 1px;
+}
+
+#header-search i.catalog {
+    background-position: -128px 1px;
+}
+
+#header-search i.news {
+    background-position: -157px 1px;
+}
+
+#header-search input {
+    background: none repeat scroll 0 0 rgba(0, 0, 0, 0);
+    border: medium none;
+    color: #555659;
+    float: left;
+    font-size: 12px;
+    height: 24px;
+    letter-spacing: 1px;
+    line-height: 21px;
+    outline: medium none;
+    width: 64%;
+    margin: 0 0 0 5px;
+    padding: 0 !important;
+}
+
+#header-search-buttons {
+    float: right;
+    margin-right: 12px;
+}
+
+#header-search-buttons #header-search-delete {
+    width: 16px;
+    height: 15px;
+    margin-top: 4px;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/search/header-search.png') no-repeat left -42px;
+    float: left;
+    visibility: hidden;
+    cursor: pointer;
+}
+
+#header-search-buttons button {
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/search/header-search.png') no-repeat left top;
+    border: medium none;
+    cursor: pointer;
+    float: left;
+    height: 22px;
+    margin: 0 0 0 5px;
+    width: 22px;
+}
+
+/* Style par défault de l'autocomplete de jquery ui. */
+
+/* Component containers
+----------------------------------*/
+.ui-widget { font-family: Verdana,Arial,sans-serif; font-size: 1.1em; }
+.ui-widget .ui-widget { font-size: 1em; }
+.ui-widget input, .ui-widget select, .ui-widget textarea, .ui-widget button { font-family: Verdana,Arial,sans-serif; font-size: 1em; }
+.ui-widget-content { border: 1px solid #aaaaaa; background: #ffffff url('[IMG_URL_DOMAIN]media/js/lib/jquery/css/smoothness/images/ui-bg_flat_75_ffffff_40x100.png') 50% 50% repeat-x; color: #222222; }
+.ui-widget-content a { color: #222222; }
+.ui-widget-header { border: 1px solid #aaaaaa; background: #cccccc url('[IMG_URL_DOMAIN]media/js/lib/jquery/css/smoothness/images/ui-bg_highlight-soft_75_cccccc_1x100.png') 50% 50% repeat-x; color: #222222; font-weight: bold; }
+.ui-widget-header a { color: #222222; }
+
+/*
+ * jQuery UI Menu 1.8.17
+ *
+ * Copyright 2010, AUTHORS.txt (http://jqueryui.com/about)
+ * Dual licensed under the MIT or GPL Version 2 licenses.
+ * http://jquery.org/license
+ *
+ * http://docs.jquery.com/UI/Menu#theming
+ */
+.ui-menu {
+	list-style:none;
+	padding: 2px;
+	margin: 0;
+	display:block;
+	float: left;
+}
+.ui-menu .ui-menu {
+	margin-top: -3px;
+}
+.ui-menu .ui-menu-item {
+	margin:0;
+	padding: 0;
+	zoom: 1;
+	float: left;
+	clear: left;
+	width: 100%;
+}
+.ui-menu .ui-menu-item a {
+	text-decoration:none;
+	display:block;
+	padding:.2em .4em;
+	line-height:1.5;
+	zoom:1;
+}
+.ui-menu .ui-menu-item a.ui-state-hover,
+.ui-menu .ui-menu-item a.ui-state-active {
+	font-weight: normal;
+	margin: -1px;
+}
+
+/* Style pour personalisé l'autocomplete (importer depuis VENG). */
+#header-search ul.ui-autocomplete {
+    top: 3px !important;
+    left: -3px !important;
+    width: 80.5% !important;
+    padding: 0;
+    border-radius: 0 !important;
+    border-color: #e5e5e5;
+    color: #808080;
+    background-color: #FFFFFF;
+    font-size: 10px;
+    z-index: 100;
+    text-align: left;
+}
+
+#header-search ul.ui-autocomplete .ui-menu-item a {
+    padding: 0.3em 0.65em;
+    color: #808080;
+    text-align: left;
+}
+#header-search ul.ui-autocomplete .ui-menu-item a.ui-state-hover {
+    margin: 0;
+    border-radius: 0;
+    border: 0;
+    background-image: none;
+    background-color: #f2f2f2;
+    cursor: pointer;
+}
+
+#header-search ul.ui-autocomplete .ui-menu-item a em {
+    font-style: normal;
+    color: #222222;
+}
+
+#header-search ul.ui-autocomplete .ui-menu-item a span {
+    float: right;
+}

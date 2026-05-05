@@ -1,0 +1,309 @@
+a {
+	color:#FFFFFF;
+}
+.monthlynews a{
+	color:#0000FF;
+}
+.downGradedDiv a{
+	color:#0000FF;
+}
+.titleBlocPli{
+	color:#000000;
+	line-height:32px;
+	height:32px;
+	padding-top:6px;
+	padding-bottom:6px;
+	text-align:center;
+	background-color:#E7E8EA;
+	width:980px;
+	border-bottom:2px solid <?=$this->bgc?>;
+}
+.titleBlocPasPli{
+	color:#000000;
+	line-height:32px;
+	height:32px;
+	padding-top:6px;
+	padding-bottom:6px;
+	text-align:center;
+	background-color:#E7E8EA;
+	width:980px;
+	border-bottom:2px solid #C0C0C0;
+}
+.Title_col1{
+	float:left;
+	width:35%;
+	font-size:11pt;
+	font-weight:normal;
+	text-align:right;
+}
+.Title_col2{
+	float:left;
+	width:15%;
+	font-size:11pt;
+	font-weight:bold;
+	text-align:left;
+}
+.Title_col3{
+	float:left;
+	width:30%;
+	font-size:11pt;
+	text-align:left;
+}
+.Title_col3 span{
+	font-weight:bold;
+}
+.Title_col4{
+	float:left;
+	width:20%;
+	font-size:11pt;
+	text-align:left;
+	color:#0000FF;
+}
+.Title_col4 a{
+	color:#0000FF;
+}
+#CorpsVis,#CorpsVisib,#CorpsTraffic,#CorpsDem{
+	background-color:<?=$this->fondstat?>;
+	width:980px;
+	margin-bottom:0px;
+	text-align:left;
+	font-size:9pt;
+}
+#blocCamVisibilite,#blocVisibilite{
+	width:480px;
+	margin:5px;
+	float:left;
+	margin-top:30px;
+}
+#blocCamProPar,#blocCamDemandesDNOParPays,#blocCamVisParPays,#blocCamDemandesParPays,#blocHistoDemandesDNOParPays,#blocCamVisParContinent,#blocTrafficContinent,#blocTrafficCountry{
+	width:480px;
+	margin:5px;
+	margin-top:10px;
+}
+#blocDemandes,#blocTraffic,#blocVisitesTrueAll{
+	width:480px;
+	margin:5px;
+	margin-top:30px;
+}
+#blocCommPresse,#blocSalon,#blocProduits,#blocCatalogues,#blocTrafficLogo,#blocTrafficProduits,#blocTrafficNews,#blocTrafficBanner{
+	width:240px;
+	margin-left:4px;
+	margin-top:30px;
+	float:left;
+}
+#blocDemandeDoc,#blocDemandeDevis,#blocDemandeWhere,#blocDemandeTel{
+	overflow: auto;
+	width:240px;
+	margin-left:4px;
+	margin-top:30px;
+	float:left;
+	text-align:center;
+}
+#blocDemandeRdv{
+	width:240px;
+	margin-left:370px;
+	margin-top:30px;
+	float:left;
+	text-align:center;	
+}
+#blocDemandeDetail{
+	text-align:center;
+	margin-top:50px;
+}
+#blocDemandeDetail span{
+	font-weight:bold;
+	text-decoration:underline;
+}
+.Title_Graphe{
+	overflow: auto;
+	width:480px;
+	font-family:verdana;
+	font-size:12px;
+	text-align:left;
+	color:#000000;
+	font-weight:bold;
+	margin-bottom:3px;
+	height:20px;
+}
+.Title_GrapheB{
+	overflow: auto;
+	width:480px;
+	font-family:verdana;
+	font-size:12px;
+	text-align:left;
+	color:#FFFFFF;
+	font-weight:bold;
+	margin-bottom:3px;
+}
+.Title_GrapheMini{
+	overflow: auto;
+	width:240px;
+	font-family:verdana;
+	color:#000000;
+	font-weight:bold;
+	margin-bottom:3px;
+	text-align:left;
+}
+span.hide_Title_Graphe{
+	visibility: hidden;
+}
+.alignLeft{
+	text-align: left;
+	position: relative;
+	font-weight: normal;
+	font-size: 8pt;
+}
+span.alignRight{
+	float: right;
+	font-weight: normal;
+	position: relative;
+	text-align: right;
+}
+.SousBlocCol{
+	width:490px;
+	float:left;
+	margin-bottom:10px;
+}
+.SousLigne{
+	width:980px;
+	float:left;
+	margin-bottom:10px;
+	text-align:center;
+}
+.centrerLigne{
+	margin:auto;
+	width:480px;
+}
+.Fleche{
+	clear:both;
+	height:76px;
+	background-color:<?=$this->bgc?>;
+	padding-bottom:10px;
+}
+.Fleche img{
+	display:block;
+	width:980px;
+	height:76px;
+}
+.bigImage{
+	width:480px;
+	height:300px;
+	display:block;
+}
+.bigImageClick{
+	width:480px;
+	height:300px;
+	cursor:pointer;
+	display:block;
+}
+.smallImage{
+	width:240px;
+	height:150px;
+	display:block;
+}
+.Camembert{
+	width:480px;
+	height:150px;
+	display:block;
+}
+.Histo{
+	width:480px;
+	height:328px;
+	display:block;
+	cursor:pointer;
+}
+.imgButton{
+	width:115px;
+	height:18px;
+	cursor:pointer;
+	border:0px;
+	vertical-align:middle;
+}
+.btnSeeDetail{
+	font-size:10px;
+	width:150px;
+}
+.EspaceBtn{
+	font-family:verdana;
+	color:#000000;
+	text-align:right;
+	margin-top:6px;
+}
+.EspaceBtn span{
+	font-weight:bold;
+}
+.EspaceBtnMini{
+	font-family:verdana;
+	color:#000000;
+	text-align:center;
+	margin-top:6px;
+}
+.EspaceBtnMini span{
+	font-weight:bold;
+}
+.BtnDemOn{
+	background-image:url('http://<?=make_url_site($this->langue,"img")?>/images_<?=$this->siteid?>/2ai/fond-bouton-demande.gif');
+	background-repeat:no-repeat;
+	color:#FFFFFF;
+	display:block;
+	font-size:10px;
+	font-family:Verdana;
+	height:35px;
+	margin: 5px auto;
+	margin-bottom:5px;
+	padding-top:5px;
+	text-align:center;
+	text-decoration:none;
+	width:115px;
+}
+.BtnDemOff{
+	background-image:url('http://<?=make_url_site($this->langue, "img")?>/images_<?=$this->siteid?>/2ai/fond-bouton-demande-off.gif');
+	background-repeat:no-repeat;
+	color:#FFFFFF;
+	display:block;
+	font-size:10px;
+	font-family:Verdana;
+	height:35px;
+	margin: 5px auto;
+	margin-bottom:5px;
+	padding-top:5px;
+	text-align:center;
+	text-decoration:none;
+	width:115px;
+}
+.selectPeriode{
+	color:#000000;
+	font-size:13pt;
+	background-color:#FFFFFF;
+	vertical-align:middle;
+	font-weight:bold;
+}
+.detailsGraphes{
+	color:#0000FF;
+	line-height:32px;
+	height:32px;
+	padding-top:6px;
+	padding-bottom:6px;
+	text-align:center;
+	background-color:#E7E8EA;
+	width:980px;
+	font-size:11pt;
+	font-weight:bold;
+}
+.detailsGraphes1{
+    float:left;
+	width:80%;
+	cursor:pointer;
+	text-align:center;
+}
+.exportAll{
+    float:right;
+	width:20%;
+	cursor:pointer;
+	text-align:left;
+	font-weight:normal;
+	margin-left:0 5px;
+}
+.exportAll a{
+	color:#0000FF;
+} 

@@ -1,0 +1,104 @@
+
+* {
+	font-family: Verdana,Arial,Helvetica,sans-serif;
+	font-size: 11px;
+}
+
+.single-block {
+	margin: 20px 60px;
+}
+
+.single-block .title {
+	padding: 4px 10px;
+	margin-top: 20px;
+}
+
+.single-block .dir-info {
+	width: 800px;
+	line-height: 30px;
+	margin: 20px auto;
+	border: 1px solid #CCCCCC;
+	text-align: center;
+}
+
+.single-block .main-table {
+	border-collapse: collapse;
+	margin: 15px auto;
+	width: 600px;
+}
+
+.single-block .main-table .icon {
+	width: 30px;
+}
+
+.single-block .main-table .icon div {
+	line-height:15px;
+	padding:2px 0px;
+	background-color: #E2E3E7;
+	border: none;
+}
+
+.single-block .main-table .total {
+	width: 50px;
+}
+
+.single-block .main-table .total div {
+	line-height:23px;
+	padding:2px 0px;
+	background-color: #E2E3E7;
+	border: none;
+}
+
+.single-block .main-table td {
+	padding: 2px;
+}
+
+.single-block .main-table td.separator {
+	height: 1px;
+	padding: 0px;
+	background-color: #CCCCCC;
+}
+
+.single-block .main-table div {
+	line-height: 20px;
+	padding: 0px 5px;
+	border: 1px solid #E2E3E7;
+	text-align: center;
+}
+
+.single-block .main-table .align-left {
+	text-align: left;
+}
+
+.single-block .main-table .blocking-type {
+	line-height: 25px;
+	background-color: #E2E3E7;
+	border: none;
+}
+
+.single-block .main-table .idv {
+	background-color: #FFFFCC;
+	border: none;
+}
+
+.single-block .main-table .del-visit {
+	background-color: #FFCCCC;
+	border: none;
+}
+
+.single-block .main-table .update-name {
+	background-color: #E6E6FA;
+	border: none;
+}
+
+.single-block .main-table .large {
+	width: 200px;
+}
+
+.ok {
+	color: #33CC33;
+}
+
+.fail {
+	color: #FF0000;
+}

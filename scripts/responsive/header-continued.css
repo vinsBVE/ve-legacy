@@ -1,0 +1,101 @@
+/* Surcharge du body pour ne pas centrer le logo */
+body{
+    text-align : inherit;
+}
+
+/*** imported from : ve_ng:header-language.css ***/
+
+/****************************
+ * Resolution <= 1024
+ ****************************/
+
+@media only screen and (max-width: 1024px){
+
+    #header-language {
+        right:11px;
+        top:32px;
+    }
+    body.responsive > #header-language ul{
+        height: 30px !important;
+        border: 1px solid [FOOTER_COUNTRY_LIST_BORDER_COLOR];
+    }
+    #header-language ul {
+        height: auto;
+        margin: 0px -1px 1px;
+        border: 1px solid [FOOTER_COUNTRY_LIST_BORDER_COLOR];
+    }
+
+    /*** imported from : ve_ng:header-social.css ***/
+    /****************************
+     * Resolution <= 1024
+     ****************************/
+
+    #header-social {
+        display:none;
+    }
+
+    /*** imported from : ve_ng:header-banner.css ***/
+    /****************************
+    * Resolution <= 1024
+    ****************************/
+
+    #header-banner {
+        position: relative;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        width: 100%;
+        display: block;
+        margin:auto;
+    }
+    #header-banner img {
+        width: 100%;
+    }
+
+    /*** imported from : ve_ng:header-links.css ***/
+    /****************************
+    * Resolution <= 1024
+    ****************************/
+    #header-links {
+        font-size: 15px;
+        top: 0;
+        right: 10px;
+    }
+}
+
+/****************************
+* Resolution <= 768
+****************************/
+
+@media only screen and (max-width: 767px){
+    #header-links {
+        top: 5px;
+        font-size: 12px;
+    }
+
+}
+
+/*** imported from : ve_ng:header-banner.css ***/
+/****************************
+* Resolution <= 640
+****************************/
+
+@media only screen and (max-width: 640px){
+    #header-banner {
+        display: none;
+    }
+}
+
+/*** imported from : ve_ng:header-links.css ***/
+/****************************
+* Resolution <= 480
+****************************/
+
+@media only screen and (max-width: 480px){
+    #header-links {
+        top:1px;
+        font-size:11px;
+    }
+
+}

@@ -1,0 +1,74 @@
+/**
+ * Style specifique pour adapter l'affichage pour l'application mobile''.
+ *
+ * @author Ghiles Ihaddadene <ghiles.ihaddadene@virtual-expo.com>
+ */
+
+body.mobile-app #nav,
+body.mobile-app #header,
+body.mobile-app #header-links,
+body.mobile-app #header-banner,
+body.mobile-app #header-baseline,
+body.mobile-app #header-baseline
+body.mobile-app #header-content > h1,
+body.mobile-app #header-content > a,
+body.mobile-app .tooltip-arrow,
+body.mobile-app .myspace-tooltip .close-gray{
+    display: none !important;
+}
+
+body.mobile-app #header-content {
+    padding-bottom: 0;
+    height:0;
+}
+
+/* Element altere par JS, on lui enleve donc sa visibilite. */
+body.mobile-app #header-language {
+    visibility: hidden;
+}
+
+/**
+ * Adaptation du contenu du ficher search.css : Le champ de recherche
+ */
+body.mobile-app #header{
+    margin-bottom:65px;
+}
+
+body.mobile-app #header-search {
+    width: 99%;
+    background: @white@;
+    border: #a2a8ad solid 1px;
+    right: 50%;
+    bottom: -50px;
+    margin: 0 -40% 0 0;
+    padding: 5px 0;
+}
+
+body.mobile-app #header-search input {
+    width: 69%;
+    margin:0 0 0 2px;
+}
+
+body.mobile-app .header-search-buttons {
+    float:right;
+    margin-right:5px;
+}
+
+body.mobile-app .qtip{
+    width: 100%;
+}
+
+body.mobile-app .ui-tooltip-content{
+    top: 40px;
+    width: 90%;
+    margin: auto;
+}
+
+body.mobile-app .myspace-tooltip{
+    margin-top: 0;
+}
+
+/* Le fil d'ariane doit être cache */
+body.mobile-app .breadcrumbs {
+    display : none;
+}

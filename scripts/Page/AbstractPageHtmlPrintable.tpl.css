@@ -1,0 +1,20 @@
+body {
+	background-color: #FFFFFF !important;
+}
+
+#MainWrapper {
+	overflow: hidden;
+	width: 260mm;
+	height: 376mm;
+	margin: 0 auto;
+	background-color: #FFFFFF;
+	text-align: left;
+}
+
+#Center {
+	overflow: hidden;
+}
+
+* html #Center {
+	width: 260mm;
+}

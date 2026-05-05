@@ -1,0 +1,12 @@
+.container {
+	position: relative;
+	padding: 10px;
+}
+
+.pos_left {
+	position: relative;
+}
+
+.pos_right {
+	float: right;
+}

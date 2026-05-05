@@ -1,0 +1,64 @@
+##
+## Configuration des validateurs de Legacy.
+##
+---
+
+# Format du nom des branches git
+- name: BranchName
+  severity: warning
+
+# Vérification des espaces en fin de ligne.
+- name: EolSpaces
+  severity: blocking
+  include: ["*.yml", "*.ini", "*.php", "*.phtml", "*.css", "*.js", "*.sql"]
+  exclude: &jsExcludes
+    - lib
+    - /ve-commons-statics/build
+    - /ve-commons-statics/js/modules
+    - /ve-commons-statics/js/application/common/components
+    - /ve-commons-statics/js/application/common/ve/ve-framework-*.js
+    - /ve-commons-statics/builder
+    - "*.min.js"
+
+# Balises de conflits git
+- name: GitConflictsMarks
+  severity: warning
+  include: ["*.yml", "*.ini", "*.php", "*.phtml", "*.css", "*.js", "*.sql"]
+  exclude:
+    <<: *jsExcludes
+
+# Vérification des mots-clés interdits en javascript
+- name: JsForbiddenWords
+  severity: warning
+  include: ["*.js", "*.phtml"]
+  exclude: &jsExcludes
+    <<: *jsExcludes
+
+# Empêche le push sur "master" si le dernier commit ne comporte pas le texte "MEP".
+- name: MasterCommit
+  severity: blocking
+
+# Vérification de la syntaxe du fichier php
+- name: PhpLint
+  severity: blocking
+  include: ["*.php", "*.phtml"]
+
+# Vérification TODOs
+- name: Todos
+  severity: warning
+  include: ["*.yml", "*.ini", "*.php", "*.phtml", "*.css", "*.js", "*.sql"]
+  exclude:
+    <<: *jsExcludes
+
+# Encodage des fichiers source utf8
+- name: Utf8Encoding
+  severity: blocking
+  include: ["*.yml", "*.ini", "*.php", "*.phtml", "*.css", "*.js", "*.sql"]
+
+# Vérifications spécifiques VE sur les scripts js ('var' dans les for(...), par ex.)
+- name: VeJsLint
+  severity: blocking
+  include: ["*.js"]
+  exclude:
+    <<: *jsExcludes
+

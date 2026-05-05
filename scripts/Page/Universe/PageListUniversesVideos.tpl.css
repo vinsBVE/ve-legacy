@@ -1,0 +1,16 @@
+.universes-list {
+	float: left;
+	width: 49%;
+}
+
+.preview-video-product-list {
+	float: right;
+	width: 49%;
+	margin-top: 8px;
+}
+
+h1#homepage {
+    padding: 50px 0 10px;
+    font: normal 25px 'Century Gothic', Verdana, sans-serif;
+    color: [LINK_TITLE_COLOR];
+}

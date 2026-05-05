@@ -1,0 +1,23 @@
+td#clickThroughFormCompanyLogo {
+	text-align: center;
+	background-color:#FFFFFF;
+}
+#clickThroughFormCompanyLogo img{
+	margin-top:10px;
+	margin-bottom:10px;
+}
+
+
+td#clickThroughFormMessages {
+	text-align:center;
+	background-color:#FFFFFF;
+	color:#808080;
+	border-top:1px solid #808080;
+	padding-top:10px;
+	padding-bottom:10px;
+	padding-left:5px;
+	padding-right:5px;
+}
+#clickThroughDialog table{
+	background-color:#FFFFFF;
+}

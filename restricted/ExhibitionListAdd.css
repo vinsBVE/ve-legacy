@@ -1,0 +1,49 @@
+table{margin:0px;}
+form{margin:0px;}
+body{margin:0px;}
+
+#titre{
+    padding-top:10px;
+    margin:0px;
+    font-size:14px;
+    font-weight:bold;
+    text-align:center;
+    height:40px;
+    color:white;
+}
+#rechercheDiv{
+    border:#777777 solid 1px;
+    height:30px;
+    padding:0px;
+    padding-top:10px;
+    width:90%;
+    background:#EEEEEE;
+    text-align:center;
+    font-weight:bold;
+}
+#zeroResultat{
+    color:red;
+    margin:30px;
+    margin-top:20px;
+    margin-bottom:0px;
+    font-size:14px;
+    font-weight:bold;
+}
+#incitationAjout{
+    margin:20px;
+    font-size:12px;
+}
+#petitFormulaireSalon{
+    width:500px;
+}
+#petitFormulaireSalon td{
+    background-color:#EEEEEE;
+    padding:5px;
+    text-align:left;
+}
+#ajoutDirect{
+	padding:20px;
+	font-size:11px;
+}
+#ajoutDirect a{	color:#0000FF;}
+#ajoutDirect a:hover{text-decoration:underline;}

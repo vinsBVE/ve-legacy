@@ -1,0 +1,127 @@
+#home-products {
+    margin: 20px 0 0;
+}
+
+.universes-list {
+    overflow: visible;
+    float: left;
+    width: 79%;
+}
+
+.universes-list table{
+    width:100%;
+}
+
+.universes-list table .col{
+    width:50%;
+}
+* html .universes-list {
+    width: 77%;
+}
+.left-border-di{
+    min-height:900px;
+    margin-bottom:0px;
+}
+.left-border-ne,.left-border-ae,.left-border-me{
+    min-height:700px;
+    margin-bottom:0px;
+}
+.recent-products-list {
+    overflow: visible;
+    float: right;
+    width: 20%;
+    margin-top: 10px;
+}
+
+h1 .as-title{
+    font-size:12px;
+    font-weight:bold;
+}
+
+.universes-thumb{
+    display: none;
+}
+
+
+/*******************************************************************************
+ ****                      Responsive Design                                ****
+ *******************************************************************************/
+
+/****************************
+ * Resolution <= 1024
+ ****************************/
+
+@media only  screen and (max-width: 1024px) {
+
+    /* On repasse le panneau à la verticale*/
+    .universes-list{
+        max-width:100%;
+    }
+    .left-border-ne,.left-border-ae,.left-border-me{
+        min-height:inherit;
+    }
+
+
+    /* Affichage des images en tête d'univers */
+    .universes-list .home{
+        /*padding:0 0 0 100px;*/
+    }
+
+    .universes-list ul {
+        padding: 15px 0 0 15px;
+        border-left: [SITE_GRAY] dashed 1px;
+        border-bottom: [SITE_GRAY] dashed 1px;
+    }
+    .universes-list ul li {
+        font: normal 12px "Century Gothic", Verdana, sans-serif;
+        padding: 0 0 15px;
+    }
+
+    .universes-list ul li:last {
+        border-right: [SITE_GRAY] dashed 1px;
+    }
+    .universes-list ul a {color: grey;}
+
+    .universes-thumb{
+        display: initial;
+        vertical-align: middle;
+        margin: 0 15px 0 0;
+    }
+
+    .left-border-di{
+        min-height:0;
+    }
+
+
+}
+
+
+
+
+
+/****************************
+ * Resolution <= 968
+ ****************************/
+
+@media only screen and (max-width: 968px){
+
+    /* Passage des nouveaux produits d'un panneau vertical au panneau horizontal*/
+    .universes-list{
+        width:100%;
+    }
+
+}
+
+
+
+/****************************
+ * Resolution <= 640
+ ****************************/
+
+@media only screen and (max-width: 640px){
+
+    /* On cache le paneau des nouveaux produits */
+    .recent-products-list {
+        display : none;
+    }
+}

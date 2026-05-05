@@ -1,0 +1,48 @@
+#dhtmlgoodies_xpPane{
+	background-color:#7190E0;
+	float:left;
+	width:200px;
+	padding-bottom: 147px;
+}
+#dhtmlgoodies_xpPane .dhtmlgoodies_panel{
+	margin-left:10px;
+	margin-right:10px;
+	margin-top:10px;	
+}
+#dhtmlgoodies_xpPane .panelContent{
+	font-size:8pt;
+	background-image:url([IMG_URL]2ai/tools/bg_pane_right.gif);
+	background-position:top right;
+	background-repeat:repeat-y;
+	border-left:1px solid #FFFFFF;
+	border-bottom:1px solid #FFFFFF;	
+	padding-left:2px;
+	padding-right:2px;
+	overflow:hidden;
+	position:relative;
+}
+#dhtmlgoodies_xpPane .panelContent div{
+	position:relative;
+}
+#dhtmlgoodies_xpPane .dhtmlgoodies_panel .topBar{
+	background-image:url([IMG_URL]2ai/tools/bg_panel_top_right.gif);
+	background-repeat:no-repeat;
+	background-position:top right;
+	height:25px;
+	padding-right:5px;
+	cursor:pointer;
+}
+#dhtmlgoodies_xpPane .dhtmlgoodies_panel .topBar span{
+	line-height:25px;
+	vertical-align:middle;
+	font-family:verdana,arial,sans-serif;
+	font-size:9pt;
+	color:#215DC6;
+	font-weight:bold;
+	float:left;
+	padding-left:5px;
+}
+#dhtmlgoodies_xpPane .dhtmlgoodies_panel .topBar img{
+	float:right;
+	cursor:pointer;
+}

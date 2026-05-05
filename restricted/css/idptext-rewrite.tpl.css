@@ -1,0 +1,39 @@
+/* Style des IPDText bloqués */
+.warning {
+    background-color: #FFFFFF;
+    border: 1px solid red;
+    color: red;
+    font: 14px bold Verdana;
+    margin: 2px 0;
+    padding: 5px;
+    display: block;
+}
+.warning.link-idp {
+    margin: 2px auto;
+    width: 510px;
+}
+.warning.search-definition {
+    width: 580px;
+}
+.warning.tooltip {
+    width: 390px;
+}
+
+.locked-textarea {
+    position: relative;
+}
+
+.locked-textarea-overlay {
+    background-color: #FFFFFF;
+    display: block;
+    opacity : 0.50;
+    -moz-opacity : 0.50;
+    -ms-filter: "alpha(opacity=50)"; /* IE 8 */
+    filter : alpha(opacity=50); /* IE < 8 */
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    z-index: 20;
+}

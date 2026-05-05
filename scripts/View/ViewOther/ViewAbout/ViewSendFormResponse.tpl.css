@@ -1,0 +1,9 @@
+#closeMsg{
+	font-size : 12px;
+	height:400px; 
+	text-align:center;
+	font-family:Verdana, Arial;
+}
+#closeMsg a{
+	text-decoration:none
+}

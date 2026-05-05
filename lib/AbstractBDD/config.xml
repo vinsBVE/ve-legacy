@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <table code="table1" db="db1" priorite="1">
+        <sqlwrite>
+	        <www>SQL1, SQL2</www>
+   		    <admin>SQL1, SQL2</admin>
+		    <dev>SQL4, SQL5</dev>
+	    </sqlwrite>
+	    <sqlread>
+	        <www>SQL2, SQL3</www>
+		    <admin>SQL5</admin>
+		    <dev>SQL5</dev>
+	    </sqlread>
+    </table>
+    <table code="table2" db="db1, db2" priorite="2">
+        <sqlwrite>
+	        <www>SQL4, SQL5</www>
+		    <admin>SQL4, SQL5</admin>
+		    <dev>SQL4, SQL5</dev>
+	    </sqlwrite>
+	    <sqlread>
+	        <www>SQL5</www>
+		    <admin>SQL5</admin>
+		    <dev>SQL5</dev>
+	    </sqlread>
+     </table>
+</config>

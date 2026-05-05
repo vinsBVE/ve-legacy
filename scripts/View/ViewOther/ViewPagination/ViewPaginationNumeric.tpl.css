@@ -1,0 +1,64 @@
+.numeric {
+    float: right;
+    font: 16px "Century Gothic",Verdana,sans-serif;
+    height: 80px;
+    margin: 20px 0 0 0;
+    overflow: hidden;
+}
+.numeric a,
+.numeric span {
+    color: #828387;
+    height: 29px;
+    line-height: 29px;
+    margin: 36px 5px 3px;
+    min-width: 15px;
+    overflow: hidden;
+    padding: 0 3px;
+}
+.numeric span, .numeric a {
+    float: left;
+    text-align: center;
+}
+.numeric a span {
+    line-height: 20px;
+    margin: 0;
+    padding: 0 5px;
+}
+.numeric a:hover {
+    background: url("[IMG_URL]new-graphics/result-tab/pagination/hachure-5px.gif") repeat scroll 0 0 transparent;
+}
+.numeric a.current:hover {
+    background: none repeat scroll 0 0 transparent;
+}
+.numeric .current {
+    cursor: default;
+    font-weight: bold;
+}
+.numeric .previous {
+    background: url("[IMG_URL]new-graphics/result-tab/pagination/hachure-5px.gif") repeat scroll 0 0 transparent;
+    font-size: 22px;
+    height: 20px;
+    line-height: 20px;
+    margin: 36px 5px 3px;
+    padding: 4px 0 5px 3px;
+    text-align: right;
+}
+.numeric .previous span {
+    margin-right: 5px;
+    padding: 0 1px;
+}
+.numeric .next {
+    font-size: 22px;
+    height: 65px;
+    line-height: 100px;
+    margin: 0 0 0 10px;
+    max-width: 140px;
+    padding: 0 0 0 5px;
+    text-align: left;
+}
+.numeric .next span {
+    float: right;
+    height: 65px;
+    line-height: 100px;
+    margin-left: 5px;
+}

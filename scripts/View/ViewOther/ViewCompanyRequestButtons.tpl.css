@@ -1,0 +1,103 @@
+.new_button {
+	float: left;
+	margin-right:2%;
+	width:23%;
+}
+
+/* Nouveaux boutons demandes stand produit */
+.large-button-p, 
+.large-button-px {
+	border: none;
+	float: left;
+	font-family: Century Gothic, Arial, sans-serif;
+	font-size: 16px;
+	height: 30px;
+	padding-right: 0;
+	margin: 0 0 15px;
+	width: 165px;
+	text-align:center;
+	text-transform: uppercase;
+	line-height:normal;
+}
+
+.large-button-p:hover {
+    color: #000;
+}
+
+ .large-button, 
+ .large-button-x
+{
+    float: left;
+    padding-right: 0;
+    margin: 0 auto 8px auto;
+    width: 103px;
+    text-align:center;
+    line-height:11px;
+}
+.new_button .large-button:hover, 
+.new_button .large-button-x:hover {
+    background-position: 0 -37px;
+}
+
+/* Voir si on supprime ? */
+.new_button .large-button span, 
+.new_button .large-button-x span {
+	display: block;
+	width: 100%;
+}
+/* ff hack */
+html:not([lang*=""]) .new_button .large-button span,
+html:not([lang*=""]) .new_button .large-button-x span {
+	padding-bottom: 3px;
+	display: block;
+	width: 100%;	
+}
+.new_button img{
+	margin: 0 0 8px 0;
+}
+/*********************The Css for the buttons before***************************************/
+.companyRequestButton .large-button-ex{
+	float: left;
+	padding-right: 0;
+	margin: 0 0 8px 0;
+}
+.companyRequestButton .large-button-ex div{
+	background-repeat: no-repeat;
+	float:right;
+	height:23px;
+	padding-right:15px;
+}
+.companyRequestButton .large-button-ex:hover{
+	background-position: 0 -23px;
+}
+
+li.companyRequestButton img{
+	margin: 0 0 8px -15px;
+}
+
+.stand-actions-list {
+	white-space: nowrap;
+}
+ul.stand-actions-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	width: 203px;
+	float: right;
+}
+ul.stand-actions-list-hor {
+	list-style: none;
+	display:inline;
+	margin: 0;
+	padding: 0;
+	width: 203px;
+	float: right;
+}
+ul.stand-actions-list li{
+	/*height: 26px;*/
+}
+ul.stand-actions-list-hor {
+	list-style: none outside none;
+	margin: 0;
+	padding: 0;
+	}

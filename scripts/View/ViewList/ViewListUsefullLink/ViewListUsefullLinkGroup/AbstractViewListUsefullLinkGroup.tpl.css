@@ -1,0 +1,52 @@
+.link-group{
+	margin-bottom: 20px;
+}
+
+.link-group .group-title {
+	text-align: left;
+	padding: 8px;
+	font-size: 15px;
+	color: [LINK_COLOR];
+	float: left;
+}
+
+.link-group .main-div {
+	border-top: 1px solid [TEXT_LIGHT_GRAY];
+	clear: left;
+}
+
+.link-group .main-div tr {
+	height: 35px;
+}
+
+.link-group .main-div td {
+	padding: 2px;
+	width: 90px;
+}
+
+.link-group .main-div a {
+	color: [TEXT_DARK_GRAY];
+	text-decoration: none;
+	font-size: 12px;
+}
+
+.link-group .main-div a:hover {
+	color: [LINK_HOVER];
+}
+
+.link-group .main-div .sub-group {
+	width: 320px;
+	padding: 4px 10px;
+	text-align: left;
+}
+
+.link-group .main-div .sub-group font.red{
+	color: #FF0000;
+}
+
+.link-group .main-div span {
+	color: [FG_COLOR];
+	font-weight: bold;
+	font-size: 12px;
+}
+

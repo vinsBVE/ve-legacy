@@ -1,0 +1,122 @@
+.small-button, 
+.large-button, 
+.large-button-x, 
+.large-button-ex {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	background-color: transparent;
+	height: 37px;
+	margin: 5px 0;
+	/*padding-right: 6px;*/
+	font: bold [TEXT_SMALL_SIZE]/20px Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+	border: none;
+	text-align: right;
+	cursor: pointer;
+}
+.dynamic-button {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	background-color: transparent;
+	height: 23px;
+	margin: 5px 0;
+	padding-right: 6px;
+	font: bold [TEXT_SMALL_SIZE]/20px Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+	border: none;
+	text-align: right;
+	cursor: pointer;
+}
+
+.large-button-x {
+	cursor:auto;
+}
+.small-button:hover, .large-button:hover, .dynamic-button:hover, .dynamic-button a:hover{
+	background-position: 0 -37px;
+	color: #FFFFFF;
+}
+.large-button-ex:hover{
+	background-position: 0 -23px;
+}
+
+.small-button {
+	width: 130px;
+	background-image: url('[IMG_URL]layout/button-small.gif');
+}
+.dynamic-button{
+	width: 100%;
+}
+
+ul.buttons {
+	white-space: nowrap;
+	list-style: none;
+}
+
+ul.buttons img {
+	margin-left: 5px;
+	vertical-align: middle;
+}
+
+ul.buttons a {
+	color: #FFFFFF;
+}
+
+/* Image boutons demande de la page stand produit */
+.large-button-p {
+	background: url('[IMG_URL]new-graphics/tabs/stand-request-button.gif') no-repeat center top;
+	color: [TEXT_DARK_GRAY];
+	font-weight: bold;
+	margin-right:20px;
+    cursor: pointer;
+}
+.large-button-px {
+	background: url('[IMG_URL]new-graphics/tabs/stand-request-button.gif') no-repeat center bottom;
+	color: [TEXT_LIGHT_GRAY];
+	font-weight: normal;
+	margin-right:20px;
+	cursor: default;
+}
+
+/* Boutons demandes de la page stand news */
+.large-button {
+	width: 180px;
+	background-image: url('/images_[SITE_ID]/layout/button-large-x.gif');
+	margin-right:20px;
+}
+.large-button-x {
+	width: 180px;
+	background-image: url('/images_[SITE_ID]/layout/button-large-grey.gif');
+	margin-right:20px;
+}
+
+/* Image boutons demande de la page catalogue */
+.large-button-ex {
+	height:23px;
+	width: 180px;
+	background-image: url('[IMG_URL]layout/button-large.gif');
+	margin-right:20px;
+}
+
+.dynamic-button{
+	width: 100%;
+}
+
+ul.buttons {
+	white-space: nowrap;
+	list-style: none;
+}
+
+ul.buttons img {
+	margin-left: 5px;
+	vertical-align: middle;
+}
+
+ul.buttons a {
+	color: #FFFFFF;
+}
+#button-container{
+	padding:0;
+	width:100%;
+	text-align:left;
+	clear:both;
+}

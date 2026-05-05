@@ -1,0 +1,246 @@
+#content{
+    text-align: left;padding:10px; padding-top:0px;
+}
+#bodyInterfacePrincipale{
+	background-color:#3246C8; 
+	color:#FFFFFF; 
+	text-align: center;
+}
+#bodyInterfaceSecondaire{
+	padding:10px;
+	background-color:#3246C8; 
+}
+
+body  { 
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    font: 12px Verdana, sans-serif;
+    background-color: #E6E7F0;
+    color:#000000;
+}
+ul{
+	margin-bottom:0px;
+}
+table{  margin:auto; border-collapse: collapse; }
+span.success{text-align: left;background-color: green;width:100%;}
+span.error{text-align: left;background-color: red;width:100%;}
+div.success {
+    width:100%;
+    background-color: green;        
+    float:left;
+    height:2em;
+    line-height:2em;
+}
+div.error {
+    width:100%;
+    background-color: red;
+    float:left;
+    height:2em;
+    line-height:2em;
+}
+div.waiting {
+    float:left;
+    height:2em;
+    line-height:2em;
+}			
+div.right {
+    float:right;
+    margin-top:-15px;
+}
+div.spacer{
+    clear:both;
+}
+.important {
+    /*color: red;*/
+    color: #BF924E;
+    font-weight: bold;
+}
+
+/*-------------------------*/
+.logNouveau{
+	background-color:#FAFAFA;
+	border: 2px solid #C6C7D0;
+	margin:3px;
+	padding:7px;
+	color:black;
+	font-weight:bold;
+}
+.logNormal{
+	margin-left:10px;
+	font-size:10px;
+	color:black;
+	width:200%;
+}
+.logInquiet{
+	margin-left:10px;
+	font-size:10px;
+	color:orange;
+	width:200%;
+}
+.logDiscret{
+	margin-left:10px;
+	font-size:8px;
+	color:#CACACA;
+	width:200%;
+}
+.logErreur{
+	margin-left:10px;
+	font-size:10px;	
+	color:red;
+}
+.logYoupi{
+	margin-left:10px;
+	font-size:10px;
+	color:green;
+}
+.logNeutre{
+	margin-left:10px;
+	font-size:10px;	
+	color:blue;
+}
+.divInterfaceLog{
+	background-color:#8A93FF;
+	border: 2px groove #BBBBFF;
+	margin:10px;
+	padding:20px;
+
+	color:white;
+	font-weight:bold;
+}
+
+/*-------------------------*/
+.titre{
+	font-family: Verdana;
+	color:white;
+	font-size:20px;
+	padding-bottom:30px;
+}
+.titreSombre{
+	font-family: Verdana;
+	color:#333333;
+	font-size:20px;
+	padding-bottom:10px;
+}
+.txt{
+	font-family: Verdana;
+	color:black;
+	font-size:12px;
+}
+.lien{
+	font-family: Verdana;
+	color:grey;
+	font-size:9px;
+	text-decoration:underline;
+}
+.bouton{
+	width:73px; 
+	margin:3px;
+}
+.boutonSansTaille{
+	margin:3px;
+}
+.sortcol {
+	cursor: pointer;
+	padding-right: 20px;
+	background-repeat: no-repeat;
+	background-position: right center;
+}
+.sortasc {
+	background-color: #DDFFAC;
+	background-image: url(img/up.gif);
+}
+.sortdesc {
+	background-color: #B9DDFF;
+	background-image: url(img/down.gif);
+}
+.nosort {
+	cursor: default;
+}
+/*
+Pour le clic droit
+*/
+.itemMenu {
+	text-align:left;
+	font-family:verdana;
+	font-size:11px;
+	background-color:menu;
+	color:black;
+}
+.itemMenuOn {
+	text-align:left;
+	font-family:verdana;
+	font-size:11px;
+	background-color:highlight;
+	color:white;
+}
+/*
+pour les grosses div
+*/
+.moitie{
+	position:relative; 
+	width:47%; 
+	text-align:left;	
+	
+}
+.gauche{
+	left:10px;
+}
+.FloatGauche{
+	position:relative; 
+	float:left; 
+}
+.FloatDroit{
+	position:relative; 
+	float:right; 
+}
+.divNbRelance{
+	position: absolute; 
+	right : 10px; 
+	top : 6px; 
+	width : 150px; 
+	height : 20px; 
+	color : red;
+	text-align : right;
+	font-size:12px;
+	font-weight:bold;
+}
+/* --------------------------- */
+#leTableauMobileVerticalement{
+	position:absolute;
+	z-index:3;
+	left:10px;
+	border-color:#FFFFFF;
+	font-size:11px;
+}
+#leTableauGeneral{
+	position: relative;
+	left:0px;
+	z-index:2;
+	font-size:11px;
+	border-color:#FFFFFF;
+}
+
+
+/*
+pour les classe filtre
+*/
+.searchChamp{
+	color:#A45200;
+	font-size:11px;	
+	margin:0px;
+	
+}
+.SearchChamp{
+	color:#A45200;
+	padding:0px; 
+	margin:0px;
+	font-size:11px;	
+}
+.searchTableTr{
+	margin:0px; padding:0px;
+	border:0px;
+}
+.filtresActifs{
+	color:#8BCB34;
+}

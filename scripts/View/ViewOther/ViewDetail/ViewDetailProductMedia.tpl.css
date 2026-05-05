@@ -1,0 +1,132 @@
+div#PopupProductMedia {
+	background-color: white;
+	padding: 15px 5px;
+}
+
+div#PopupProductMedia  table{
+	width: 100%;
+}
+
+div#PopupProductMedia  table table{
+	width: 100%;
+}
+
+td#productMediaLogo {
+	width: 170px;
+}
+
+td#productMediaName  {
+	vertical-align: bottom;
+	padding-left: 15px;
+	text-align: left;
+	font-size: 15px;
+	color: #828282;
+}
+
+td#productMediaName div{
+	width: 90%;
+	border-bottom: 1px solid black;
+	padding-bottom: 10px;
+}
+
+td#ProductMediaListArea, td#MediaIndexArea {
+	padding-top: 15px;
+}
+
+td#MediaIndexArea {
+	text-align: center;
+	height: 400px;
+}
+
+td#ProductMediaListArea {
+	vertical-align: top;
+	text-align: center;
+}
+
+div.product-media ul {
+	height: 400px;
+	overflow-x:hidden;
+	overflow-y:auto;
+}
+
+div.product-media li{
+	list-style-type:none;
+	width: 150px;
+	margin: 6px;
+	padding: 5px 0;
+	border: 2px solid #DCDCDC;
+}
+
+div.product-media li .play-icon{
+	position: absolute;
+	border-left: 20px solid #FFFFFF;
+	border-top: 10px solid transparent;
+	border-bottom: 10px solid transparent;
+	z-index: 100;
+	margin-left: 65px;
+	font-size: 0px;
+	_border-top-color: pink;
+	filter: chroma(color=pink);
+	_border-bottom-color: pink;
+}
+
+div.product-media li .background-layer{
+	width: 150px;
+	position: absolute;
+	background-color: #808080;
+	*margin-left: 0px;
+	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+	filter: alpha(opacity=50);	
+	opacity: 0.7;
+}
+
+div.product-media li.highlightmedia{
+	border: 2px solid #F4AC43;
+}
+
+div#media-index-container {
+	text-align:center;
+	width: 700px;
+	margin: 0 auto;
+}
+
+div#media-index-container img{
+	width: 700px;
+	overflow: auto;
+}
+
+div#media-index-container .update-message {
+	width: 480px;
+	height: 190px;
+	background-color: #000000;
+	padding-top: 170px;
+	margin: 0 auto;
+	cursor: pointer;
+	_padding-bottom: 170px;
+}
+
+div#media-index-container .update-message a {
+	color: #FFFFFF;
+}
+
+/* next media btn */
+.mediashow-btn {
+	position: absolute;
+	top: 200px;
+	display: none;
+	width: 50px;
+	height: 50px;
+	border: none;
+	z-index: 1;
+	cursor: pointer;
+}
+
+div.mediashow-btn-prev {
+	left: 230px;
+	background: url("[IMG_URL]layout/arrow-left.png") no-repeat scroll 0 0 transparent;
+}
+
+div.mediashow-btn-next {
+	right: 55px;
+	background: url("[IMG_URL]layout/arrow-right.png") no-repeat scroll 0 0 transparent;
+}

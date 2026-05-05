@@ -1,0 +1,4 @@
+bin_PROGRAMS=serialexec
+
+serialexec_SOURCES= ../sources/main.cpp ../sources/circbuffer.cpp ../sources/circbuffer.h ../sources/clientSocket.cpp ../sources/clientSocket.h ../sources/linkedlist.h ../sources/TStack.cpp ../sources/TStack.h
+

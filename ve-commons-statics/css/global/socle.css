@@ -1,0 +1,900 @@
+/***********************************************/
+/*                                             */
+/*            /!\ NE PAS MODIFIER              */
+/*     (en cas de doute aller voir Gilles)     */
+/*                                             */
+/***********************************************/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+html {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+caption, th, td {
+  text-align: left;
+  font-weight: normal;
+  vertical-align: middle;
+}
+
+q, blockquote {
+  quotes: none;
+}
+q:before, q:after, blockquote:before, blockquote:after {
+  content: "";
+  content: none;
+}
+
+a img {
+  border: none;
+}
+
+article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary {
+  display: block;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 0.75em;
+  line-height: 1.5em;
+}
+
+.container, .container-wide {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+.container {
+  width: 95%;
+  max-width: 1920px;
+}
+
+[class^="col-"], [class*=" col-"] {
+  width: 100%;
+  float: left;
+  padding-left: 25px;
+  padding-right: 25px;
+  box-sizing: border-box;
+}
+
+.row {
+  margin-left: -25px;
+  margin-right: -25px;
+}
+.row:before, .row:after {
+  content: " ";
+  display: block;
+}
+.row:after {
+  clear: both;
+}
+
+.row.collapse {
+  margin-left: 0;
+  margin-right: 0;
+}
+.row.collapse > [class*="col-"] {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (min-width: 768px) {
+  .col-xs-fifth {
+    width: 20%;
+  }
+
+  .col-xs-1 {
+    width: 8.33333%;
+  }
+
+  .col-xs-offset-1 {
+    margin-left: 8.33333%;
+  }
+
+  .col-xs-2 {
+    width: 16.66667%;
+  }
+
+  .col-xs-offset-2 {
+    margin-left: 16.66667%;
+  }
+
+  .col-xs-3 {
+    width: 25%;
+  }
+
+  .col-xs-offset-3 {
+    margin-left: 25%;
+  }
+
+  .col-xs-4 {
+    width: 33.33333%;
+  }
+
+  .col-xs-offset-4 {
+    margin-left: 33.33333%;
+  }
+
+  .col-xs-5 {
+    width: 41.66667%;
+  }
+
+  .col-xs-offset-5 {
+    margin-left: 41.66667%;
+  }
+
+  .col-xs-6 {
+    width: 50%;
+  }
+
+  .col-xs-offset-6 {
+    margin-left: 50%;
+  }
+
+  .col-xs-7 {
+    width: 58.33333%;
+  }
+
+  .col-xs-offset-7 {
+    margin-left: 58.33333%;
+  }
+
+  .col-xs-8 {
+    width: 66.66667%;
+  }
+
+  .col-xs-offset-8 {
+    margin-left: 66.66667%;
+  }
+
+  .col-xs-9 {
+    width: 75%;
+  }
+
+  .col-xs-offset-9 {
+    margin-left: 75%;
+  }
+
+  .col-xs-10 {
+    width: 83.33333%;
+  }
+
+  .col-xs-offset-10 {
+    margin-left: 83.33333%;
+  }
+
+  .col-xs-11 {
+    width: 91.66667%;
+  }
+
+  .col-xs-offset-11 {
+    margin-left: 91.66667%;
+  }
+
+  .col-xs-12 {
+    width: 100%;
+  }
+
+  .col-xs-offset-12 {
+    margin-left: 100%;
+  }
+}
+/* Small Devices, Tablets */
+@media only screen and (min-width: 1024px) {
+  .col-sm-fifth {
+    width: 20%;
+  }
+
+  .col-sm-1 {
+    width: 8.33333%;
+  }
+
+  .col-sm-offset-1 {
+    margin-left: 8.33333%;
+  }
+
+  .col-sm-2 {
+    width: 16.66667%;
+  }
+
+  .col-sm-offset-2 {
+    margin-left: 16.66667%;
+  }
+
+  .col-sm-3 {
+    width: 25%;
+  }
+
+  .col-sm-offset-3 {
+    margin-left: 25%;
+  }
+
+  .col-sm-4 {
+    width: 33.33333%;
+  }
+
+  .col-sm-offset-4 {
+    margin-left: 33.33333%;
+  }
+
+  .col-sm-5 {
+    width: 41.66667%;
+  }
+
+  .col-sm-offset-5 {
+    margin-left: 41.66667%;
+  }
+
+  .col-sm-6 {
+    width: 50%;
+  }
+
+  .col-sm-offset-6 {
+    margin-left: 50%;
+  }
+
+  .col-sm-7 {
+    width: 58.33333%;
+  }
+
+  .col-sm-offset-7 {
+    margin-left: 58.33333%;
+  }
+
+  .col-sm-8 {
+    width: 66.66667%;
+  }
+
+  .col-sm-offset-8 {
+    margin-left: 66.66667%;
+  }
+
+  .col-sm-9 {
+    width: 75%;
+  }
+
+  .col-sm-offset-9 {
+    margin-left: 75%;
+  }
+
+  .col-sm-10 {
+    width: 83.33333%;
+  }
+
+  .col-sm-offset-10 {
+    margin-left: 83.33333%;
+  }
+
+  .col-sm-11 {
+    width: 91.66667%;
+  }
+
+  .col-sm-offset-11 {
+    margin-left: 91.66667%;
+  }
+
+  .col-sm-12 {
+    width: 100%;
+  }
+
+  .col-sm-offset-12 {
+    margin-left: 100%;
+  }
+}
+/* Medium Devices, Desktops */
+@media only screen and (min-width: 1279px) {
+  .col-md-fifth {
+    width: 20%;
+  }
+
+  .col-md-1 {
+    width: 8.33333%;
+  }
+
+  .col-md-offset-1 {
+    margin-left: 8.33333%;
+  }
+
+  .col-md-2 {
+    width: 16.66667%;
+  }
+
+  .col-md-offset-2 {
+    margin-left: 16.66667%;
+  }
+
+  .col-md-3 {
+    width: 25%;
+  }
+
+  .col-md-offset-3 {
+    margin-left: 25%;
+  }
+
+  .col-md-4 {
+    width: 33.33333%;
+  }
+
+  .col-md-offset-4 {
+    margin-left: 33.33333%;
+  }
+
+  .col-md-5 {
+    width: 41.66667%;
+  }
+
+  .col-md-offset-5 {
+    margin-left: 41.66667%;
+  }
+
+  .col-md-6 {
+    width: 50%;
+  }
+
+  .col-md-offset-6 {
+    margin-left: 50%;
+  }
+
+  .col-md-7 {
+    width: 58.33333%;
+  }
+
+  .col-md-offset-7 {
+    margin-left: 58.33333%;
+  }
+
+  .col-md-8 {
+    width: 66.66667%;
+  }
+
+  .col-md-offset-8 {
+    margin-left: 66.66667%;
+  }
+
+  .col-md-9 {
+    width: 75%;
+  }
+
+  .col-md-offset-9 {
+    margin-left: 75%;
+  }
+
+  .col-md-10 {
+    width: 83.33333%;
+  }
+
+  .col-md-offset-10 {
+    margin-left: 83.33333%;
+  }
+
+  .col-md-11 {
+    width: 91.66667%;
+  }
+
+  .col-md-offset-11 {
+    margin-left: 91.66667%;
+  }
+
+  .col-md-12 {
+    width: 100%;
+  }
+
+  .col-md-offset-12 {
+    margin-left: 100%;
+  }
+}
+/* Large Devices, Wide Screens */
+@media only screen and (min-width: 1599px) {
+  .col-lg-fifth {
+    width: 20%;
+  }
+
+  .col-lg-1 {
+    width: 8.33333%;
+  }
+
+  .col-lg-offset-1 {
+    margin-left: 8.33333%;
+  }
+
+  .col-lg-2 {
+    width: 16.66667%;
+  }
+
+  .col-lg-offset-2 {
+    margin-left: 16.66667%;
+  }
+
+  .col-lg-3 {
+    width: 25%;
+  }
+
+  .col-lg-offset-3 {
+    margin-left: 25%;
+  }
+
+  .col-lg-4 {
+    width: 33.33333%;
+  }
+
+  .col-lg-offset-4 {
+    margin-left: 33.33333%;
+  }
+
+  .col-lg-5 {
+    width: 41.66667%;
+  }
+
+  .col-lg-offset-5 {
+    margin-left: 41.66667%;
+  }
+
+  .col-lg-6 {
+    width: 50%;
+  }
+
+  .col-lg-offset-6 {
+    margin-left: 50%;
+  }
+
+  .col-lg-7 {
+    width: 58.33333%;
+  }
+
+  .col-lg-offset-7 {
+    margin-left: 58.33333%;
+  }
+
+  .col-lg-8 {
+    width: 66.66667%;
+  }
+
+  .col-lg-offset-8 {
+    margin-left: 66.66667%;
+  }
+
+  .col-lg-9 {
+    width: 75%;
+  }
+
+  .col-lg-offset-9 {
+    margin-left: 75%;
+  }
+
+  .col-lg-10 {
+    width: 83.33333%;
+  }
+
+  .col-lg-offset-10 {
+    margin-left: 83.33333%;
+  }
+
+  .col-lg-11 {
+    width: 91.66667%;
+  }
+
+  .col-lg-offset-11 {
+    margin-left: 91.66667%;
+  }
+
+  .col-lg-12 {
+    width: 100%;
+  }
+
+  .col-lg-offset-12 {
+    margin-left: 100%;
+  }
+}
+p {
+  margin: 0 0 10px;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.inline-justify {
+  text-align: justify;
+}
+
+.inline-center {
+  text-align: center;
+}
+
+.inline-left {
+  text-align: left;
+}
+
+.inline-right {
+  text-align: right;
+}
+
+.text-nowrap {
+  white-space: nowrap;
+}
+
+.text-lowercase {
+  text-transform: lowercase;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+.text-capitalize {
+  text-transform: capitalize;
+}
+
+big, .big {
+  font-size: 125%;
+}
+
+small, .small {
+  font-size: 75%;
+}
+
+strong, .strong {
+  font-weight: bold;
+}
+
+em, .italic {
+  font-style: italic;
+}
+
+.form-group {
+  clear: both;
+  margin: 0 0 10px;
+  overflow: hidden;
+}
+
+.input-group {
+  display: table;
+  border-collapse: separate;
+}
+
+.input-group-item, .input-group-item .input {
+  display: table-cell;
+}
+
+.input-group-item {
+  width: 1%;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.fieldset {
+  margin-bottom: 30px;
+}
+
+.legend {
+  width: 100%;
+  margin: 0 0 20px;
+  display: block;
+  font-size: 1.5em;
+}
+
+.label {
+  font-size: 1em;
+  line-height: 2.75em;
+}
+
+input, button, select, textarea {
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.input, .input-file, .select {
+  width: 100%;
+}
+
+.input, .select {
+  padding: 8px 12px;
+}
+
+.input-file {
+  padding: 8px 0;
+}
+
+.input-checkbox, .input-radio {
+  margin: 0 5px 0 0;
+  padding: 0;
+  position: relative;
+  top: 2px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 7px 12px;
+  font-size: 1em;
+  line-height: 1.5em;
+  text-align: center;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+}
+
+[class*='flag-'] {
+  display: inline-block;
+  background-image: url("@urlProtocol@@imageSubDomain@.@domainName@.@currentTld@@localeUrl@/media/ps/images/common/flags/flags-icons.png");
+  background-repeat: no-repeat;
+}
+
+.flag-16 {
+  width: 16px;
+  height: 11px;
+}
+
+.flag-16.en {
+  background-position: 0 0;
+}
+
+.flag-16.de {
+  background-position: 0 -20px;
+}
+
+.flag-16.fr {
+  background-position: 0 -40px;
+}
+
+.flag-16.es {
+  background-position: 0 -60px;
+}
+
+.flag-16.it {
+  background-position: 0 -80px;
+}
+
+.flag-16.zh {
+  background-position: 0 -100px;
+}
+
+.flag-16.ja {
+  background-position: 0 -120px;
+}
+
+.flag-16.ru {
+  background-position: 0 -140px;
+}
+
+.flag-16.pt {
+  background-position: 0 -160px;
+}
+
+.flag-24 {
+  width: 22px;
+  height: 16px;
+}
+
+.flag-24.en {
+  background-position: 0 -181px;
+}
+
+.flag-24.de {
+  background-position: 0 -201px;
+}
+
+.flag-24.fr {
+  background-position: 0 -221px;
+}
+
+.flag-24.es {
+  background-position: 0 -241px;
+}
+
+.flag-24.it {
+  background-position: 0 -261px;
+}
+
+.flag-24.zh {
+  background-position: 0 -281px;
+}
+
+.flag-24.ja {
+  background-position: 0 -301px;
+}
+
+.flag-24.ru {
+  background-position: 0 -321px;
+}
+
+.flag-24.pt {
+  background-position: 0 -341px;
+}
+
+.flag-32 {
+  width: 30px;
+  height: 20px;
+}
+
+.flag-32.en {
+  background-position: -32px 0;
+}
+
+.flag-32.de {
+  background-position: -32px -30px;
+}
+
+.flag-32.fr {
+  background-position: -32px -60px;
+}
+
+.flag-32.es {
+  background-position: -32px -90px;
+}
+
+.flag-32.it {
+  background-position: -32px -120px;
+}
+
+.flag-32.zh {
+  background-position: -32px -150px;
+}
+
+.flag-32.ja {
+  background-position: -32px -180px;
+}
+
+.flag-32.ru {
+  background-position: -32px -210px;
+}
+
+.flag-32.pt {
+  background-position: -32px -240px;
+}
+
+.flag-48 {
+  width: 46px;
+  height: 32px;
+}
+
+.flag-48.en {
+  background-position: -72px 0;
+}
+
+.flag-48.de {
+  background-position: -72px -40px;
+}
+
+.flag-48.fr {
+  background-position: -72px -80px;
+}
+
+.flag-48.es {
+  background-position: -72px -120px;
+}
+
+.flag-48.it {
+  background-position: -72px -160px;
+}
+
+.flag-48.zh {
+  background-position: -72px -200px;
+}
+
+.flag-48.ja {
+  background-position: -72px -240px;
+}
+
+.flag-48.ru {
+  background-position: -72px -280px;
+}
+
+.flag-48.pt {
+  background-position: -72px -320px;
+}
+
+.flag-64 {
+  width: 60px;
+  height: 40px;
+}
+
+.flag-64.en {
+  background-position: -128px 0;
+}
+
+.flag-64.de {
+  background-position: -128px -50px;
+}
+
+.flag-64.fr {
+  background-position: -128px -100px;
+}
+
+.flag-64.es {
+  background-position: -128px -150px;
+}
+
+.flag-64.it {
+  background-position: -128px -200px;
+}
+
+.flag-64.zh {
+  background-position: -128px -250px;
+}
+
+.flag-64.ja {
+  background-position: -128px -300px;
+}
+
+.flag-64.ru {
+  background-position: -128px -350px;
+}
+
+.flag-64.pt {
+  background-position: -128px -400px;
+}
+
+.left {
+  float: left;
+}
+
+.right {
+  float: right;
+}
+
+.no-float {
+  float: none;
+}
+
+.clear {
+  clear: both;
+  float: none;
+}
+
+.hidden, .data-cloak {
+  display: none;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-auto {
+  overflow: auto;
+  overflow-x: hidden;
+}
+
+.bloc-center {
+  margin: auto;
+}
+
+.no-margin {
+  margin: 0;
+}
+
+.no-padding {
+  padding: 0;
+}

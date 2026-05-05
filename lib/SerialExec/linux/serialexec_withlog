@@ -1,0 +1,6 @@
+#!/bin/sh
+/home/dirind/www/www/lib/SerialExec/linux/serialexec > /var/log/serialexec/server.`date +"%Y-%m-%d_%H:%M:%S"`.log 2>&1 &
+PID=$!
+echo "PID = $PID" | /usr/sbin/rotatelogs2 /var/log/serialexec/daemon.log 86400
+echo $PID > /var/run/serialexec.pid
+#/home/dirind/www/www/lib/SerialExec/linux/serialexec | /usr/sbin/rotatelogs2 /var/log/serialexec/server.log 86400

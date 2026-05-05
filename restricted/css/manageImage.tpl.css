@@ -1,0 +1,394 @@
+/**
+* Feuille de style du gestionnaire d'image.
+*/
+div#js-manage-dialog-image {
+    padding: 0;
+    overflow: hidden;
+}
+
+div#js-dialog-crop {
+    padding: 0;
+    overflow: hidden;
+}
+
+.ui-dialog {
+    padding: 0;
+}
+
+a#fancybox-close {
+    background: url([IMG_URL_DOMAIN]lib/jquery/plugins/fancybox/fancybox.png) repeat scroll -40px 0 transparent;
+}
+
+#upload-content {
+    color: #555;
+    font: normal 12px Verdana, Geneva, sans-serif;
+    width: 99.8%;
+    height: 471px;
+    border: #F2F2F2 solid 1px;
+}
+
+div#upload-content .center {
+    text-align: center;
+}
+
+div#upload-content .hidden{
+    display: none;
+}
+
+div#upload-content div#upload-ajax-loader div#overlay-upload-content {
+    left: 0;
+    opacity: 0.3;
+    -moz-opacity : 0.3;
+    -ms-filter: "alpha(opacity=30)"; /* IE 8 */
+    filter : alpha(opacity=30); /* IE < 8 */
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1010;
+    height: 100%;
+    background: url([IMG_URL_DOMAIN]lib/jquery/themes/[SITE_ID]/images/ui-bg_flat_0_aaaaaa_40x100.png) repeat-x scroll 50% 50% #AAAAAA;
+}
+
+div#upload-content div#upload-ajax-loader img {
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    z-index: 1020;
+}
+
+div#upload-content ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+div#upload-content h2 {
+    font-size: 11px;
+    margin: 0 0 5px;
+    padding: 0;
+}
+
+div#upload-content div.upload-column {
+    width: 255px;
+    height: 470px;
+    border-right: #f2f2f2 solid 1px;
+    margin: 0;
+    padding: 0 13px;
+    float: left;
+    background-color: #B2B2B2;
+    color: #FFF;
+}
+
+div#upload-content div.upload-column div.shinyform_file{
+    margin: 0 0 5px;
+    background-position: left -72px;
+    height: 21px;
+}
+
+div#upload-content div.upload-column .shinyform_file input{
+    z-index: 10000;
+}
+
+div#upload-content div.upload-column span.shinyform_file_name {
+    width: 166px;
+    padding: 0 0 0 5px;
+    margin: 3px 0 0;
+    cursor: none;
+}
+
+div#upload-content div.upload-column span.shinyform_file_button {
+    width: 80px;
+    padding: 0;
+    background-position: right 0;
+    height: 21px;
+    line-height: 22px;
+    cursor: pointer;
+}
+
+div#upload-content div.upload-column h2 {
+    text-align: left;
+}
+
+div#upload-content div.upload-column ul#upload-url {
+    margin: 10px 0 0;
+    padding: 0;
+}
+
+div#upload-content div.upload-column ul#upload-url li {
+    margin: 10px 0;
+}
+
+div#upload-content div.upload-column ul#upload-url li input {
+    width: 88%;
+    padding: 2px;
+    border: #D7D7D7 solid 1px;
+}
+
+div#upload-content div.upload-column ul#upload-url li input.google-image-search {
+   background-position: -192px -56px;
+   height: 16px;
+   width: 16px;
+   border: none;
+   margin: 0 0 0 5px;
+}
+
+div#upload-content div.upload-column ul#upload-url h2.text-upload-link {
+    margin: 50px 0 10px;
+}
+
+div#upload-content div.upload-column ul#upload-url li.input-upload-link {
+    margin: 7px 0;
+}
+
+div#upload-content div.upload-column ul#upload-url li input#js-input-upload-file {
+    width: 210px;
+    text-align: right;
+    cursor: pointer;
+}
+
+div#upload-content div.upload-column ul#upload-url div.bg-button-left{.
+    border: none;
+    background: url([IMG_URL]backoffice/button-bkg-left.jpg) no-repeat left center;
+    margin: 0 auto;
+    width: 250px;
+    cursor: pointer;
+}
+div#upload-content div.upload-column ul#upload-url input.bg-button-right{
+    border: none;
+    padding: 10px 0;
+    color: #FFF;
+    background: url([IMG_URL]backoffice/button-bkg-right.jpg) no-repeat right center;
+    cursor: pointer;
+}
+
+div#upload-content div.upload-column ul#upload-url li input.input-file-hidden {
+    height: 0px;
+    position: absolute;
+    width: 0px;
+}
+
+div#upload-content div.upload-column div#informations-content-list {
+    height: 130px;
+    overflow: auto;
+    position: relative;
+}
+
+div#upload-content div.upload-column div#informations-content-list ul#informations-list {
+    text-align: left;
+    font-weight: bold;
+}
+
+div#upload-content div.upload-column div#informations-content-list ul#informations-list li.error{
+    color: #FF0000;
+}
+
+div#upload-content div#upload-content-list {
+    text-align: center;
+    height: 460px;
+    overflow: auto;
+    padding: 10px 0 0;
+    position: relative;
+}
+
+div#upload-content div#upload-content-list div.product-info{
+    margin-left: 26px;
+    text-align: left;
+}
+
+div#upload-content div#upload-content-list div.product-info span.main-picture-text{
+    display: block;
+    width: 154px;
+    text-align: center;
+    font-weight: bold;
+}
+
+div#upload-content div#upload-content-list ul#upload-list {
+    margin: 0;
+    padding: 0;
+}
+
+div#upload-content div#upload-content-list ul#upload-list li {
+    width: 152px;
+    height: 152px;
+    line-height: 150px;
+    text-align: center;
+    float: left;
+    margin: 10px 17px 20px 26px;
+    position: relative;
+    border: 1px solid #FFF;
+    background: url([IMG_URL]layout/hatching-bkg.gif);
+}
+
+div#upload-content div#upload-content-list ul#upload-list li.current-image {
+    border: 1px solid #555;
+}
+
+div#upload-content div#upload-content-list ul#upload-list li div.max-size-content{
+    bottom: -17px;
+    height: 15px;
+    left: 0;
+    line-height: 15px;
+    position: absolute;
+    width: 152px;
+    text-align: center;
+    color: #555;
+}
+
+div#upload-content div#upload-content-list ul#upload-list li div.is-small-image-size{
+    color: #FF0000;
+}
+
+div#upload-content div#upload-content-list ul#upload-list li img {
+    vertical-align: middle;
+}
+
+span.count-images {
+    display: block;
+    text-align: center;
+}
+
+#manage-image-menu {
+    border:1px solid #aaa;
+    position:absolute;
+    background:#fff;
+    display:none;
+    font-size:0.75em;
+}
+
+#manage-image-menu .first_li {
+    background-color: #FFF;
+}
+
+#manage-image-menu .first_li span {
+    width:100px;
+    display:block;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+#manage-image-menu .item-menu-selected {
+    background-color: #B5B6BD;
+    cursor : pointer;
+}
+
+/* Interface recadrage */
+div#crop-content #dhtmlgoodies_xpPane{
+	background-color:#7190E0;
+	float:left;
+	width:200px;
+	padding-bottom: 147px;
+}
+div#crop-content #dhtmlgoodies_xpPane .dhtmlgoodies_panel{
+	margin-left:10px;
+	margin-right:10px;
+	margin-top:10px;
+}
+div#crop-content #dhtmlgoodies_xpPane .panelContent{
+	font-size:8pt;
+	background-image:url([IMG_URL]2ai/tools/bg_pane_right.gif);
+	background-position:top right;
+	background-repeat:repeat-y;
+	border-left:1px solid #FFFFFF;
+	border-bottom:1px solid #FFFFFF;
+	padding-left:2px;
+	padding-right:2px;
+	overflow:hidden;
+	position:relative;
+}
+
+div#crop-content #dhtmlgoodies_xpPane .panelContent div{
+	position:relative;
+}
+
+div#crop-content #dhtmlgoodies_xpPane .dhtmlgoodies_panel .topBar{
+	background-image:url([IMG_URL]2ai/tools/bg_panel_top_right.gif);
+	background-repeat:no-repeat;
+	background-position:top right;
+	height:25px;
+	padding-right:5px;
+	cursor:pointer;
+}
+
+div#crop-content #dhtmlgoodies_xpPane .dhtmlgoodies_panel .topBar span{
+	line-height:25px;
+	vertical-align:middle;
+	font-family:verdana,arial,sans-serif;
+	font-size:9pt;
+	color:#215DC6;
+	font-weight:bold;
+	float:left;
+	padding-left:5px;
+}
+
+div#crop-content #dhtmlgoodies_xpPane .dhtmlgoodies_panel .topBar img{
+	float:right;
+	cursor:pointer;
+}
+
+div#crop-content #imageContainer {
+    margin-bottom: 15px;
+    margin-left: 5px;
+    margin-top: 15px;
+    left: 0px;
+    top: 0px;
+    position: relative;
+}
+
+div#crop-content .crop_content {
+    float: left;
+}
+
+div#crop-content input.textInput {
+    width: 50px;
+    text-align: right;
+}
+
+div#crop-content .crop_transparentDiv {
+    background-color: #FFF;
+    filter: alpha( opacity = 60 );
+	-khtml-opacity:0.6;
+	-moz-opacity:0.6;
+	opacity:0.6;
+	position:absolute;
+}
+
+div#crop-content .crop_dottedDiv {
+    position: absolute;
+    border: 1px dotted #7f7f7f;
+    z-index: 10000;
+}
+
+div#crop-content .crop_dottedDiv div {
+    filter: alpha( opacity = 0 );
+	opacity:0;
+	-khtml-opacity:0;
+	-moz-opacity:0;
+	width:100%;
+	height:100%;
+	background-color:#FFFFFF;
+}
+
+div#crop-content div#pageContent table {
+    margin: 0px;
+}
+
+div#crop-content div#crop-ajax-loader div#overlay-crop-content {
+    left: 0;
+    opacity: 0.3;
+    -moz-opacity : 0.3;
+    -ms-filter: "alpha(opacity=30)"; /* IE 8 */
+    filter : alpha(opacity=30); /* IE < 8 */
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1010;
+    height: 100%;
+    background: url([IMG_URL_DOMAIN]lib/jquery/themes/[SITE_ID]/images/ui-bg_flat_0_aaaaaa_40x100.png) repeat-x scroll 50% 50% #AAAAAA;
+}
+
+div#crop-content div#crop-ajax-loader img {
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    z-index: 1020;
+}

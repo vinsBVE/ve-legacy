@@ -1,0 +1,158 @@
+table#VisitorFormTable, table#VisitorType, table#VisitorCompanyFormTable {
+	width:100%;
+	color:#636363;
+	text-align:left;
+	_font-size: 11px;
+}
+table#VisitorFormTable td, table#VisitorType td, table#VisitorCompanyFormTable td {
+	padding: 3px 10px;
+}
+#popupVisitorIdentificationForm .popup-desc {
+	margin:0 auto;
+	text-align:center;
+	width:300px;
+}
+div.alert-private {
+	background-color: #f84a27;
+	width: 360px;
+	margin: 0 auto 20px;
+	padding: 10px;
+	color: white;
+	font-weight: bold;
+	text-align:center;
+}
+.detail-field {
+	border:1px solid #A5ACB2;
+	height:18px;
+	width:95%;
+}
+.detail-field[type=checkbox] {
+	width:auto;
+    border:none;
+}
+.form-field-input label{
+    position:relative;
+    top:-5px;
+}
+#fieldActivite{
+	width:96%;
+	border:1px solid #A5ACB2;
+}
+#fieldService{
+	width:96%;
+	border:1px solid #A5ACB2;
+}
+#fieldEffectif{
+	width:96%;
+	border:1px solid #A5ACB2;
+}
+#adresse1{
+	border:1px solid #A5ACB2;
+	width:95%;
+	height:50px;
+}
+#CP{
+	border:1px solid #A5ACB2;
+	height:18px;
+	width:70px;
+}
+#Ville{
+	margin-left:5px;
+	border:1px solid #A5ACB2;
+	height:18px;
+	width:151px;
+}
+#IndicatifTel{
+	border:1px solid #A5ACB2;
+	height:18px;
+	width:70px;
+}
+#Telephone{
+	margin-left:5px;
+	border:1px solid #A5ACB2;
+	height:18px;
+	width:151px;
+}
+#Pays{
+	width:96%;
+	border:1px solid #A5ACB2;
+}
+#MrMme{
+	border:1px solid #A5ACB2;
+}
+
+.form-field-name {
+	vertical-align: top;
+        padding-top: 3px;
+	width: 40%;
+	text-align: right;
+}
+.form-field-name-text {
+	vertical-align: top;
+	width: 30%;
+	text-align: right;
+}
+.form-field-input {
+	width: 290px;
+	white-space:nowrap;
+}
+#submitForm{
+	margin-bottom:10px;
+}
+.form-name-label {
+	margin-bottom: 20px;
+}
+#popupVisitorIdentificationForm .form-name-label{
+	font-size:13px;
+	display:block;
+}
+
+/*jquery ui modification*/
+.ui-widget {
+	font-family:verdana,Arial,Helvetica,"Liberation Sans",sans-serif;
+	font-size:10pt;
+}
+.ui-widget-content {
+	background-image: none;
+}
+.ui-widget-overlay {
+	background: #666666 50% 50% repeat;
+	opacity: .50;filter:Alpha(Opacity=50);
+}
+
+div .valid{
+    display: none;
+    color: red;
+    font-size: 11px;
+    white-space: normal;
+    margin: -1px 0 0;
+}
+
+div .error{
+    display: block;
+    color: red;
+    font-size: 10px;
+    white-space: normal;
+    margin: -1px 0 0;
+}
+
+.label-space {
+    padding-right: 11px;
+}
+
+#formEnvoi .requiered-fields {
+    font-size: 10px;
+    color: #999;
+    padding: 5px 30px 0;
+
+}
+
+#popupVisitorIdentificationForm label {
+    font-size: 11px;
+    line-height: 19px;
+}
+
+#WebSociete {
+    width: 185px;
+    margin: 0 0 0 6px;
+}

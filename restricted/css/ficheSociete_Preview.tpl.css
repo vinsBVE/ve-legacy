@@ -1,0 +1,103 @@
+.text_10{
+    font-family: Verdana;
+    color: #000000;
+    font-size: 10px;
+}
+
+.fondGris{
+    background-color: #F0F3F0;
+}
+
+div#preview-images table,
+div#preview-images tbody,
+div#preview-images th,
+div#preview-images tr,
+div#preview-images td{
+    vertical-align: middle;
+}
+
+div#preview-images h2{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+div#preview-images div{
+    margin: 0;
+}
+
+div#preview-images .clear {
+    clear: both;
+}
+
+div#preview-images h2 {
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+div#preview-images h3 {
+    font-size: 11px;
+    margin: 0 0 5px;
+    text-align: center;
+}
+
+div#preview-images h4 {
+    margin: 0 0 2px;
+}
+p {
+    margin: 0;
+}
+div#preview-images {
+    width: 750px;
+    margin: 0 auto;
+    border: 2px solid #C0C0C0;
+    padding: 10px;
+}
+
+div#preview-images div#left-column {
+    width: 500px;
+    float: left;
+}
+
+div#preview-images div#right-column {
+    width: 210px;
+    float: right;
+}
+
+div#preview-images table td {
+    text-align: center;
+}
+
+div#preview-images div#right-column table{
+    margin: 10px auto;
+}
+
+div#preview-images ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+div#preview-images ul#other-links {
+    float: left;
+    width: 50%;
+    text-align: center;
+}
+
+div#preview-images div#image-verification {
+    float: right;
+    width: 50%;
+}
+
+div#preview-images div.image-verification-list {
+    border: 1px solid #C0C0C0;
+    padding: 5px;
+}
+
+div#preview-images div.image-verification-list ul {
+    margin:5px 0 0 10px;
+}
+
+div#preview-images table {
+    margin: 0;
+    background: url([IMG_URL]/layout/hatching-bkg.gif) repeat scroll 0 0 transparent;
+}

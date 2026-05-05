@@ -1,0 +1,58 @@
+.tdtexte{
+    height:25px;
+    width:130px;
+    text-align:right;
+	padding-right:5px;
+    color:#FFFFFF;
+    font-family:Verdana,arial,helvetica,sans-serif;
+    font-size:10pt;
+}
+img.rond{
+    border:0px;
+    vertical-align:middle;
+    display:inline;
+    width:3px;
+    height:3px;
+}
+.coldroite{
+    width:290px;
+}
+#infoRequest{
+	text-align:center;
+	border:0px;
+	width:570px;
+	margin:0 auto 20px auto;
+}
+#infoRequest .intro{
+	text-align:left;
+	font-famaily:arial;
+}
+#infoRequest .interest{
+	text-align:left;
+	margin:auto;
+	width:400px;
+}
+#infoRequest .interest img{
+	width:9px;
+	height:9px;
+	vertical-align:middle;
+	border:0px;
+}
+#infoRequest .interest input{
+	vertical-align:middle;
+}
+#infoRequest .form{
+	text-align:left;
+	width:420px;
+	margin:auto;
+	border:0px;
+	height:475px;
+	background-color:[FG_COLOR];
+}
+#infoRequest .form span{
+	font-size:7pt;
+	color:#FFFFFF;
+}
+#infoRequest .form input{
+	width:230px;
+}

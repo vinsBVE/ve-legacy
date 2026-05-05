@@ -1,0 +1,230 @@
+body, #Center {
+	background-color: [BG_COLOR];
+}
+
+font {
+	font-family: Arial,Helvetica,sans-serif;
+	color: #FFFFFF;
+	font-size: 12px;
+}
+
+/*----- Header -----*/
+.recap-header {
+	margin-top: 25px;
+}
+
+.recap-header table {
+	margin: 0 auto;
+}
+
+.recap-header td.logo-language {
+	width: 160px;
+	text-align: center;
+}
+
+.recap-header td.title {
+	width: 450px;
+	text-align: center;
+}
+
+.recap-header td.title font {
+	font-size: 23px;
+	font-weight: bold;
+}
+
+p.align-center {
+	padding: 12px 0px;
+
+}
+
+/*----- Message -----*/
+div.message {
+	margin-top: 30px;
+}
+
+div.message font {
+	color: [FG_COLOR];
+	font-weight: bold;
+}
+
+/*----- Find IDV -----*/
+div.find-idv {
+	margin-top: 30px;
+}
+
+div.find-idv p.instruction {
+	padding: 15px;
+	text-align: center;
+}
+
+div.find-idv table {
+	width: 400px;
+	margin: 0 auto;
+	background-color: #FFFFFF;
+	border-color: #FFFFFF;
+}
+
+div.find-idv tr {
+	height: 30px;
+}
+
+div.find-idv td.field-title {
+	width: 156px;
+	text-align: right;
+	background-color: [FG_COLOR];
+	border: 1px solid #FFFFFF;
+	padding: 4px;
+}
+
+div.find-idv td.field-content {
+	width: 244px;
+	background-color: [BG_COLOR];
+	border: 1px solid #FFFFFF;
+	padding: 4px;
+}
+
+div.find-idv td.field-content input {
+	height: 20px;
+}
+
+/*----- Profile table -----*/
+div.info {
+	margin-top: 30px;
+}
+
+div.info table.profile {
+	width: 400px;
+	background-color: [BG_COLOR];
+	margin: 0 auto;
+}
+
+div.info table.profile td.part-title {
+	width: 90px;
+	text-align: right;
+	padding: 4px;
+	background-color: [FG_COLOR];
+	border: 1px solid #FFFFFF;
+}
+
+div.info table.profile td.part-detail {
+	width: 310px;
+	padding: 4px;
+	border: 1px solid #FFFFFF;
+}
+
+div.info p.align-center input {
+	width: 150px;
+	font-size: 10px;
+}
+
+/*----- Request Info -----*/
+div.info-request {
+	margin-top: 10px;
+}
+
+div.info-request table {
+	width: 720px;
+	margin: 0 auto;
+	border: none;
+}
+
+div.info-request td {
+	padding: 20px;
+}
+
+div.info-request a {
+	color: #FFFFFF;
+	text-decoration: underline;
+}
+
+/*----- Request Table -----*/
+div.request-list table {
+	width: 700px;
+	background-color: #F2F3F7;
+	border: none;
+	margin: 0 auto;
+}
+
+div.request-list tr.table-header {
+	height: 30px;
+	background-color: [FG_COLOR];
+}
+
+div.request-list tr.table-header td{
+	border: 1px solid #FFFFFF;
+	text-align: center;
+}
+
+div.request-list tr.table-header font {
+	font-size: 11px;
+}
+
+div.request-list tr.table-header a {
+	text-decoration: underline;
+	color: #FFFFFF;
+}
+
+div.request-list tr.table-content td {
+	text-align: center;
+	background-color: #FFFFFF;
+	border-bottom: 1px solid #F2F3F7;
+	padding: 4px;
+}
+
+div.request-list tr.table-content td.checkbox {
+	background-color: #F2F3F7;
+}
+
+div.request-list tr.table-content font {
+	font-family: Arial,helvetica,sans-serif;
+	color: #000000;
+	font-size: 10px;
+}
+
+div.request-list tr.table-content td.bordered {
+	border-right: 1px solid #F2F3F7;
+}
+
+div.request-list tr.table-content .request {
+	text-align: left;
+}
+
+div.request-list tr.table-footer td {
+	text-align: center;
+	padding: 5px 0px;
+}
+
+div.request-list tr.table-header select, div.request-list tr.table-footer input {
+	font-family: Arial,helvetica,sans-serif;
+	font-size: 11px;
+}
+
+/*----- Paging -----*/
+div.paging {
+	margin-top: 15px;
+}
+
+div.paging  table {
+	height: 25px;
+	margin: 0 auto;
+	background-color: #FFFFFF;
+}
+
+div.paging  table a.page {
+	text-decoration:none;
+	color: #0000FF;
+}
+
+div.paging  table a.current {
+	text-decoration:none;
+	color: [FG_COLOR];
+}
+
+/*----- CopyRight -----*/
+div.copyright {
+	margin: 15px 0px;
+}
+
+div.copyright span {
+	margin: 0 auto;
+}

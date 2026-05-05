@@ -1,0 +1,165 @@
+.more-info {
+    cursor:pointer;
+    float:right;
+    margin-top:2px;
+}
+
+.group-list {
+    margin: 5px 2% 40px 0;
+    text-align: left;
+    border-top: none;
+    padding-top: 5px;
+}
+
+.group-list h2, .group-list .sous-titre {
+    font-size: 15px;
+    color: [LINK_TITLE_COLOR];
+    font-weight: normal;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    display:block;
+}
+
+.group-list h2 {
+    position: relative;
+}
+.group-list h2 .more-info {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.sous-titre {
+    padding : 0 20px 0 0;
+}
+
+.universes-list .group-list h2.home {
+    border-bottom: 1px solid [SITE_GRAY];
+    padding-bottom: 6px;
+}
+.group-list h2.home {
+    font: normal 17px "Century Gothic", Verdana, sans-serif;
+    letter-spacing: normal;
+}
+.group-list ul {
+    list-style: none;
+    margin-left: 60px;
+    font-size: [TEXT_SMALL_SIZE];
+}
+
+.group-list .cat ul {
+    margin-left: 55px;
+}
+
+.group-list li {
+    zoom: 1;
+    padding: 0 0 2px;
+}
+
+.group-list a {
+    color: #666666;
+    display: block;
+    font: normal 13px "Century Gothic", Verdana, sans-serif;
+    padding: 6px 6px 3px;
+}
+
+.group-list a.group-list-home {
+    padding: 6px 6px 3px 6px;
+}
+
+.group-list a h2{
+    display: block;
+    color: #666666;
+    font-size: 12px;
+    margin-bottom: 0;
+    margin-top: 0;
+    letter-spacing: 0px;
+}
+
+.group-list a:hover, .group-list a:hover * {
+    background-color: [SITE_LIGHT_GRAY];
+    color: #000000;
+}
+
+.group-list .count {
+    float: right;
+    margin-left: 10px;
+    color: [LINK_HOVER];
+    font-size: 12px;
+}
+
+.tooltipUniverse {
+    margin:20px;
+    position:absolute;
+    display:none;
+    z-index:999;
+    width: 340px;
+    margin: 0;
+    margin-top:-10px;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #999;
+    text-align: justify;
+    color: #555659;
+}
+
+.tooltipUniverse a {
+    font-size: 11px;
+    display:inline;
+    color:#000;
+    padding:0;
+    font-family:Verdana,Arial,Helvetica,serif;
+}
+.tooltipUniverse a:hover {
+    background: none;
+    text-decoration: underline;
+}
+
+.more-info {
+    height:16px;
+    width:16px;
+    background: url('http://img.nauticexpo.fr/images_ne/new-graphics/main/picto-plus-small.gif') no-repeat
+}
+
+/*******************************************************************************
+ ****                      Responsive Design                                ****
+ *******************************************************************************/
+
+/****************************
+* Resolution <= 1024
+****************************/
+@media only  screen and (max-width: 1024px){
+    .group-list ul {
+        margin-left:32px;
+    }
+
+    /* Changement de l'image background du + pour mettre des fleches : mode actif*/
+    .group-list h2 .more-info{
+        background: url('[STATIC_URL_DOMAIN]media/ps/images/common/responsive/category-list-arrow.gif') no-repeat;
+        transform: rotate(90deg);
+        -webkit-transform: rotate(90deg);
+        -moz-transform: rotate(90deg);
+        top:30%;
+    }
+
+    /* Changement de l'image background du + pour mettre des fleches : mode inactif*/
+    .group-list h2.universe-open .more-info{
+        background: url('[STATIC_URL_DOMAIN]media/ps/images/common/responsive/category-list-arrow.gif') no-repeat;
+        transform: rotate(-90deg);
+        -webkit-transform: rotate(-90deg);
+        -moz-transform: rotate(-90deg);
+        top:10%;
+    }
+
+    /* taille de la bordure */
+    .universes-list .group-list h2.home {
+        border-bottom-width: 1px;
+        font-size: 16px;
+
+    }
+
+    /* Taille police des categories. */
+    .group-list a {
+        font-size: 14px;
+    }
+}

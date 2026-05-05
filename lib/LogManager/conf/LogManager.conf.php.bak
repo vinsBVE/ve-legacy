@@ -1,0 +1,184 @@
+<?php
+/**
+ * file: LogManager.conf.php
+ * Fichier de configuration de notre class LogManager
+ * 	- Les emails en cas de souci
+ * 	- le repertoire du fichier de log
+ *
+ * Auteur:
+ *	 Ordano Christophe aka (nosoucy) version 1.0 (05/08/2004)
+ *
+ */
+
+/**
+ * Paramètres emails
+ */
+
+/* pour utilisation en ligne de commande */
+//if(!$_SERVER["ENVIRONNEMENT_PATH"])
+//	$_SERVER["ENVIRONNEMENT_PATH"] = dirName( __FILE__ ) . "/../../..";
+//
+//if(!$_SERVER["ENVIRONNEMENT"]) {
+//	$tab = explode("/", $_SERVER["ENVIRONNEMENT_PATH"]);
+//	$_SERVER["ENVIRONNEMENT"] = $tab[3];
+//	if($_SERVER["ENVIRONNEMENT"] == "lib") {
+//		$_SERVER["ENVIRONNEMENT"] = "prod";
+//	}
+//}
+/* ------------------------------------- */
+
+/**
+* 1. Cherche a analyser le fichier XML
+* 2. si pas de fichier XML utilise les variables définies dans ce script pour la configuration
+*/
+ $path = "C:\Program Files\EasyPHP 2.0b1\www\PopFactory\pear";
+set_include_path(get_include_path() . PATH_SEPARATOR . $path);
+
+require_once("Config.php");
+$conf = new Config;
+if ( isset($_SERVER["ENVIRONNEMENT_PATH"])  )
+{
+	$root = &$conf->parseConfig( $_SERVER["ENVIRONNEMENT_PATH"]  . "/etc/LogManager.xml", 'XML');
+}
+else
+{
+    $root = &$conf->parseConfig(dirName( __FILE__ ) . "/../../../etc/LogManager.xml", 'XML');
+}
+
+
+if ( PEAR::isError($root) )
+{
+	/**
+	* Titre du mail envoyé
+	*/
+	$GLOBALS['TITRE_MAIL'] 			      = "ALERTES - ";
+
+	/**
+	* From du mail envoyé
+	*/
+	$GLOBALS['FROM']       			      = "logManager@popfactory.com";
+
+	/**
+	* definit les adresses mail a qui envoyer les messages de log selon le niveau
+	* possibilité d'envoyer un mail d'un niveau à plusieurs contacts
+	*/
+	$GLOBALS['lOGMANAGER_DEFAULT_EMAILS'] = array
+	(
+		"LOG"   => array
+		(
+		    	"0" => "joel@popfactory.fr",
+				"1" => "rclaudealfred@wylog.com"
+		),
+		"DEBUG"   => array
+		(
+		    	"0" => "rclaudealfred@wylog.com"
+		),
+		"WARNING" => array
+		(
+				"0" => "rclaudealfred@wylog.com"
+		),
+		"ERROR" => array
+		(
+				"0" => "rclaudealfred@wylog.com"
+		),
+		"FATAL" => array
+		(
+				"0" => "rclaudealfred@wylog.com"
+		)
+	);
+
+	/**
+	* délai d'envoi des mails selon le niveau
+	* exprimé en minutes
+	*/
+	$GLOBALS['lOGMANAGER_DELAY2SEND_EMAILS'] = array
+	(
+		"LOG"		=> 720,
+		"DEBUG"		=> 100,
+		"WARNING"	=> 10
+		"ERROR"		=> 5,
+		"FATAL"		=> 1
+	);
+
+	/**
+	 *  l'url pour notre fichier de log qui contiendra tout
+	 */
+	$GLOBALS['LOGMANAGER_LOG_DIR'] = $_SERVER["ENVIRONNEMENT_PATH"]."/var/log";
+	$GLOBALS['LOGMANAGER_LOGDELAY_DIR'] = "/tmp";
+	$GLOBALS['LOGMANAGER_NBMSG_ZIP'] = 100;
+}
+else
+{
+	$settings 			   = $root->toArray();
+	$GLOBALS['TITRE_MAIL'] = $settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['titre_mail'];
+	$GLOBALS['FROM']       = $settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['from'];
+
+	$destinataire_email    = array();
+	if(is_array($settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['destinataire_email'])) {
+		foreach ($settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['destinataire_email'] as $key => $value)
+		{
+			if( is_array($value) )
+			{
+				$destinataire_email[$key] = $value;
+			}
+			else
+			{
+				$destinataire_email[$key] = array($value);
+			}
+		}
+	}
+	$GLOBALS['lOGMANAGER_DEFAULT_EMAILS'] = $destinataire_email;
+
+	$delay2send_email = array();
+	if(count($settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['delay2send_email']) > 0) {
+		foreach ($settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['delay2send_email'] as $key => $value)
+		{
+			$delay2send_email[$key] = ($value < 1 ? 1 : $value);
+		}
+	}
+	$GLOBALS['lOGMANAGER_DELAY2SEND_EMAILS'] = $delay2send_email;
+
+	$GLOBALS['LOGMANAGER_LOG_DIR']        = $settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['log_dir'];
+
+	$delayDir = isset($settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['logdelay_dir']) ? $settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['logdelay_dir'] : "/tmp" ;
+	$GLOBALS['LOGMANAGER_LOGDELAY_DIR']   = $delayDir;
+
+	$nbMsgZIP = isset($settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['nbmsg_zip']) ? $settings['root']['conf'][$_SERVER["ENVIRONNEMENT"]]['nbmsg_zip'] : 100;
+	$GLOBALS['LOGMANAGER_NBMSG_ZIP'] = $nbMsgZIP;
+}
+
+/**
+ * Paramètres du mail d'envoi
+ */
+$GLOBALS['LOGO']              = dirname(__FILE__)."/logo_medium_2.gif";
+$GLOBALS['CONTENT_TYPE_LOGO'] = "image/gif";
+$GLOBALS['MAIL_HTML']    	  = <<<EOD
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=utf-8">
+		<title>Mail log</title>
+	</head>
+	<body bgcolor="#ffffff">
+		<p><img src="logo_medium_2.gif" alt="" height="99" width="198" border="0"></p>
+		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td>
+					Â§Â§messageHtmlÂ§Â§
+				</td>
+			</tr>
+			<tr>
+				<td>
+					<hr size="1">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					<span class="mention">LogManager - "Laissez vous consommer par l'information"</span>
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>
+EOD;
+?>

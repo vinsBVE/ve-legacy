@@ -1,0 +1,26 @@
+.pagination-by-step {
+	overflow: hidden;
+	width: 130px !important;
+	width: 160px;
+	height: 25px !important;
+	height: 35px;
+	padding: 10px 15px 0;
+	background: [SITE_LIGHT_GRAY];
+	line-height: 20px;
+}
+
+.pagination-by-step a {
+	display: block;
+	float: left;
+	width: 20px;
+	text-align: center;
+	background: [SITE_DARK_GRAY];
+	color: #FFFFFF;
+}
+
+.pagination-by-step span {
+	display: block;
+	float: left;
+	width: 90px;
+	text-align: center;
+}

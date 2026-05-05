@@ -1,0 +1,94 @@
+
+.offline {
+	background-color: [SITE_LIGHT_GRAY];
+}
+
+.red-border {
+	border: 1px solid #FF0000;
+}
+
+.red-top-border table.info {
+	border-top: 1px solid #FF0000;
+}
+
+.link-detail {
+	width: 650px;
+	padding: 0px 0px 10px;
+	margin-bottom: 10px;
+}
+
+.link-detail:hover {
+	background-color: [SITE_LIGHT_GRAY];
+	cursor: pointer;
+}
+
+.link-detail table.info {
+	width: 100%;
+	border-top: 1px solid [SITE_DARK_GRAY];
+}
+
+.link-detail .logo {
+	width: 210px;
+	padding: 10px 4px 4px;
+	text-align: center;
+}
+
+.link-detail .logo img {
+	cursor: pointer;
+}
+
+.link-detail .link-title {
+	text-align: left;
+	font-weight: bold;
+	padding: 10px 6px;
+}
+
+.link-detail .link-title a {
+	color: [LINK_COLOR];
+}
+
+.link-detail .link-title span, .link-detail .link-title h2{
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.link-detail .link-desc {
+	text-align: justify;
+	padding: 4px 6px;
+}
+
+.link-detail .link-desc font {
+	font-size: 9pt;
+	color: [TEXT_DARK_GRAY];
+}
+
+.link-detail table.info-admin {
+	width: 100%;
+	margin-top: 20px;
+	margin-bottom: 5px;
+}
+
+.link-detail table.info-admin td {
+	padding: 4px;
+	border-top: 2px dotted [SITE_GRAY];
+	border-bottom: 2px dotted [SITE_GRAY];
+}
+
+.link-detail table.info-admin .info-click {
+	width: 430px;
+	border-right: 1px solid [SITE_GRAY];
+}
+
+.link-detail table.info-admin td.off-top-bottom-border {
+	border-top: 2px dotted #FFFFFF;
+	border-bottom: 2px dotted #FFFFFF;
+}
+
+.link-detail table.info-admin td.off-right-border {
+	border-right: 1px solid #FFFFFF;
+}
+
+.link-detail table.info-admin .button{
+	color: #FF0000;
+	font-size: 10pt;
+}

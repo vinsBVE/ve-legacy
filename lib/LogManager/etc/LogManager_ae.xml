@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conf>
+    <www>
+        <titre_mail>ALERTES LOG MANAGER (www)</titre_mail>
+        <from>LogManager@archiexpo.com</from>
+        <destinataire_email>
+            <LOG>technical-debug@archiexpo.com</LOG>
+            <DEBUG>technical-debug@archiexpo.com</DEBUG>
+            <WARNING>technical-debug@archiexpo.com</WARNING>
+            <ERROR>technical-debug@archiexpo.com</ERROR>
+            <FATAL>technical-debug@archiexpo.com</FATAL>
+            <SELF_REDIRECT>technical-debug@archiexpo.com</SELF_REDIRECT>
+        </destinataire_email>
+        <delay2send_email>
+            <LOG>720</LOG>
+            <DEBUG>100</DEBUG>
+            <WARNING>15</WARNING>
+            <ERROR>10</ERROR>
+            <FATAL>5</FATAL>
+            <SELF_REDIRECT>15</SELF_REDIRECT>
+        </delay2send_email>
+        <logdelay_dir>/home/dirind/www/logs/ae/www/Daily/LogManager/delay</logdelay_dir>
+        <log_dir>/home/dirind/www/logs/ae/www/Daily/LogManager/log</log_dir>
+    </www>
+</conf>

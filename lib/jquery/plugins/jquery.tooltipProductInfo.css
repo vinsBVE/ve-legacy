@@ -1,0 +1,323 @@
+.tooltipProductInfo {
+    /* Il faut surcharger le max-width qui est définie dans le css par défaut de qTip 2 */
+    max-width: 790px;
+    width: 790px;
+    min-height: 300px;
+    margin: 0;
+    padding: 0;
+    font: 11px Verdana, Arial, Helvetica, "Liberation Sans", sans-serif;
+    color: [TEXT_DARK_GRAY];
+}
+
+.tooltipProductInfo .ui-tooltip-titlebar {
+    position: absolute;
+    top: -20px;
+    height: 30px;
+    padding: 0;
+    text-align: left;
+    font-weight: normal;
+    z-index: 15005;
+    cursor: default;
+    color: [TEXT_DARK_GRAY];
+}
+
+.tooltipProductInfo .ui-tooltip-titlebar .ui-tooltip-title .left-tab {
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 20px;
+    height: 30px;
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -584px 0;
+    z-index: 160001;
+}
+.tooltipProductInfo .ui-tooltip-titlebar .ui-tooltip-title .right-tab {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 25px;
+    height: 30px;
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -705px 0;
+    z-index: 160003;
+}
+
+.tooltipProductInfo .ui-tooltip-titlebar .ui-tooltip-title .container {
+    height: 30px;
+    line-height: 30px;
+    margin: 0 25px 0 20px;
+    padding: 4px 30px 0;
+    vertical-align: bottom;
+    background-color: white;
+    z-index: 160000;
+}
+
+.tooltipProductInfo .ui-tooltip-titlebar .ui-tooltip-title .container {
+    font-family: "Century Gothic", Verdana, sans-serif;
+    font-size: 14px;
+}
+.tooltipProductInfo .ui-tooltip-titlebar .ui-tooltip-title .container strong {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.tooltipProductInfo .ui-tooltip-content {
+    position: relative;
+    margin: 0;
+    padding: 20px 0;
+    background-color: white;
+}
+
+.tooltipProductInfo .clear {
+    width: 0;
+    height: 0;
+}
+
+
+.tooltipProductInfo .tooltip-title {
+    position: absolute;
+    top: -30px;
+    min-width: 100px;
+    height: 30px;
+    background-color: lightblue;
+}
+
+.tooltipProductInfo .current-product {
+    height: 300px;
+}
+
+.tooltipProductInfo .current-product .product-image {
+    float: left;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    background: url("[IMG_URL]layout/hatching-bkg-b.gif") repeat;
+}
+.tooltipProductInfo .current-product .product-image .product-logo {
+    height: 300px;
+    background: url('[IMG_URL]2ai/ajax-loader-pik.gif') transparent no-repeat center center;
+    cursor: pointer;
+}
+
+.tooltipProductInfo .current-product .product-info {
+    float: left;
+    width: 370px;
+    height: 300px;
+    padding: 0 0 0 20px;
+}
+.tooltipProductInfo .current-product .product-info .companyLogo {
+    padding: 10px 0 0 0;
+    cursor: pointer;
+}
+
+.tooltipProductInfo .current-product .product-image .zoom {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 300px;
+    z-index: 10;
+    background: url("[IMG_URL]/layout/icon-zoom-stand.png") no-repeat 50% 50% transparent;
+    display: none;
+}
+.tooltipProductInfo .current-product .product-image:hover .zoom {
+    display: block;
+}
+
+.tooltipProductInfo .current-product .product-info .kw,
+.tooltipProductInfo .current-product .product-info .brand-name,
+.tooltipProductInfo .current-product .product-info .length {
+    font-family: "Century Gothic", Verdana, sans-serif;
+    letter-spacing: 1px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.tooltipProductInfo .current-product .product-info .kw {
+    padding: 25px 0 0 0;
+}
+.tooltipProductInfo .current-product .product-info .brand-name {
+    padding: 5px 0 0 0;
+    color: [TEXT_GRAY];
+}
+.tooltipProductInfo .current-product .product-info .length {
+    padding: 5px 0 0 0;
+}
+.tooltipProductInfo .current-product .product-info .idp {
+    padding: 25px 0 20px 0;
+    text-align: justify;
+    font-size: 10px;
+    line-height: 14px;
+    cursor: pointer;
+}
+.tooltipProductInfo .current-product .product-info .link-more {
+    display: block;
+    margin: 5px 0 0 0;
+    padding: 0 25px 0 0;
+    height: 20px;
+    line-height: 20px;
+    vertical-align: middle;
+    background: url('[IMG_URL]new-graphics/main/picto-plus.gif') no-repeat transparent right center;
+    text-align: right;
+    color: [SITE_DIM_GRAY];
+}
+.tooltipProductInfo .current-product .product-info .link-more.translate {
+    background: url('[IMG_URL]new-graphics/main/picto-voir-traduction.gif') no-repeat transparent right center;
+}
+
+.tooltipProductInfo .other-product {
+    position: relative;
+    width: 690px;
+    margin-left: -5px;
+}
+
+/* Hack pour centrer les vignettes des autres produits sous IE 7 */
+/* @see http://paulirish.com/2009/browser-specific-css-hacks/ */
+*+html .tooltipProductInfo .other-product {
+    margin-left: -5px;
+}
+*+html .tooltipProductInfo .other-product p {
+    margin-left: 5px;
+}
+/* Fin hack */
+
+.tooltipProductInfo .other-product .loader {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: url('[IMG_URL]2ai/ajax-loader-pik.gif') transparent no-repeat center center;
+}
+
+.tooltipProductInfo .other-product .other-product-mask {
+    position: relative;
+    width: 700px;
+    height: 95px;
+    padding: 0;
+    overflow: hidden;
+}
+.tooltipProductInfo .other-product .other-product-list {
+    position: relative;
+    width: 100000px;
+    height: 80px;
+    border-bottom: 1px solid [SITE_GRAY];
+}
+
+.tooltipProductInfo .other-product .other-product-list a {
+    display: block;
+    float: left;
+    width: 60px;
+    height: 60px;
+    margin: 0;
+}
+.tooltipProductInfo .other-product .other-product-list a {
+    margin: 5px;
+}
+
+.tooltipProductInfo .other-product .other-product-list a img {
+    position: absolute;
+    margin: 0;
+}
+
+.tooltipProductInfo .other-product .other-product-list a .zoom {
+    display: none;
+}
+.tooltipProductInfo .other-product .other-product-list a.active .zoom {
+    position: absolute;
+    display: block;
+    width: 60px;
+    height: 12px;
+    top: 71px;
+    margin-left: 0;
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-cursor.gif") transparent no-repeat center 0;
+}
+
+
+
+.tooltipProductInfo .previous-product,
+.tooltipProductInfo .current-product,
+.tooltipProductInfo .next-product {
+    float: left;
+}
+.tooltipProductInfo .previous-product,
+.tooltipProductInfo .next-product {
+    visibility: hidden;
+    width: 50px;
+    height: 300px;
+    cursor: pointer;
+}
+.tooltipProductInfo .previous-product.inactive,
+.tooltipProductInfo .next-product.inactive {
+    visibility: hidden !important;
+}
+
+.tooltipProductInfo .previous-product {
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat 10px center;
+}
+.tooltipProductInfo .next-product {
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -110px center;
+}
+
+
+.tooltipProductInfo .previous-other-product-page,
+.tooltipProductInfo .other-product,
+.tooltipProductInfo .next-other-product-page {
+    float: left;
+}
+.tooltipProductInfo .previous-other-product-page,
+.tooltipProductInfo .next-other-product-page {
+    visibility: hidden;
+    width: 50px;
+    height: 70px;
+    cursor: pointer;
+}
+.tooltipProductInfo .previous-other-product-page.inactive,
+.tooltipProductInfo .next-other-product-page.inactive {
+    visibility: hidden !important;
+}
+
+.tooltipProductInfo .previous-other-product-page {
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -240px center;
+}
+.tooltipProductInfo .next-other-product-page {
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -345px center;
+}
+
+
+#overlayTooltip {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    display: none;
+    opacity: 0;
+    background: url("[IMG_URL]new-graphics/tooltip-product/overlay-20-black.png") transparent repeat;
+}
+
+.tooltipProductInfo .closer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 25px;
+    height: 25px;
+    background: url("[IMG_URL]new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -476px -18px;
+    cursor: pointer;
+}
+
+
+.tooltipProductInfo.size-10 { width: 790px; max-width: 790px; }
+.tooltipProductInfo.size-10 .product-info { width: 370px; }
+.tooltipProductInfo.size-10 .other-product { width: 690px; }
+.tooltipProductInfo.size-10 .other-product .other-product_title { width: 690px; }
+.tooltipProductInfo.size-10 .other-product .other-product-mask { width: 700px; }
+
+.tooltipProductInfo.size-9 { width: 720px; max-width: 720px; }
+.tooltipProductInfo.size-9 .product-info { width: 300px; }
+.tooltipProductInfo.size-9 .other-product { width: 620px; }
+.tooltipProductInfo.size-9 .other-product .other-product_title { width: 620px; }
+.tooltipProductInfo.size-9 .other-product .other-product-mask { width: 630px; }
+
+.tooltipProductInfo.size-8 { width: 650px; max-width: 650px; }
+.tooltipProductInfo.size-8 .product-info { width: 230px; }
+.tooltipProductInfo.size-8 .other-product { width: 550px; }
+.tooltipProductInfo.size-8 .other-product .other-product_title { width: 550px; }
+.tooltipProductInfo.size-8 .other-product .other-product-mask { width: 560px; }

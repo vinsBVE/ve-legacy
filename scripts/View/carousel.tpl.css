@@ -1,0 +1,207 @@
+.carousel-container {
+	overflow-x: auto;
+	overflow-y: hidden;
+	width: 912px; 
+	position: relative;
+	scrollbar-base-color: #B9BBC0;
+	scrollbar-track-color: #B9BBC0;
+	scrollbar-face-color: #A6A6A6;
+	scrollbar-highlight-color: #B9BBC0;
+	scrollbar-3dlight-color: #B9BBC0;
+	scrollbar-darkshadow-color: #B9BBC0;
+	scrollbar-shadow-color: #B9BBC0;
+	scrollbar-arrow-color: #B9BBC0;
+	*height: 285px;
+}
+
+.carousel-container table {
+	margin: 2px 0; 
+	width: 909px;
+}
+
+.carousel-container td {
+	border-top: 5px solid #FFFFFF;
+	border-bottom: 5px solid #FFFFFF;
+	border-left: 1px solid [SITE_DARK_GRAY];
+	border-right: 1px solid [SITE_DARK_GRAY];
+}
+
+.carousel-container td.separator {
+	border: none;
+}
+
+.carousel-container td.separator .outer-div {
+	border-left: 2px solid #FFF;
+	width: 180px;
+	height: 170px;
+	background: url("[IMG_URL]layout/separator.gif") no-repeat scroll 0 0 transparent;
+	padding-top: 80px;
+	_padding-bottom: 90px;
+}
+
+.carousel-container td.separator .outer-div .text-box{
+	margin-left: 12px;
+	display: table;
+	overflow: hidden;
+	height: 80px;
+}
+
+.carousel-container td.separator .outer-div .text-box .middle-div {
+	display: table-cell;
+	vertical-align: middle;
+	#position: absolute;
+	#top: 50%;
+}
+
+.carousel-container td.separator .outer-div .text-box .middle-div div{
+	#position: relative;
+	#top: -50%;
+	width: 144px;
+	max-height: 80px;
+	color: #FFFFFF;
+	font: bold 11px Verdana;
+	overflow: hidden;
+}
+
+.carousel-container td .product-thumbnail {
+	margin: 0;
+	float: none;
+	border: 1px solid #FFFFFF;
+	height: 250px;
+	/*-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+	filter: alpha(opacity=50);	
+	opacity: 1;*/		
+}
+	/* IE hack for image opacity */
+	/*.product-thumbnail table .prod-image img {
+	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+	filter: alpha(opacity=50);	
+	}
+	
+	.carousel-container td.highlight-subcat .product-thumbnail img{
+	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+	filter: alpha(opacity=100);
+	
+	}*/
+	
+
+.carousel-container td .product-thumbnail table {
+	width: 180px;
+	text-align: center;
+}
+
+.carousel-container td .product-thumbnail table .prod-image, .carousel-container td .product-thumbnail table .prod-image img{
+	border: none;
+}
+
+.carousel-container td .product-thumbnail table .prod-desc {
+	border: none;
+	padding: 0 2px;
+}
+
+.carousel-container td.highlight-subcat {
+/*	border-top-color: [SITE_DARK_GRAY];
+	border-bottom-color: [SITE_DARK_GRAY];*/
+}
+
+.carousel-container td.no-border-left {
+	border-left: none;
+}
+
+.carousel-container td.no-border-right {
+	border-right: none;
+}
+
+
+.carousel-container td.highlight .product-thumbnail {
+	border-color: [LINK_HOVER];
+}
+
+/*
+.carousel-container td.highlight-subcat .product-thumbnail{
+	opacity: 1.0;
+	filter: alpha(opacity = 100);
+}*/
+
+.carousel-btn {
+	position: absolute;
+	top: 40px;
+	display: none;
+	width: 50px;
+	height: 50px;
+	border: none;
+	z-index: 1;
+	cursor: pointer;
+}
+
+div.carousel-btn-prev {
+	left: 0px;
+	background: url("[IMG_URL]layout/arrow-left.png") no-repeat scroll 0 0 transparent;
+}
+
+div.carousel-btn-next {
+	right: 15px;
+	background: url("[IMG_URL]layout/arrow-right.png") no-repeat scroll 0 0 transparent;
+}
+
+.carousel-slider-container {
+	background: url('[IMG_URL]layout/scrollbar-3D.png') no-repeat scroll 0 50% transparent;
+	overflow: hidden;
+	margin-top: 5px;
+	/*padding: 0;*/
+	width: 909px;
+/*	_width: 990px; */
+	/* _padding-right: 50px;*/
+}
+
+.carousel-slider-container .ui-corner-all {
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border-radius: 4px;
+	position: relative;
+}
+
+.carousel-slider-container .ui-slider {
+	position: relative;
+	text-align: left;
+	right: 1px;
+}
+
+
+.carousel-slider-container .ui-slider .ui-slider-handle {
+	display: block;
+	width: 60px;
+	position: absolute;
+	z-index: 2;
+	height: 20px;
+	cursor: pointer;
+	text-align: center;
+	font: bold 11px/20px Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+	vertical-align: middle;
+	background: url('[IMG_URL]layout/cursor-3D.png') no-repeat scroll 0 50% transparent;
+}
+
+
+.carousel-slider-container .ui-slider-horizontal {
+	height: 20px;
+}
+
+.carousel-slider-container .ui-slider-horizontal .ui-slider-handle {
+	top: 0;
+	margin-left: -30px;
+}
+
+.carousel-slider-container .ui-widget-content {
+	background: url('[IMG_URL]layout/scrollbar-3D.png') no-repeat scroll 0 50% transparent;
+	border: none;
+	width: 848px;
+	float: right;
+	margin: 0px 30px;
+	#margin-right: 0px;
+}
+
+.carousel-slider-container *,
+.carousel-slider-container .ui-widget-content * {
+	border: none;
+}

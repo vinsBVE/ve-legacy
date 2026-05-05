@@ -1,0 +1,90 @@
+.block-resultset {
+	float : left;
+	width : 70%;
+}
+
+.block-filters {
+	float : left;
+	width : 27%;
+	margin-left : 3%;
+	margin-top : 11px;
+}
+
+#sPopupProduct-container{
+    position: absolute;
+    z-index: 10001;
+    width: 330px;
+    /*margin-top: 10px;*/
+}
+#sPopupProduct-popup{
+    width: 320px;
+    margin: 0;
+    background: #fff;
+    padding-bottom: 30px;
+    border: 1px solid #999;
+}
+#sPopupProduct-close{
+    float: right;
+    width: 18px;
+    height: 18px;
+    display: block;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.sPopupProduct-content{
+    display: none;
+    background: #ccc;
+}
+#sPopupProduct-popup .medium-stand-picture{
+    text-align: center;
+    margin: 10px 0;
+}
+#sPopupProduct-popup .stand-description{
+    text-align: justify;
+    display: inline-block;
+    color: #555659;
+    width: 300px;
+}
+#sPopupProduct-popup .stand-description a{
+    color: #555659;
+    float: left;
+    width: 100%;
+    margin-top: 5px;
+    display: block;
+}
+.popupProduct{
+    display: none;
+}
+
+#sPopupProduct-container .producttoggleTrad {
+    bottom: -6px;
+    color:black;
+    height:30px;
+    position: absolute;
+    left:10px;
+    text-align:left;
+    background:transparent none repeat scroll 0 0;
+}
+
+
+
+#sPopupProduct-container .producttoggleTrad .fond {
+    line-height: 25px;
+    background:url("[IMG_URL]new-graphics/main/picto-voir-traduction.gif") no-repeat scroll right 0 transparent;
+    color:[TEXT_DARK_GRAY];
+    padding:4px 25px 4px 0px;
+}
+.moreLink {
+    position: absolute;
+    right:20px;
+    color:[TEXT_DARK_GRAY];
+    background:url("[IMG_URL]new-graphics/main/picto-plus.gif") no-repeat scroll right 0 transparent;
+    padding: 0px 25px 8px 0px;
+    bottom: 1px;
+}
+
+.small-button {
+        width: 200px;
+	background: none;
+        font: normal 11px Verdana, Arial, Helvetica, "Liberation Sans", sans-serif;
+}

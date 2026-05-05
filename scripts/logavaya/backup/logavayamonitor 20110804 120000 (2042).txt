@@ -1,0 +1,824 @@
+﻿UNICODE-UTF8
+fra
+
+********** Rolled Over Log - filename = Z:\log\logavayamonitor 20110804 110000 (2041).txt **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96107272mS CMLOGGING:     CALL:2011/08/0410:59,00:00:18,016,140,O,0546369141,80546369141,LaurentSIMON,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96124414mS CMLOGGING:     CALL:2011/08/0410:59,00:00:00,000,119,O,00498669312188,000498669312188,DirkWINKLER,,,0,,""n/a,0
+  96127954mS CMLOGGING:     CALL:2011/08/0410:56,00:03:40,000,104,O,00493062887211,800493062887211,DavidGRAND,,,0,,""n/a,0
+  96129351mS CMLOGGING:     CALL:2011/08/0411:00,00:00:00,000,117,O,0034916422877,00034916422877,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96177858mS CMLOGGING:     CALL:2011/08/0411:01,00:00:00,000,119,O,004943139409,0004943139409,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96216192mS CMLOGGING:     CALL:2011/08/0411:01,00:00:38,000,117,O,0034944531061,00034944531061,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96220575mS CMLOGGING:     CALL:2011/08/0411:00,00:01:24,007,0609906828,I,191,486134891,,,,0,,""n/a,0
+  96221615mS CMLOGGING:     CALL:2011/08/0411:02,00:00:00,000,140,O,8003256664466,8003256664466,LaurentSIMON,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96245429mS CMLOGGING:     CALL:2011/08/0411:02,00:00:00,000,119,O,0049716217267,00049716217267,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96297237mS CMLOGGING:     CALL:2011/08/0411:00,00:02:42,000,115,O,0034964776565,00034964776565,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96307874mS CMLOGGING:     CALL:2011/08/0411:03,00:00:04,015,169,O,00390299019431,000390299019431,FabianoSCHIRRU,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96362975mS CMLOGGING:     CALL:2011/08/0411:02,00:01:39,000,104,O,0041449056116,80041449056116,DavidGRAND,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96705145mS CMLOGGING:     CALL:2011/08/0411:05,00:04:21,000,119,O,00496196889513,000496196889513,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96734518mS CMLOGGING:     CALL:2011/08/0411:10,00:00:06,029,0033603104073,I,191,486134891,,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96745377mS CMLOGGING:     CALL:2011/08/0411:10,00:00:30,004,143,O,0491532189,00491532189,SylvieVINCENT,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96814550mS CMLOGGING:     CALL:2011/08/0411:11,00:00:57,001,0033603104073,I,148,86134800,,VirtualExpo,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96838465mS CMLOGGING:     CALL:2011/08/0411:05,00:06:32,000,117,O,0034938605100,00034938605100,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96856369mS CMLOGGING:     CALL:2011/08/0411:10,00:01:45,000,104,O,0041442788349,80041442788349,DavidGRAND,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  96971598mS CMLOGGING:     CALL:2011/08/0411:13,00:01:03,000,105,O,00393275763311,000393275763311,MariannaGROSSI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97012516mS CMLOGGING:     CALL:2011/08/0411:14,00:00:06,000,117,O,0034948693150,00034948693150,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97022428mS CMLOGGING:     CALL:2011/08/0411:15,00:00:00,000,191,O,033603104073,0033603104073,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97053633mS CMLOGGING:     CALL:2011/08/0411:14,00:01:35,000,169,O,00420469606111,000420469606111,FabianoSCHIRRU,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97117987mS CMLOGGING:     CALL:2011/08/0411:17,00:00:00,000,105,O,00390432638393,000390432638393,MariannaGROSSI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97121210mS CMLOGGING:     CALL:2011/08/0411:17,00:00:00,000,105,O,,,MariannaGROSSI,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97131954mS CMLOGGING:     CALL:2011/08/0411:17,00:00:00,000,105,O,00390432638393,000390432638393,MariannaGROSSI,,,0,,""n/a,0
+  97135243mS CMLOGGING:     CALL:2011/08/0411:17,00:00:00,000,105,O,,,MariannaGROSSI,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97185063mS CMLOGGING:     CALL:2011/08/0411:18,00:00:00,000,105,O,00390432638393,000390432638393,MariannaGROSSI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97234513mS CMLOGGING:     CALL:2011/08/0411:18,00:00:03,012,140,O,0631045962,80631045962,LaurentSIMON,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97265219mS CMLOGGING:     CALL:2011/08/0411:18,00:00:00,000,117,O,0034943834250,00034943834250,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97298196mS CMLOGGING:     CALL:2011/08/0411:07,00:12:31,001,115,O,00390666417141,000390666417141,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97308096mS CMLOGGING:     CALL:2011/08/0411:20,00:00:00,000,115,O,003906664174141,0003906664174141,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97345382mS CMLOGGING:     CALL:2011/08/0411:20,00:00:22,000,102,O,00390431630180,000390431630180,JosephCURTO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97363625mS CMLOGGING:     CALL:2011/08/0411:20,00:00:32,000,119,O,004921041418888,0004921041418888,DirkWINKLER,,,0,,""n/a,0
+  97368397mS CMLOGGING:     CALL:2011/08/0411:20,00:00:07,000,115,O,00393479559740,000393479559740,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97370339mS CMLOGGING:     CALL:2011/08/0411:19,00:01:17,002,140,O,0631045962,80631045962,LaurentSIMON,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97435281mS CMLOGGING:     CALL:2011/08/0411:22,00:00:04,008,,I,148,8090,,DirectIndustry,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97478602mS CMLOGGING:     CALL:2011/08/0411:15,00:07:29,000,104,O,0049711342667935,80049711342667935,DavidGRAND,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97516284mS CMLOGGING:     CALL:2011/08/0411:23,00:00:00,000,191,O,0000,0000,PublicVE,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97543267mS CMLOGGING:     CALL:2011/08/0411:23,00:00:00,000,191,O,0039349,00039349,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97559648mS CMLOGGING:     CALL:2011/08/0411:23,00:00:24,000,119,O,0097286200020,00097286200020,DirkWINKLER,,,0,,""n/a,0
+  97563071mS CMLOGGING:     CALL:2011/08/0411:21,00:02:52,003,115,O,00390437852146,000390437852146,AntonioESPOSITO,,,0,,""n/a,0
+  97565706mS CMLOGGING:     CALL:2011/08/0411:23,00:00:44,000,102,O,0034973216040,00034973216040,JosephCURTO,,,0,,""n/a,0
+  97566735mS CMLOGGING:     CALL:2011/08/0411:21,00:02:20,000,107,O,0031255537477,00031255537477,GuillaumeLAMAZE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97573332mS CMLOGGING:     CALL:2011/08/0411:24,00:00:00,000,191,O,003933497819474,0003933497819474,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97591379mS CMLOGGING:     CALL:2011/08/0411:24,00:00:00,000,191,O,00394,000394,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97611806mS CMLOGGING:     CALL:2011/08/0411:24,00:00:21,000,117,O,0034942321222,00034942321222,AndraVARGAS,,,0,,""n/a,0
+  97616355mS CMLOGGING:     CALL:2011/08/0411:25,00:00:00,000,191,O,00393497819474,000393497819474,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97667514mS CMLOGGING:     CALL:2011/08/0411:25,00:00:00,000,191,O,003949,0003949,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97679471mS CMLOGGING:     CALL:2011/08/0411:02,00:23:27,000,149,O,004971513690336,0004971513690336,RenuJhugaroo,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97682891mS CMLOGGING:     CALL:2011/08/0411:23,00:02:19,000,140,O,0561410881,80561410881,LaurentSIMON,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97691468mS CMLOGGING:     CALL:2011/08/0411:26,00:00:00,000,191,O,003949,0003949,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97721509mS CMLOGGING:     CALL:2011/08/0411:22,00:04:02,000,105,O,0039092449500,00039092449500,MariannaGROSSI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97730191mS CMLOGGING:     CALL:2011/08/0411:26,00:00:27,000,119,O,0097286200020,00097286200020,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97809430mS CMLOGGING:     CALL:2011/08/0411:27,00:01:20,000,117,O,0034937106008,00034937106008,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97845918mS CMLOGGING:     CALL:2011/08/0411:24,00:03:57,000,115,O,00393388895985,000393388895985,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97958458mS CMLOGGING:     CALL:2011/08/0411:26,00:03:56,000,191,O,00393497819474,000393497819474,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  97982854mS CMLOGGING:     CALL:2011/08/0411:30,00:01:10,000,140,O,0442096756,80442096756,LaurentSIMON,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98030632mS CMLOGGING:     CALL:2011/08/0411:31,00:00:03,000,115,O,0039096256244,00039096256244,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98052160mS CMLOGGING:     CALL:2011/08/0411:30,00:01:38,006,,I,191,486134891,,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98068119mS CMLOGGING:     CALL:2011/08/0411:32,00:00:00,012,148,O,106,106,AnnabelVICAIRE,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98115315mS CMLOGGING:     CALL:2011/08/0411:32,00:00:00,000,117,O,0034973220350,00034973220350,AndraVARGAS,,,0,,""n/a,0
+  98115438mS CMLOGGING:     CALL:2011/08/0411:32,00:00:53,000,115,O,00393924521938,000393924521938,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98133763mS CMLOGGING:     CALL:2011/08/0411:33,00:00:26,000,119,O,003256313501,0003256313501,DirkWINKLER,,,0,,""n/a,0
+  98135222mS CMLOGGING:     CALL:2011/08/0411:32,00:00:55,021,167,O,0629990741,00629990741,SebastienLANDEA,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98180401mS CMLOGGING:     CALL:2011/08/0411:29,00:05:35,005,0607801685,I,142,86134842,,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98249916mS CMLOGGING:     CALL:2011/08/0411:35,00:00:00,029,106,O,148,148,JeanCASINI,,,1,,""n/a,0
+  98251356mS CMLOGGING:     CALL:2011/08/0411:35,00:00:00,000,117,O,00034973257098,00034973257098,AndraVARGAS,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98267143mS CMLOGGING:     CALL:2011/08/0411:36,00:00:00,000,117,O,0034654569650,00034654569650,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98288940mS CMLOGGING:     CALL:2011/08/0411:36,00:00:00,000,117,O,0034654569650,80034654569650,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98440863mS CMLOGGING:     CALL:2011/08/0411:35,00:03:25,000,115,O,00393495741397,000393495741397,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98513930mS CMLOGGING:     CALL:2011/08/0411:39,00:00:40,000,105,O,0039034598216,00039034598216,MariannaGROSSI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98537568mS CMLOGGING:     CALL:2011/08/0411:39,00:01:15,000,117,O,0034973257098,00034973257098,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98552549mS CMLOGGING:     CALL:2011/08/0411:38,00:02:46,000,102,O,0034902450090,00034902450090,JosephCURTO,,,0,,""n/a,0
+  98559130mS CMLOGGING:     CALL:2011/08/0411:40,00:00:51,000,115,O,0039037225711,00039037225711,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98573862mS CMLOGGING:     CALL:2011/08/0411:41,00:00:00,000,115,O,,,AntonioESPOSITO,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98583476mS CMLOGGING:     CALL:2011/08/0411:40,00:00:54,000,180,O,00447900861248,000447900861248,RamlaHASSAIRI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98599247mS CMLOGGING:     CALL:2011/08/0411:41,00:00:00,000,115,O,,,AntonioESPOSITO,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98613107mS CMLOGGING:     CALL:2011/08/0411:41,00:00:00,000,115,O,003906664174141,0003906664174141,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98674110mS CMLOGGING:     CALL:2011/08/0411:43,00:00:00,000,180,O,00031485567430,00031485567430,RamlaHASSAIRI,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98723176mS CMLOGGING:     CALL:2011/08/0411:42,00:01:34,000,111,O,00390331614085,000390331614085,QuentinRAYMOND,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98801015mS CMLOGGING:     CALL:2011/08/0411:38,00:06:00,000,140,O,003234507753,8003234507753,LaurentSIMON,,,0,,""n/a,0
+  98802138mS CMLOGGING:     CALL:2011/08/0411:44,00:00:00,000,149,O,00497031622198,000497031622198,RenuJhugaroo,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98868274mS CMLOGGING:     CALL:2011/08/0411:44,00:01:08,000,117,O,0034960910328,00034960910328,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98882854mS CMLOGGING:     CALL:2011/08/0411:46,00:00:00,000,191,O,06,006,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98973816mS CMLOGGING:     CALL:2011/08/0411:47,00:00:55,000,111,O,00390543463311,000390543463311,QuentinRAYMOND,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  98987958mS CMLOGGING:     CALL:2011/08/0411:46,00:01:03,021,191,O,0688168570,00688168570,PublicVE,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99024438mS CMLOGGING:     CALL:2011/08/0411:47,00:00:45,000,117,O,0034938280333,00034938280333,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99064205mS CMLOGGING:     CALL:2011/08/0411:48,00:00:22,000,104,O,004976645909630,8004976645909630,DavidGRAND,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99131670mS CMLOGGING:     CALL:2011/08/0411:50,00:00:20,000,119,O,004570235500,0004570235500,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99147530mS CMLOGGING:     CALL:2011/08/0411:50,00:00:09,000,113,O,00390119045433,000390119045433,CarolineCAZANAV,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99276168mS CMLOGGING:     CALL:2011/08/0411:52,00:00:20,000,169,O,0039037457203,00039037457203,FabianoSCHIRRU,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99327636mS CMLOGGING:     CALL:2011/08/0411:43,00:10:32,006,180,O,0031619560329,00031619560329,RamlaHASSAIRI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99409202mS CMLOGGING:     CALL:2011/08/0411:54,00:00:00,000,119,O,00420602377826,000420602377826,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99414282mS CMLOGGING:     CALL:2011/08/0411:54,00:00:31,000,140,O,0144879544,80144879544,LaurentSIMON,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99441325mS CMLOGGING:     CALL:2011/08/0411:55,00:00:06,000,164,O,00390396652328,000390396652328,MariaTORTORELLI,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99476612mS CMLOGGING:     CALL:2011/08/0411:42,00:14:08,001,115,O,00390666417141,000390666417141,AntonioESPOSITO,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99548954mS CMLOGGING:     CALL:2011/08/0411:57,00:00:00,000,191,O,,,PublicVE,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99552393mS CMLOGGING:     CALL:2011/08/0411:55,00:02:27,000,117,O,0034942321222,00034942321222,AndraVARGAS,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99568059mS CMLOGGING:     CALL:2011/08/0411:57,00:00:00,000,111,O,000390421325214,000390421325214,QuentinRAYMOND,,,1,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+  99570080mS CMLOGGING:     CALL:2011/08/0411:55,00:02:06,000,119,O,00420724279506,000420724279506,DirkWINKLER,,,0,,""n/a,0
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********
+
+********** SysMonitor v7.0 (22) [connected to 192.168.2.252 (IPOffice_1)] **********

@@ -1,0 +1,16 @@
+.resultset-company-bloc {
+	overflow : hidden;
+	border-bottom : 1px solid [SITE_GRAY];
+}
+
+.resultset-company-action {
+	float : left;
+	width : 200px;
+	margin-top: 15px;
+	text-align: center;
+	clear: left;
+}
+
+.resultset-products-list {
+	margin-left: 220px;
+}

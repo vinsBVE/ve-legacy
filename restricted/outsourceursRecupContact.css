@@ -1,0 +1,116 @@
+/* ------------------------------------------- général */
+body{
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+    font-size:9px;
+    color:#333333;
+    margin:0px;
+    padding:2px;
+}
+a{
+    color:black;
+    text-decoration:none;
+}
+a:hover{
+    color:blue;
+    text-decoration:underline;
+}
+select{
+    font-size:9px;
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+}
+input{
+    font-size:9px;
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+}
+button{
+    font-size:9px;
+}
+.selectIdOutSourceur{
+    width:95%;
+}
+.divReinitialiser{
+    text-align:center;
+    padding:2px;
+}
+#mobileHeader{
+    cursor: move;
+    position:absolute;
+    z-index:3;
+    opacity: 0.9;
+    filter:alpha(opacity=90);
+}
+
+#myBigTable {
+	z-index:2;
+}
+/* ------------------------------------------- Tableau */
+.tabListe{
+    cellpadding:0px;
+    background-color:#C0C0C0;
+    border:1px solid #C0C0C0;
+}
+
+.tabWidth{
+    width: 2520px;
+}
+.normalTr td{
+    padding:1px;
+    background-color:#FAFAFA;
+}
+.normalTr input{
+	border: 1px solid black;
+}
+.normalTr select{
+    border: 1px solid black;
+}
+.verifTr td{
+    padding:1px;
+    background-color:#FEEC86;
+}
+.verifTr input{
+	border: 1px solid black;
+}
+.verifTr select{
+    border: 1px solid black;
+}
+.tdEntete{
+	text-align: center;
+    vertical-align:bottom;  
+    font-weight:bold;
+    border-bottom:1px solid #C0C0C0;
+    background-color:#F0FFF0;
+}
+.lockedTr{
+}
+.lockedTr td{
+    padding:1px;
+	background-color: #909090;
+}
+
+#ligne_entete td img{
+	cursor: pointer;
+}
+
+.proposedFunctions {
+	display: none;
+	position: absolute;
+	width: 173px;
+	overflow: hidden;
+	margin: 0;
+	padding: 0;
+	background-color: #FFFFFF;
+	border: 1px solid black;
+	border-width: 0 1px 1px;
+	line-height: 180%;
+}
+
+.proposedFunctions a {
+	display: block;
+	padding-left: 3px;
+	color: #000000;
+	text-decoration: none;
+}
+
+.proposedFunctions a:hover {
+	background-color: #C6C6C6;
+}

@@ -1,0 +1,15 @@
+div.listDetailContainer {
+	display : table;
+	border-top : 1px solid #d4d4d4;
+	width : 700px;
+}
+
+div.listDetailImages {
+	#display : inline-block;
+	display : table-cell;
+}
+
+div.listDetailTexts {
+	#display : inline-block;
+	display : table-cell;
+}

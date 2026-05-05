@@ -1,0 +1,116 @@
+
+/*Product List Display*/
+.bopl_products ul:first-child{
+	padding-left: 0px;
+}
+
+/*Product Bar Display*/
+/*Product left bar Display*/
+.bopl_bar{
+	background-color:#D8D8D8;
+	width: 99.5%;
+	margin: 2px;
+	padding: 2px;
+	display: inline-block;
+}
+
+.expand_button{
+	background: none;
+	color: #FFFFFF;
+	cursor: pointer;
+	border: 1px solid #FFFFFF;
+	font-size: 16px;
+	font-weight: bold;
+	padding: 2px 3px;
+}
+
+.bopl_white{
+	font-weight: bold;
+	color: white;
+}
+
+.bopl_black{
+	color: #6E6E6E;
+}
+
+.pcgTextEditable{
+	padding:1px;
+	background:#FEFDFF;
+	border:1px dotted #AAAAAA;
+}
+
+.change_gorder_button{
+	cursor: pointer;
+	height: 12px;
+	width:20px;
+}
+
+.tabbed_group_inactive{
+	color: DodgerBlue;
+	cursor: pointer;
+	font-size: 12px;
+}
+
+.tabbed_group_active{
+	font-weight: bold;
+	color: #6E6E6E;	
+	font-size: 12px;	
+}
+
+.tabbed_button{
+	width: 34px;
+	height: 25px;
+	margin: 0 2px;	
+}
+
+.tabbed_button_inactive{
+	border: 1px solid #FFFFFF;
+}
+
+.tabbed_button_inactive button{
+	cursor: pointer;
+}
+
+.tabbed_button_inactive:hover{
+	opacity: 0.4;
+	filter: alpha(opacity=40);
+}
+
+.tabbed_button_active{
+	border: 1px solid #FE9A2E;
+}
+
+.newIcon{
+	left:0;
+	top:0;
+	position:absolute;
+}
+
+.BIcon.Flag {
+    display: inline-block;
+    width:22px;
+    height:14px
+}
+
+.pcgTextEditables {
+    display: none;
+    text-align: left;
+    padding: 4px;
+}
+
+.pcgTable {
+    margin: initial;
+    width: 100%;
+}
+
+.pcgTable tr td {
+    vertical-align: top;
+}
+
+.pcgTable tr td.groupNamesInputs {
+    width: 485px;
+}
+
+.pcgTable tr td.groupUrl {
+    text-align: right;
+}

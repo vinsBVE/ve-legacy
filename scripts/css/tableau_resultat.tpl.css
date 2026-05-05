@@ -1,0 +1,105 @@
+.div_resultat {
+	background-color:#FFFFFF;
+}
+
+.div_resultat_visited {
+	background-color:#F6F6F6;
+}
+
+.div_resultat #plus {
+    background-image:url([IMG_URL]2ai/plus.gif);
+    background-repeat:no-repeat;
+    background-position:top;
+    width:20px;
+    height:20px;
+    cursor:pointer;
+}
+
+.div_resultat_visited #plus {
+    background-image:url([IMG_URL]2ai/plus.gif);
+    background-repeat:no-repeat;
+    background-position:top;
+    width:20px;
+    height:20px;
+    cursor:pointer;
+}
+
+.ImageText{
+	width: 65%;
+	#width: 64%;
+}
+
+.ImageAndText{
+	width: 57%;
+	#width: 53%;
+}
+
+.imgOut{
+	float: left;
+	display: table;
+	width: 82px;
+	height: 90px;
+	margin-left: 10px;
+	z-index:10;
+	#position: relative;
+}
+
+.imgMid{
+	width: 100%;
+	display: table-cell;
+	vertical-align: middle;
+	#position: absolute;
+	#top: 50%; 
+}
+
+.imgInn{
+	text-align: center;
+	margin-right: auto;
+	margin-left:auto;
+	#position: relative;
+	#top: -50%;
+}
+
+.titleOut{
+	float: left;
+	display: table;
+	width: 70%;
+	height: 80px;
+	overflow: visible;
+	#width:72%;
+	#height:90px;
+	#position: relative;
+	#margin-left:-10px;
+}
+
+.titleMid{
+	display: table-cell;
+	vertical-align: middle;
+	#position: absolute;
+	#top: 50%;
+	#padding-left: 10px;
+}
+
+.titleInn{
+	width: 300px;
+	margin-left:12px;
+	#position: relative;
+	#top: -50%;
+}
+
+.titleInner{
+	width: 228px;
+	margin-left:12px;
+	#position: relative;
+	#top: -50%;
+}
+
+.length{
+	text-align: center;
+	width: 60px;
+	#width: 11%;
+}
+
+.compLogo{
+	width:25%;
+}

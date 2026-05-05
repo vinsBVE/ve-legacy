@@ -1,0 +1,30 @@
+.group-list {
+    width: 95%;
+    border-top: none;
+}
+
+h2.designer {
+    color: #948477;
+}
+
+/*******************************************************************************
+ ****                      Responsive Design                                ****
+ *******************************************************************************/
+
+/****************************
+* Resolution <= 1024
+****************************/
+@media only screen and (max-width: 1024px){
+    .group-list {
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .universes-list tr:last-of-type .group-list:last-of-type {
+        padding-bottom:25px;
+    }
+
+    .universes-list tr:first-of-type .group-list:last-of-type{
+        margin-bottom: 0 !important;
+    }
+}

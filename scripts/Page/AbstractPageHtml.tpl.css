@@ -1,0 +1,66 @@
+#MainWrapper {
+    text-align: center;
+    min-height: 400px;
+    min-width: 1024px;
+}
+#Main{
+    margin: auto;
+    text-align: left;
+    width: 980px;
+}
+#Center {
+    padding: 0 4px;
+}
+
+* html #Center {
+    width: 980px;
+}
+h1#homepage {
+    padding: 20px 0 10px;
+}
+h1#main-title {
+    padding: 0;
+}
+h1#home-newsletter {
+    padding: 0 0 10px;
+}
+
+h1#homepage,
+h1#main-title,
+h1#home-newsletter {
+    font-size: 15px;
+    color: [NEW_COUNT_ITEMS_COLOR];
+}
+
+.overall-count{
+    font: 16px Arial,Helvetica,sans-serif;
+    color: [LINK_COLOR];
+    font-weight : bold;
+}
+
+.productSection, .videoSection, .exhibitorSection, .newsSection, .adsSection, .catalogueSection, .section{
+    display: none;
+}
+
+#subscribeNews strong {
+    color : [NEWSLETTER_SUBSCRIBE];
+}
+
+
+/*******************************************************************************
+ ****                      Responsive Design                                ****
+ *******************************************************************************/
+
+/****************************
+* Resolution <= 1024
+****************************/
+@media only screen and (max-width: 1024px){
+    #MainWrapper {
+        width:100%;
+        min-width: inherit;
+    }
+
+    #Main {
+        width:95%;
+    }
+}

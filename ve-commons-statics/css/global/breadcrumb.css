@@ -1,0 +1,63 @@
+/* Fil d'ariane */
+.breadcrumbs {
+    font: 11px Verdana;
+    padding: 0;
+    color: #999;
+    margin: 0px 0 10px;
+    height: 20px;
+}
+.breadcrumbs a {
+    color: #999;
+}
+
+.breadcrumbs .last,
+.breadcrumbs .last a{
+    font-weight: bold;
+    color: #999;
+    display:inline;
+}
+
+
+/****************************
+ * Resolution <= 1024
+ ****************************/
+
+@media only screen and (max-width: 1024px){
+    .breadcrumbs{
+        font-size:14px;
+        width:95%;
+        margin: auto;
+    }
+}
+
+
+/****************************
+ * Resolution <= 880 : En lien avec header-search
+ ****************************/
+
+@media only screen and (max-width: 880px){
+    .breadcrumbs{
+       /*margin: 45px 0 0;*/
+    }
+}
+
+
+/****************************
+ * Resolution <= 768
+ ****************************/
+
+@media only screen and (max-width: 768px){
+    .breadcrumbs{
+        font-size:13px;
+    }
+}
+
+/****************************
+ * Resolution <= 480
+ ****************************/
+
+@media only screen and (max-width: 480px){
+    .breadcrumbs{
+        display : none;
+    }
+}

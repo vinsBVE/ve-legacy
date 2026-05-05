@@ -1,0 +1,36 @@
+.BViewCategoryUniverse{
+	margin:8px;
+	border:1px solid #999999;
+}
+.rightBox{
+	cursor:pointer;
+	padding:0;
+	margin:0;
+	float:right;
+}
+.categoryContainer{
+	padding:2px;
+}
+.subCatCount{
+	float:right;
+}
+.categoryHeader{
+	background: #DDDDDD;
+	cursor: pointer;
+	padding: 2px;
+	height: 14px;
+	clear:both;
+}
+.categoryHeader:hover{
+	background:#CCCCCC;
+}
+.subCategoryHeader{
+	color:#999999;
+	cursor:pointer;
+	padding: 2px 0 2px 16px;
+	height: 14px;
+	clear:both;
+}
+.subCategoryHeader:hover{
+	background:#EEEEEE;
+}

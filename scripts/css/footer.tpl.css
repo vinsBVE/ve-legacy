@@ -1,0 +1,57 @@
+#footer, #footer_cell_1, #footer_cell_2 , #footer_cell_3, #footer_cell_4, #footer_cell_5, .footer_tag_cloud a {
+    color:[SITE_LNKCOLOR];
+    font-size:10px;
+    font-family:Verdana,
+    Helvetica, sans-serif;
+}
+
+.footer_tag_cloud{
+	margin-left:20px;
+	margin-right:20px;	
+}
+
+#footer {
+    position:relative; padding-top:18px; padding-bottom:6px; margin: 0px;
+}
+
+#copyright {
+    color:#808080;
+    font-size:10px;
+    font-family:Verdana, Helvetica, sans-serif;
+    position:relative;
+    margin-top:12px;
+    padding: 0px;
+}
+
+.footer {
+    color:[SITE_LNKCOLOR];
+    text-decoration:none;
+    font-size:10px;
+}
+
+a.footer {
+    color:[SITE_LNKCOLOR];
+    text-decoration:none;
+    font-size:10px;
+}
+
+a.footer:visited {
+    color:[SITE_LNKCOLOR];
+}
+
+a.footer:hover {
+    color:[SITE_FGCOLOR];
+}
+
+a.nav_footer {
+    color:[SITE_LNKCOLOR];
+    text-decoration:none;font-size:10px;
+}
+
+a.nav_footer:visited {
+    color:[SITE_LNKCOLOR];
+}
+
+a.nav_footer:hover {
+    color:[SITE_FGCOLOR];
+}

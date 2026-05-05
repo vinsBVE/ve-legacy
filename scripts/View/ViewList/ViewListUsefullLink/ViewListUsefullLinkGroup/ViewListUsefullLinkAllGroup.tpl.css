@@ -1,0 +1,37 @@
+
+.universes-list {
+	width: 650px;
+	padding-bottom: 10px;
+	float: left;
+}
+
+.introduction {
+	text-align: left;
+	padding-bottom: 25px;
+}
+
+.introduction h2 {
+	padding-bottom: 0px;
+	color: [LINK_COLOR];
+}
+
+.introduction span {
+	color: [TEXT_DARK_GRAY];
+	font-size: 12px;
+}
+
+.create-link {
+	width: 250px;
+	float: right;
+}
+
+.create-link .create-link-title {
+	color: [LINK_COLOR];
+	font-size: 1.1em;
+	padding: 8px;
+}
+
+.create-link .create-link-desc {
+	padding: 10px 0;
+	border-top: 1px solid [TEXT_LIGHT_GRAY];
+}

@@ -1,0 +1,33 @@
+/*
+* UTILISE DANS VIRTUAL STORE
+*/
+
+#header-language {
+    color: rgba(255,255,255,0.5);
+    cursor: pointer;
+    position: relative;
+}
+.current-language {font-size: 1em;}
+.language-item {
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+}
+.language-item:hover {color: rgba(255,255,255,0.75);}
+
+span.language-item,
+.language-item span {
+    margin: 0 10px;
+}
+
+#header-language-list {
+    display: none;
+    width: 115px;
+    padding: 5px 0;
+    background-color: @layoutMainColorDark@;
+    border: rgba(255,255,255,0.5) solid 1px;
+    position: absolute;
+    top: 18px;
+    left: -10px;
+    z-index: 10;
+}
+#header-language-list li {padding: 3px 9px;}

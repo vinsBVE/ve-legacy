@@ -1,0 +1,92 @@
+.company-logo{
+	width: 130px;
+	height: 75px;
+}
+
+.left-part{
+	float: left;
+	width: 123px;
+	height: 100%;
+}
+
+.right-border{
+	float: right;
+	width: 7px;
+	height: 100%;
+}
+
+.logo-image{
+	text-align: center;
+	vertical-align: middle;
+	width: 123px;
+	height: 70px;
+	border-top: 1px solid [SITE_DARK_GRAY];
+	border-left: 1px solid [SITE_DARK_GRAY];
+}
+
+#logo-image-ie6{
+	border-right: 1px solid [SITE_DARK_GRAY];
+	border-bottom: 1px solid [SITE_DARK_GRAY];
+}
+
+.logo-image img{
+	max-width: 120px;
+	max-height: 70px;
+}
+
+.border-footer{
+	width: 100%;
+	height: 5px;
+}
+
+.left-border-footer{
+	float: left;
+	width: 5px;
+	height: 100%;
+	background: url("[IMG_URL]layout/about/shadow-bloc-footer-left.png") no-repeat scroll 0 0 transparent;
+}
+
+.middle-border-footer{
+	float: right;
+	width: 118px;
+	height: 100%;
+	background: url("[IMG_URL]layout/about/shadow-bloc-footer-middle.png") repeat-x scroll 0 0 transparent;
+}
+
+.border-shadow-upper{
+	width: 100%;
+	height: 7px;
+	background: url("[IMG_URL]layout/about/shadow-bloc-upper.png") no-repeat scroll 0 0 transparent;
+}
+
+.border-shadow-middle{
+	width: 100%;
+	height: 59px;
+	background: url("[IMG_URL]layout/about/shadow-bloc-middle.png") repeat-y scroll 0 0 transparent;
+}
+
+.right-border-footer{
+	width: 100%;
+	height: 9px;
+	background: url("[IMG_URL]layout/about/shadow-bloc-footer-right.png") no-repeat scroll 0 0 transparent;
+}
+
+.shadow-pdf{
+	width: 119px;
+	height: 72px;
+	background: url("[IMG_URL]layout/about/pdf/logo-shadow.gif") no-repeat scroll 4px 2px transparent;
+}
+
+.logo-image-pdf{
+	text-align: center;
+	vertical-align: middle;
+	width: 115px;
+	height: 70px;
+	border: 1px solid [SITE_DARK_GRAY];
+	background-color: #FFFFFF;
+}
+
+.logo-image-pdf img{
+	max-width: 110px;
+	max-height: 65px;
+}

@@ -1,0 +1,22 @@
+.thumbnail {
+	display: block;
+	padding: 1em;
+	background: #FFFFFF;
+}
+
+.thumbnail p {
+	margin: 0.5em 0;
+}
+
+.thumbnail p {
+	_font: 11px Verdana,Arial,Helvetica,"Liberation Sans",sans-serif;
+}
+
+.thumbnail .picture{
+	padding:2px;
+	border: 1px solid [SITE_DARK_GRAY];
+}
+
+.alternateCompany{
+	display:none
+}

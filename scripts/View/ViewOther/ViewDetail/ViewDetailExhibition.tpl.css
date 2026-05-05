@@ -1,0 +1,23 @@
+.detail-exhibition {
+    padding: 10px 0;
+    border-bottom: 1px solid [SITE_GRAY];
+    width:100%;
+    overflow: auto;
+}
+.stand-actions {
+	float: left;
+	text-align: left;
+	width: 21%;
+}
+.stand-pictures {
+	width: 24%;
+	margin-right: 1%;
+}
+.stand-content {
+	float: right;
+}
+
+.moreinformation {
+	margin-right:12px;
+	margin-bottom:-2px;;
+}

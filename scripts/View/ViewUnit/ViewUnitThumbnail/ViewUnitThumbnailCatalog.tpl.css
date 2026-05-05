@@ -1,0 +1,24 @@
+.catalog-thumbnail {
+	overflow: hidden;
+	text-align: left;
+	color: [BODY_COLOR];
+	font-size: [TEXT_SMALL_SIZE];
+}
+
+.catalog-thumbnail a {
+	color: [TEXT_BODY_COLOR];
+}
+.catalog-thumbnail a span{
+	font-size: 10px;
+	font-weight: normal;
+}
+
+.catalog-thumbnail p {
+	margin: 0 0 2px 10px;
+}
+
+.thumbnail {
+	background: none;
+	display: block;
+	padding: 1em;
+}

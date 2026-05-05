@@ -1,0 +1,57 @@
+/* Surcharge de cette classe ici à cause des conseils en ligne. */
+div.resultset-header-wrapper {
+    float: left;
+}
+
+.resultset-sub-header-wrapper {
+	overflow : hidden;
+	border-top : 1px solid [SITE_GRAY];
+	_border: none;
+	#width: 100%;
+	#border-top : 1px solid [SITE_GRAY];
+	padding: 5px 0;
+}
+
+.resultset-icon {
+    display: block;
+	overflow: hidden;
+	float: right;
+	width: 21px;
+	height: 21px;
+	margin: 3px 0 0 5px;
+	-moz-border-radius: 2px;
+	-webkit-border-radius: 2px;
+	border-radius: 2px;
+	border: 1px solid [SITE_GRAY];
+	background-image:  url('/images_[SITE_ID]/layout/thumb-tile-icons.gif');
+	background-repeat:  no-repeat;
+	cursor: pointer;
+}
+
+.resultset-icon.current {
+	border-color: [LINK_HOVER];
+	background-color: [SITE_LIGHT_GRAY];
+}
+
+.thumb-icon {
+    background-position: left top;
+}
+.tile-icon {
+	background-position: right top;
+}
+
+/* Hack pour IE6 */
+* html .thumb-icon {
+    background-position: -1px -1px;
+}
+* html .tile-icon {
+	background-position: -24px -1px;
+}
+
+.resultset-sub-header-wrapper div.right {
+	clear: right;
+}
+
+.resultset-count {
+	color: [FG_COLOR];
+}

@@ -1,0 +1,54 @@
+#tableCGV{
+	margin:auto;
+}
+.lineTitleCGV{
+	width:881px;
+	text-align:justify;
+	font-family:verdana;
+	color:#948B54;
+	font-size:12pt;
+	font-weight:bold;
+	padding-top:30px;
+}
+.subArticleNumberCGV{
+	width:31px;
+	font-family:
+	verdana;color:#948B54;
+	font-size:10pt;
+	font-weight:bold;
+}
+.ArticleCGV{
+	font-family:verdana;
+	color:#948B54;
+	font-size:12pt;
+	font-weight:bold;
+	padding-top:30px;
+}
+.subArticleTextCGV{
+	width:850px;
+	font-family:verdana;
+	font-size:10pt;
+	text-align:justify;
+}
+.footerCGV{
+	margin:auto;
+	margin-top:30px;
+	width:650px;
+	text-align:center;
+	font-family: verdana,Arial;
+	font-size:10pt;
+	font-weight:bold;
+}
+.headerCGV{
+	margin:auto;
+	height:60px;
+	line-height:60px;
+	vertical-align:middle;
+	width:950px;
+	color:#948B54;
+	text-align:center;
+	font-size: 16pt;
+	font-family: verdana,Arial;
+	font-weight:bold;
+	margin-top:100px;
+}

@@ -1,0 +1,35 @@
+.preview-video-product {
+	text-align: center;
+}
+
+.preview-video-product img {
+	margin: 5px;
+}
+
+.preview-video-product p {
+	text-align: center;
+}
+
+.preview-video-product .video-link {
+	width: 38px;
+	height: 20px;
+	border: none;
+	background: [SITE_GRAY] url('/images_di/layout/video-link.gif') no-repeat;
+	cursor: pointer;
+}
+
+.preview-video-product a {
+	color: [TEXT_DARK_GRAY];
+}
+.preview-video-product span{
+	font-size:10px;
+	font-family:Verdana;
+	color: [TEXT_GRAY];
+}
+.preview-video-product span img{
+	margin:0;
+}
+
+.subview-table .subview-td {
+	width: 50%;
+}

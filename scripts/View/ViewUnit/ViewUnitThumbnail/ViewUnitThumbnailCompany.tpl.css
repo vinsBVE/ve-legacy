@@ -1,0 +1,63 @@
+
+.company-thumbnail {
+	overflow: hidden;
+	width: 120px;
+	margin: 10px 12px 0 0;
+	padding: 0px;
+	border: 1px solid [SITE_GRAY];
+	text-align: center;
+}
+
+.company-thumbnail .company-logo {
+	height: 70px;
+}
+
+.company-thumbnail .company-name {
+	height: 35px;
+}
+
+.company-thumbnail .outer-wrapper {
+	display: table;
+	position: relative;
+	overflow: hidden;
+    height: 90px;
+}
+
+.company-thumbnail .middle-wrapper {
+	#position: absolute;
+	top: 50%;
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.company-thumbnail .inner-wrapper {
+	#position: relative;
+	top: -50%;
+	left: -50%;
+}
+
+.company-thumbnail .logo {
+	width: 120px;
+}
+
+.company-thumbnail .picture {
+	margin-top: 5px;
+	border: none;
+}
+
+.company-thumbnail .title {
+	width: 110px;
+	padding: 0px 5px;
+}
+
+.company-thumbnail .title a {
+	font-size: [TEXT_SMALL_SIZE];
+	color: [TEXT_BODY_COLOR];
+	font-weight: normal;
+}
+
+.rollover-Borders {
+	background-color: [SITE_LIGHT_GRAY];
+	cursor: pointer;
+	border: 1px solid transparent;
+}

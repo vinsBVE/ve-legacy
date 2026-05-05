@@ -1,0 +1,150 @@
+/*PAGE ERROR*/
+#page-error {
+    width: 330px;
+    margin: 5% auto;
+    text-align: center;
+    background: url('@urlProtocol@@imageSubDomain@.@domainName@.@currentTld@@localeUrl@/media/ps/images/common/error-page/error-page.gif') no-repeat right 45px;
+}
+#page-error h1 {
+    font: bold 165px Arial, Helvetica, sans-serif;
+    color: #404040;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+#page-error h2 {
+    color: #804040;
+    font-weight: normal;
+    border-bottom: #d5d5d5 solid 1px;
+    margin: 0;
+    padding: 0 0 10px;
+}
+#page-error h3 {
+    font-weight: normal;
+    border-top: #d5d5d5 solid 1px;
+    margin: 0;
+    padding: 10px 0 50px;
+}
+
+#error
+{
+    font-family:Verdana,arial,Helvetica,sans-serif;
+    font-size:10pt;
+    color:#333;
+    margin:0;
+    padding:0;
+}
+#error .title
+{
+    background-color:#10759C;
+    border-bottom:1px solid #0e698b;
+    overflow:hidden;
+    height:auto;
+    text-align:right;
+}
+#error .title .prefix
+{
+    display:block;
+    font-size:60pt;
+    font-weight:bold;
+    margin:0 8pt 0 0;
+    padding:0;
+    color:#0e698b;
+}
+#error .title .message
+{
+    font-size:20pt;
+    color:#FFF;
+}
+#error .type
+{
+    color:#C8EFFa;
+    font-size:9px;
+    background-color:#334c60;
+    padding: 1px 5px 3px 10px;
+    border-top:2px solid #2e4456;
+    border-bottom:1px solid #617789;
+    margin-bottom:10px;
+}
+
+#error .head
+{
+    border-bottom:1px dotted #aDBaC6;
+    color:#0088B5;
+    font-size:16pt;
+    margin:15px 15px 15px 10px;
+}
+
+#error .code-block
+{
+    font-family:"Courier New",Courier,monospace;
+    font-size:8pt;
+    font-weight:bold;
+    color:#7B8D9a;
+    margin:15px 15px 15px 10px;
+}
+#error .file-path
+{
+    color:#334c60;
+    background-color:#D3E0EB;
+    padding:2pt 0 2pt 0;
+}
+#error .function-call
+{
+    color:#FFF;
+    background-color:#10759C;
+    padding:2pt 0 2pt 35pt;
+    font-size:8pt;
+    font-weight:normal;
+    border:1px solid #D3E0EB;
+    border-top:none;
+}
+#error .code-file
+{
+    height:11pt;
+    overflow:hidden;
+    background-color:#EDF7FF;
+    border:1px solid #D3E0EB;
+    border-top:none;
+}
+#error .code-block .open
+{
+    height:125pt;
+    overflow:auto;
+}
+#error .code-file .lineNumbers
+{
+    color:#7B8D9a;
+    background-color:#D3E0EB;
+    border:1px solid #EDF7FF;
+    padding-left:3pt;
+    margin-right:3pt;
+}
+#error .code-file .errorLine
+{
+    color:#FFF;
+    background-color:#a00;
+}
+#error .code-block .open-link
+{
+    float:left;
+    padding:1pt 0 2pt 2pt;
+    margin:-2pt 5pt 0 0;
+    width:28pt;
+    background-color:#10759C;
+    color:#FFF;font-size:8pt;
+    border-left:1px solid #D3E0EB;
+    border-top:1px solid #D3E0EB;
+}
+#error .code-block a.open-link:hover
+{
+    color:#10759C;
+    background-color:#EDF7FF;
+}
+
+#error .trace
+{
+    margin:15px 15px 15px 10px;
+}
+#error .trace li
+{margin-right:0;}

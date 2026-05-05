@@ -1,0 +1,23 @@
+#kwref-related-links {
+    position: relative;
+    overflow: hidden;
+    margin: 0 0 10px;
+}
+#kwref-related-links,
+ul#kwref-related-links li ul li {
+    list-style-type: none;
+}
+#kwref-related-links .cols {
+    float: left;
+    width: 220px;
+    border-right: solid 1px [SITE_GRAY];
+    margin: 0 20px 0 0;
+}
+#kwref-related-links .last-col {
+    border: none;
+    margin: 0;
+}
+
+ul#kwref-related-links li ul li {
+    margin: 5px 0;
+}

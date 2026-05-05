@@ -1,0 +1,242 @@
+.resultset-company-bloc .resultset-company-action {
+	width: 195px;
+}
+
+.resultset-company-bloc .resultset-products-list {
+	float: left;
+	margin-left: 0px;
+}
+
+.product-preview {
+	width: 455px;
+	height: 104px;
+	padding-top: 10px;
+}
+
+.product-preview .prod-title {
+	width: 350px;
+	height: 87px;
+	float: right;
+	text-align: left;
+	padding-top: 16px;
+	position: relative;
+	bottom: -1px;
+}
+
+.product-preview .prod-title strong {
+	font-size:10px;
+	font-weight: normal;
+	
+}
+.prod-title div.prod-title-desc{
+	font-size:10px;
+	font-weight: normal;
+	margin-left: 13px;	
+}
+.prod-title div.prod-title-desc a{
+	color: [TEXT_GRAY];
+}
+.prod-title div.prod-title-desc a span{
+	color: [TEXT_GRAY];
+}
+.product-preview .prod-title strong a {
+	color: [TEXT_DARK_GRAY];
+}
+.product-preview .prod-title strong a span {
+	color: [TEXT_DARK_GRAY];
+}
+
+.product-preview .prod-title .prod-length {
+	color: [TEXT_GRAY];
+	margin-left: 13px;
+}
+
+.product-preview .prod-title .video {
+	display: block;
+	padding-top: 5px;
+}
+
+.product-preview .prod-img {
+	float:left;
+	width: 84px;
+	height: 84px;
+	line-height: 84px;
+	*line-height: 84px;
+	_line-height: 0px;
+	text-align: center;
+	margin: 0px 10px 10px 5px;
+	position: relative;
+}
+
+.product-preview .prod-img div {
+	width: auto;
+}
+
+.product-preview .prod-img .ico-new {
+	position: absolute;
+	left: -3px;
+	z-index: 10000;
+	top: 9px;
+}
+
+.product-preview .prod-img .image {
+	vertical-align: middle;
+	position: relative;
+	left: 2px;
+	display :inline-block;
+}
+
+.product-preview .prod-img span {
+	display: inline-block;
+}
+
+.product-preview .product-description {
+	padding: 10px 0;
+	text-align: left;
+	vertical-align: middle;
+	/*margin-right:20px;*/
+	font-weight: bold;
+	float:right;
+	width:350px;
+	height: 90px;
+	display: inline;
+} 
+
+.product-preview .product-description a {
+	color: [TEXT_BODY_COLOR];
+}
+.product-preview .product-description strong {
+	font-size: 10px;
+	display: inline;
+}
+
+.product-preview .product-description span{
+	font-size:10px;
+	font-family:Verdana;
+	font-weight:normal;
+}
+
+.product-preview .product-description span.prevdesc {
+	font-weight:bold;
+}
+
+.product-preview .product-description .outer-wrapper, .product-zone-preview .product-zone-image .outer-wrapper {
+	display: table; 
+	height: 100%;
+	overflow: hidden;
+	position: relative;
+	width: 100%;
+}
+.product-preview .product-description .middle-wrapper, .product-zone-preview .product-zone-image .middle-wrapper  {
+	vertical-align: middle;	
+}
+.product-preview .product-description .inner-wrapper, .product-zone-preview .product-zone-image .inner-wrapper {
+	z-index: -500;
+}
+
+.product-zone-preview {
+	width: 390px;
+	text-align: left;
+}
+
+.product-zone {
+	background: #FFFFFF;
+	border: 1px solid [SITE_GRAY];
+	color: [TEXT_DARK_GRAY];
+	display: none;
+	font-weight: bold;	
+	float:left;
+	margin-left:-12px;
+	margin-top: 48px;
+	padding: 10px 0px 10px 10px;
+	position: absolute;
+	width: 400px;
+	z-index: 500;
+}
+
+.product-toggle {
+	vertical-align: top;
+}
+.product-zone-image {
+	padding-right: 8px;
+	vertical-align:top;
+}
+
+.product-zone-toggleshow {
+	cursor: pointer;
+	float: left;
+	margin-right: 2px;
+	clear: both;
+	padding-bottom: 40px;
+}
+
+.product-zone-toggleshow span {
+	/*left: 3px;*/
+	position: relative;
+}
+
+.product-zone-togglehide {
+	cursor: pointer;	
+	float: right;
+	margin:0 10px 0 0;
+}
+
+.product-zone-togglehide span {
+	position: relative;
+}
+
+.product-zone-fulldescription {
+	font-weight: normal;
+	overflow-y: auto;
+}
+
+.product-zone-fulldescription .toggleTrad {
+	bottom: 15px;
+	color:black;
+	height:20px;
+	position: absolute;
+	right:22px;
+	text-align:center;
+	width:124px;
+	background:transparent none repeat scroll 0 0;
+}
+
+.product-zone-fulldescription .toggleTrad .fond {
+	background-color:#FAFAFA;
+	border:1px solid #DADBDF;
+	color:#555659;
+	line-height:15px;
+	margin:2px 2px 2px 7px;
+	padding:2px;
+}
+
+.product-zone-description span {
+	font-weight: normal;
+}
+
+.product-zone-description span.prod-model {
+	margin-right: 20px;
+	white-space:nowrap;
+}
+
+.product-zone-description span.prod-length {
+	white-space:nowrap;
+}
+
+.product-zone-preview .product-zone-image .outer-wrapper {
+	height: 152px;
+	width: 152px;
+}
+
+.indent {
+	margin-left: 10px;
+	display: block;
+}
+
+.moreinfoprodclose {
+	cursor:pointer;
+	background-color: white; 
+	top: 20px; 
+	right: -35px; 
+	position: absolute;
+}

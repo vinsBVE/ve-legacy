@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project name="css-js-build" basedir="." default="merge-css-js-files">
+
+    <property file="build.properties"/>
+
+    <path id="script.classpath">
+
+        <fileset dir="./ant-lib">
+            <include name="**/*.jar"/>
+        </fileset>
+        <pathelement path="./conf/"/>
+        <pathelement path="."/>
+        <pathelement path="../../../target/classes"/>
+
+    </path>
+
+    <taskdef resource="net/sf/antcontrib/antlib.xml" classpathref="script.classpath"/>
+
+    <taskdef name="validate-css" classname="com.ve.css.ant.task.CssValidationTask" classpathref="script.classpath"/>
+
+    <taskdef name="minify-assets" classname="com.ve.css.ant.task.MinifyTask" classpathref="script.classpath"/>
+
+
+    <!--
+        MACRO EXECUTION SQL
+    -->
+    <macrodef name="merge-css-js">
+
+        <attribute name="destFile"/>
+        <attribute name="srcFile"/>
+        <attribute name="srcFolderPath"/>
+        <attribute name="localVarName"/>
+
+        <element name="other-commands" optional="true"/>
+
+        <sequential>
+            <echo message=""/>
+            <echo message=""/>
+            <echo message="Source file       : @{srcFile}"/>
+            <echo message="Dest file         : @{destFile}"/>
+            <echo message="Source path       : @{srcFolderPath}"/>
+        	<echo message="Encoding       	 : ${encoding}"/>
+
+            <!-- Chargement du fichier globalisé -->
+            <loadfile property="@{localVarName}" srcFile="@{srcFile}" encoding="${encoding}">
+                <filterchain>
+                    <striplinebreaks/>
+                </filterchain>
+            </loadfile>
+
+            <echo message="Merging artifacts : ${@{localVarName}}"/>
+
+            <!-- effacement du fichier de destination si il existe -->
+            <delete file="@{destFile}" verbose="true"/>
+
+            <!-- Pour chaque fichier concaténation dans le fichier cible -->
+            <for list="${@{localVarName}}" param="aFile">
+
+                <sequential>
+
+                	<concat destfile="@{destFile}" append="true" outputencoding="${encoding}">
+                        <fileset dir="@{srcFolderPath}" >
+                            <include name="@{aFile}"/>
+                        </fileset>
+                    </concat>
+
+                </sequential>
+            </for>
+
+            <other-commands/>
+
+        </sequential>
+
+    </macrodef>
+
+    <!--
+    ****************************************************************************
+    TARGET : purge-build-folder
+    ****************************************************************************
+
+    Supprime le dossier <root>/build.
+    Le recrée le cas échéant
+
+    ****************************************************************************
+    -->
+    <target name="purge-build-folder">
+
+        <echo message="On purge les anciens fichiers du build." />
+
+    	<delete verbose="true" failonerror="falsean">
+            <fileset dir="${media.folder}/build/">
+                <include name="**/*.js" />
+                <include name="**/*.css" />
+            </fileset>
+        </delete>
+
+    	<delete file="${media.folder}/build/timestamp.txt"/>
+
+        <echo message="Ancien fichiers purgés." />
+
+        <echo message="Recréation du dossier"/>
+        <mkdir dir="${media.folder}/build"/>
+        <mkdir dir="${media.folder}/build/css"/>
+        <mkdir dir="${media.folder}/build/js"/>
+        <mkdir dir="${media.folder}/build/css-minify"/>
+        <mkdir dir="${media.folder}/build/js-minify"/>
+        <echo message="Build créé."/>
+    </target>
+
+
+
+    <!--
+    ****************************************************************************
+    TARGET : merge-css-js-files
+    ****************************************************************************
+
+    Merge l'ensemble des feuilles de styles
+
+    ****************************************************************************
+    -->
+    <target name="merge-css-js-files" depends="purge-build-folder">
+
+        <for list="css,js" param="fileType">
+            <sequential>
+                <for param="filePath">
+                    <fileset dir="${media.folder}/builder/@{fileType}/">
+                        <include name="*" />
+                    </fileset>
+                    <sequential>
+                        <propertyregex override="yes" property="fileName"  input="@{filePath}" regexp=".*/([^\.]*)" replace="\1"/>
+                        <echo message="" />
+                        <echo message="" />
+                        <echo message="Traitement de la clé '${fileName}' pour le type de fichier '@{fileType}'" />
+                        <echo message="" />
+
+                        <merge-css-js srcFile="@{filePath}" destFile="${media.folder}/builder/tmp.@{fileType}"
+                                      srcFolderPath="${media.folder}" localVarName="@{fileType}.${fileName}"/>
+
+                        <for list="${data.domains}" param="siteLabel">
+                            <sequential>
+                                <for list="${data.languages}" param="lang">
+                                    <sequential>
+                                        <copy file="${media.folder}/builder/tmp.@{fileType}" tofile="${media.folder}/build/@{fileType}/${fileName}-@{siteLabel}-@{lang}.@{fileType}" verbose="true">
+                                            <filterset begintoken="@" endtoken="@">
+                                                <filtersfile file="${media.folder}/builder/@{fileType}/properties/@{siteLabel}_defaut.properties"></filtersfile>
+                                                <filtersfile file="${media.folder}/builder/@{fileType}/properties/@{siteLabel}_@{lang}.properties"></filtersfile>
+                                            </filterset>
+                                        </copy>
+                                    </sequential>
+                                </for>
+                            </sequential>
+                        </for>
+                    </sequential>
+                </for>
+            </sequential>
+        </for>
+
+    	<antcall target="print-epoch"/>
+
+    </target>
+
+	<!-- Génèration du fichier timestamp.txt -->
+	<target name="print-epoch">
+
+		<script language="javascript">
+		  <![CDATA[
+				property = project.setProperty("current.time",Math.floor((new Date()).getTime()/1000));
+		  ]]>
+		</script>
+
+		<echo message="Writing timestamp -> ${current.time} to ${media.folder}/build/timestamp.txt" />
+	  	<echo file="${media.folder}/build/timestamp.txt" message="${current.time}"/>
+	</target>
+
+
+
+    <!--
+    ****************************************************************************
+    TARGET : validate-css
+    ****************************************************************************
+
+    Effectue une validation W3C sur les fichiers CSS
+
+    ****************************************************************************
+    -->
+    <target  name="validate-css">
+        <!--Validation des CSS-->
+        <for param="filePath">
+            <fileset dir="${media.folder}/builder/css/">
+                <include name="*" />
+            </fileset>
+            <sequential>
+                <propertyregex override="yes" property="fileName"  input="@{filePath}" regexp=".*/([^\.]*)" replace="\1"/>
+                <echo message="" />
+                <echo message="" />
+                <echo message="Validation CSS de la clé '${fileName}'" />
+                <echo message="" />
+
+                <for list="${data.domains}" param="siteLabel">
+                    <sequential>
+                        <for list="${data.languages}" param="lang">
+                            <sequential>
+                                <validate-css cssFile="${media.folder}/build/css/${fileName}-@{siteLabel}-@{lang}.css" configPath="conf/"/>
+                            </sequential>
+                        </for>
+                    </sequential>
+                </for>
+            </sequential>
+        </for>
+    </target>
+
+
+    <!--
+    ****************************************************************************
+    TARGET : minify
+    ****************************************************************************
+
+    Effectue une minification des fichiers CSS et JS (Cp1252 / UTF-8 / ISO-8859-1)
+
+    ****************************************************************************
+    -->
+    <target name="minify">
+
+        <!--Minification des css-->
+        <minify-assets
+            cssInputFolderPath="${media.folder}/build/css/"
+            cssOutputFolderPath="${media.folder}/build/css-minify/"
+            jsInputFolderPath="${media.folder}/build/js/"
+            jsOutputFolderPath="${media.folder}/build/js-minify/"
+            encoding="${encoding}"
+        />
+
+    </target>
+
+</project>
+

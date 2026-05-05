@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conf>
+    <www>
+        <titre_mail>ALERTES LOG MANAGER (www)</titre_mail>
+        <from>LogManager@aeroexpo.online</from>
+        <destinataire_email>
+            <LOG>technical-debug@aeroexpo.online</LOG>
+            <DEBUG>technical-debug@aeroexpo.online</DEBUG>
+            <WARNING>technical-debug@aeroexpo.online</WARNING>
+            <ERROR>technical-debug@aeroexpo.online</ERROR>
+            <FATAL>technical-debug@aeroexpo.online</FATAL>
+            <SELF_REDIRECT>technical-debug@aeroexpo.online</SELF_REDIRECT>
+        </destinataire_email>
+        <delay2send_email>
+            <LOG>720</LOG>
+            <DEBUG>100</DEBUG>
+            <WARNING>15</WARNING>
+            <ERROR>10</ERROR>
+            <FATAL>5</FATAL>
+            <SELF_REDIRECT>15</SELF_REDIRECT>
+        </delay2send_email>
+        <logdelay_dir>/home/dirind/www/logs/ar/www/Daily/LogManager/delay</logdelay_dir>
+        <log_dir>/home/dirind/www/logs/ar/www/Daily/LogManager/log</log_dir>
+    </www>
+</conf>

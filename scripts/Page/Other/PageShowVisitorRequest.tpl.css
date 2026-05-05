@@ -1,0 +1,27 @@
+
+div.demande {
+	margin: 0 auto;
+	padding: 20px 0px;
+}
+
+.tabs li {
+	list-style-image: none;
+}
+
+.tabvisiteur a {
+	text-decoration: underline;
+}
+
+td.tabvisiteurtd {
+	padding-top: 3px;
+	padding-bottom: 3px;
+	padding-right: 3px
+}
+
+td.titretd {
+	border-right: 1px solid #C0C0C0;
+}
+#MainWrapper{
+	width:700px;
+	margin:0;
+}

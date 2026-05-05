@@ -1,0 +1,109 @@
+/************* Stand Pictures *******************/
+.stand-pictures .tabs {
+	overflow: hidden;
+	float: right;
+	font-size: [TEXT_SMALL_SIZE];
+	font-weight: bold;
+	white-space:nowrap;
+	margin-right: 2px;
+}
+.stand-pictures .tabs li {
+	background-image: url('[IMG_URL]layout/button-zoom-new.gif');
+	width:74px;
+	height:18px;
+	background-repeat: no-repeat;
+	margin-left: 2px;
+	-moz-border-radius: 0px 0px 5px 5px;
+	-webkit-border-radius: 0px 0px 5px 5px;
+	-webkit-border-bottom-left-radius: 5px; /* pour Chrome */
+	-webkit-border-bottom-right-radius: 5px; /* pour Chrome */
+}
+
+.stand-pictures .tabs .current {
+	width:59px;
+	height:18px;
+	background-image: url('[IMG_URL]layout/button-video-new.gif');
+}.stand-pictures .tabs .current span{
+	margin-right:11px;
+}
+/******************** ImageBox *******************/
+.imgBox {
+	padding: 9px 0;
+	text-align: center;
+	border: 1px solid [SITE_GRAY];
+	position:relative;
+	overflow: hidden;
+	max-height:318px;
+	width:318px;
+}
+.imgBox li {
+	list-style-type:none;
+}
+.imgBox .ico{
+	position:absolute;
+	display:block;
+	left:4px;
+	top:15px;
+	margin:0;
+}
+/***************** stand-pictures *****************/
+.stand-pictures {
+	float: left;
+	margin-right: 10px;
+	text-align: center;
+	width:322px;
+}
+
+/***************** stand-content *****************/
+.stand-content {
+	float: left;
+	width: 52%;
+	text-align: justify;
+    padding-right:5px;
+}
+
+/***************** stand-actions *****************/
+.stand-actions {
+	float: left;
+	width:100%;
+}
+
+.more-spec-link {
+	font-size: [TEXT_TITLE_SIZE];
+	text-align: right;
+	margin-right: 20px;
+	margin-top: 0px;
+	margin-bottom: 15px;
+}
+
+/***************** product-header *****************/
+.product-header {
+	position: relative;
+	width: 705px;
+}
+
+.alternateCompany{
+	display:none
+}
+
+.product-description {
+	float: left;
+	width: 570px;
+}
+
+.description {
+	text-align:justify;
+}
+
+
+.main-div {
+	text-align:justify;
+	padding-top:40px;
+	padding-bottom:40px;
+}
+
+.clickThroughLink-news{
+	margin-bottom:10px;
+	*margin-right:60px;
+	float:right;
+}

@@ -1,0 +1,294 @@
+.stand-pictures {
+    float: none;
+    width: 500px;
+}
+
+.product-header {
+	position: relative;
+}
+/* hack ie6 */
+* html .product-header {
+	width: 570px;
+}
+.stand-pictures .tabs .show-media div {
+	text-align: left;
+	margin-left: 8px;
+	margin-top:2px;
+	color: #FFFFFF;
+}
+#ViewDetailProduct {
+	padding: 0;
+	position: relative;
+	float: left;
+	width: 700px;
+}
+#ViewDetailProductSize {
+    left: 0;
+    bottom: 0;
+    width: 735px;
+}
+
+#product-picture td,
+.photo-media img  {
+    vertical-align: middle;
+}
+/* ie6,ie7 hack*/
+* html #shareButtonsDiv iframe{
+    margin-top: -12px;
+}
+*+html #shareButtonsDiv iframe{
+    margin-top: -12px;
+}
+#ViewDetailProduct h1 {
+	color: [TEXT_DARK_GRAY];
+    font: normal 18px Century Gothic, Verdana, sans-serif;
+	text-align: left;
+	margin:  0 0 15px;
+	padding: 0;
+}
+#ViewDetailProduct h1 span {
+    color: [TEXT_GRAY];
+    font-size: 15px;
+}
+
+#cadre-description{
+	position: relative;
+   	min-height:100px;
+   	overflow: hidden;
+   	padding-bottom: 15px;
+}
+
+.toggleTrad{
+	position:absolute;
+   	text-align:left;
+	color:black;
+	height:30px;
+	margin : 4px 0 0;
+        padding: 0 0 19px;
+	left :0px;
+}
+.toggleTrad .fond{
+        line-height: 25px;
+       	background: url("[IMG_URL]new-graphics/main/picto-voir-traduction.gif") no-repeat scroll right 0 transparent;
+	color:[TEXT_DARK_GRAY];
+        padding:4px 25px 4px 0px;
+
+}
+
+.small-button {
+        width: 200px;
+	background: none;
+        font: normal 11px Verdana, Arial, Helvetica, "Liberation Sans", sans-serif;
+}
+
+.Scroller-Container {
+  position: absolute;
+}
+
+/* Style des boutons demandes surchargés à cause des autres pages (news) qui les utilisent */
+.new_button {
+    float: none;
+}
+
+/* surcharge des propriétés css de la page 'stand produit' pour ne pas impacter les autres vues. */
+.product-description {
+    float: none;
+    width: 700px;
+}
+
+#ViewDetailProduct #stand-product-media .stand-pictures .imgBox {
+    border: none;
+    width: 100%;
+    max-height: 500px;
+    padding: 0;
+}
+
+#ViewDetailProduct #ViewDetailProductSize .product-description .more-spec-link {
+    margin : 10px 0 0;
+    padding: 0 0 19px;
+}
+#ViewDetailProduct #ViewDetailProductSize .product-description .more-spec-link a {
+    background: url("[IMG_URL]new-graphics/main/picto-plus.gif") no-repeat scroll right 0 transparent;
+    padding: 2px 25px 3px 0;
+}
+.more-spec-link {
+    width: 160px;
+    float:right;
+}
+
+/* Définition du nouveau bloc image */
+#product-picture {
+    background: url("[IMG_URL]layout/hatching-bkg.gif");
+    height: 500px;
+    width: 500px;
+    position: relative;
+}
+#product-picture td.show-media {
+    text-align: center;
+}
+
+#product-picture div.ico-new-big {
+    background: url("[IMG_URL]layout/ico_new_big.png") no-repeat top left;
+    position: absolute;
+    top: 10px;
+    left: -7px;
+    height: 26px;
+    width: 50px;
+    z-index: 999;
+}
+
+#ViewDetailProduct #ViewDetailProductSize .product-description #cadre-description {
+    position: relative;
+}
+
+#ViewDetailProduct #stand-product-media {
+    width: 735px;
+}
+
+#ViewDetailProduct #stand-product-media .stand-pictures {
+    float: left;
+    margin: 0;
+    width: 500px;
+}
+
+#ViewDetailProduct #stand-product-media .stand-pictures a.image-product-link{
+    display: block;
+    position: relative;
+}
+
+#ViewDetailProduct #stand-product-media .stand-pictures div.icon-zoom-stand{
+    width: 500px;
+    display: block;
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    background: url("[IMG_URL]layout/icon-zoom-stand.png") no-repeat 999px 999px;
+}
+
+#ViewDetailProduct #stand-product-media .stand-pictures div.icon-zoom-stand:hover{
+    background: url("[IMG_URL]layout/icon-zoom-stand.png") no-repeat center center;
+    width: 500px;
+    display: block;
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    z-index: 1;
+}
+
+#ViewDetailProduct #stand-product-media .stand-pictures ul#product-stand-thumb {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+}
+#ViewDetailProduct #stand-product-media .stand-pictures ul#product-stand-thumb li {
+    cursor: pointer;
+    float: left;
+    margin: 0 2px 0 0;
+    position: relative;
+}
+#ViewDetailProduct #stand-product-media .stand-pictures ul#product-stand-thumb li.video {
+    margin: 0;
+}
+#ViewDetailProduct #stand-product-media .stand-pictures ul#product-stand-thumb li.video .player-video-icon {
+    background: url("[IMG_URL]layout/player-video-icon.png") no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 60px;
+}
+
+#ViewDetailProduct #stand-product-media .stand-media-links {
+    height: 500px;
+    width: 235px;
+    float: right;
+    position: relative;
+}
+
+#ViewDetailProduct #stand-product-media .stand-media-links .stand-actions {
+    float: none;
+    width:auto;
+    position: absolute;
+    right: 50%;
+    margin-right: -82px;
+    top: 0;
+}
+#ViewDetailProduct #stand-product-media .stand-media-links .stand-actions-title,
+#ViewDetailProduct #stand-product-media .stand-media-links #social-media-buttons #social-media-buttons-title strong {
+    font: normal 13px Century Gothic, Verdana;
+    color: [TEXT_MIDDLE_GRAY];
+    margin: 0 0 15px;
+}
+
+/* Button partage des media sociaux */
+#ViewDetailProduct #stand-product-media .stand-media-links #social-media-buttons {
+    position: absolute;
+    right: 50%;
+    margin: 0 -75px 0;
+    bottom: 0;
+}
+
+/* Surcharge des listes des catalogues, news et salons. */
+#product-stand-other-datas .list-stand-other {
+    margin: 20px 0 0;
+    padding: 0 0 5px;
+}
+#product-stand-other-datas .list-stand-other .title {
+    font: normal 15px "Century Gothic", Verdana, sans-serif;
+    color: [TEXT_DARK_GRAY];
+    padding: 0;
+    border-bottom: [SITE_GRAY] solid 1px;
+    position: relative;
+}
+
+#product-stand-other-datas .list-stand-other .title strong {
+    background-color: #fff;
+    padding: 0 10px 0 0;
+    position: relative;
+    top: 5px;
+    font-weight: normal;
+}
+#product-stand-other-datas .list-stand-other ul {
+    margin: 25px 0 0;
+}
+
+#product-stand-other-datas .list-stand-other ul.subview-list {
+    list-style: none;
+}
+#product-stand-other-datas .list-stand-other ul.subview-list li {
+    width: 230px;
+    float: left;
+}
+
+#product-stand-other-datas .list-stand-other ul li,
+#product-stand-other-datas .list-stand-other ul li table td {
+    width: 230px;
+}
+
+#product-stand-other-datas .list-stand-other ul.subview-list li.rolloverNoBorders {
+    background: none;
+}
+
+#product-stand-other-datas .list-stand-other .title {
+    color: [TEXT_DARK_GRAY];
+    font: bold 15px Century Gothic, Verdana, sans-serif;
+    margin: 0 0 10px;
+}
+
+#stand-other-linked-catalog,
+#stand-other-news,
+#stand-other-incoming-exhibition {
+    margin: 5px 0 0;
+    padding: 10px 0 4px;
+}
+
+/* Surcharge des boutons de demande */
+#ViewDetailProduct .stand-media-links .stand-actions #button-container .companyRequestButton,
+#ViewDetailProduct .stand-media-links .stand-actions #button-container .companyRequestButton {
+    margin: 0 0 15px;
+    height: 30px;
+}
+#ViewDetailProduct .stand-media-links .stand-actions #button-container .companyRequestButton .large-button-p,
+#ViewDetailProduct .stand-media-links .stand-actions #button-container .companyRequestButton .large-button-px {
+    margin: 0;
+}

@@ -1,0 +1,49 @@
+
+.universes-list {
+	width: 650px;
+	padding-bottom: 100px;
+	float: left;
+}
+
+.introduction {
+	text-align: left;
+	padding-bottom: 25px;
+}
+
+.introduction h2 {
+	padding-bottom: 0px;
+	color: [LINK_COLOR];
+}
+
+.introduction span {
+	color: [TEXT_DARK_GRAY];
+	font-size: 12px;
+}
+
+.universes-list .admin-tradeShow {
+	text-align: center;
+	padding-bottom: 30px;
+}
+
+.universes-list .admin-tradeShow a {
+	text-decoration: underline;
+	color: blue;
+	font-size: 1.1em;
+}
+
+.create-link {
+	width: 250px;
+	float: right;
+	padding-top: 47px;
+}
+
+.create-link .create-link-title {
+	color: [LINK_COLOR];
+	font-size: 1.1em;
+	padding: 8px;
+}
+
+.create-link .create-link-desc {
+	padding: 10px 0;
+	border-top: 1px solid [TEXT_LIGHT_GRAY];
+}

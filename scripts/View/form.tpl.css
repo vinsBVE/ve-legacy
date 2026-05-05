@@ -1,0 +1,604 @@
+.warning-icon {
+    width: 150px;
+    height: 132px;
+    margin: 95px 0 0 30px;
+    background: url("[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif") no-repeat -435px -61px;
+}
+
+.warning-message {
+    margin: 113px 55px 0 0;
+}
+
+.warning-message p {
+    margin: 0 0 20px;
+    line-height: 25px;
+}
+
+.arrow-click {
+    width: 41px;
+    height: 51px;
+    margin: 0 auto;
+    background: url("[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif") no-repeat -100px -70px;
+}
+
+.purchase-closer {
+    background: url("[IMG_URL_DOMAIN]media/ps/images/common/request-form/map-close.png") no-repeat center transparent;
+    cursor: pointer;
+    height: 21px;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    width: 20px;
+}
+
+.purchase-tooltip .infos {
+    margin-top: 5px;
+}
+/* Add some nice box-shadow-ness to the modal tooltip */
+#qtip-modal{
+    max-width: 420px;
+
+    -moz-box-shadow: 0 0 10px 1px rgba(0,0,0,.5);
+    -webkit-box-shadow: 0 0 10px 1px rgba(0,0,0,.5);
+    box-shadow: 0 0 10px 1px rgba(0,0,0,.5);
+}
+
+#qtip-modal .qtip-content{
+    padding: 10px;
+}
+
+.ui-icon-fullscreen{ right: 26px !important; }
+
+.ui-tooltip-fullscreen{
+    left: 0 !important;
+    top: 0 !important;
+
+    width: 90% !important;
+    height: 90% !important;
+}
+
+#request #registerVisitorFormButton{
+    margin: 6px 50px 0 0;
+}
+div#ui-tooltip-0, #ui-tooltip, .ui-tooltip-fullscreen, .qtip {
+    width:auto;
+}
+
+.ui-tooltip, .ui-tooltip-fullscreen, .qtip {
+    display: none;
+    font-size: 10.5px;
+    line-height: 12px;
+    max-width: none;
+    max-height: none;
+    position: absolute;
+}
+
+.purchase-tooltip {
+    background-color: #FFFFFF;
+    background-position: -260px -236px;
+    border: 1px solid #DADBDF;
+    color: #555555;
+    /*width: 310px;*/
+}
+body, html {
+    height: 100%;
+    width: 100%;
+}
+.purchase-tooltip .type {
+    color: #C0C0C0;
+    font-size: 10px;
+    padding: 5px 10px 23px 0;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.purchase-tooltip .contact {
+    float: left;
+    /*padding: 0 0 20px 30px;*/
+}
+.headquarter {
+    left: 335px;
+    top: 321px;
+}
+.purchase-tooltip .contact-name {
+    margin: 0 0 5px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #555;
+}
+
+.purchase-tooltip .type-submit {
+    margin: 5px 0 0;
+    padding: 2px 4px;
+}
+.purchase-tooltip-footer {
+    background-position: -340px 0;
+    clear: both;
+    height: 20px;
+    width: 100%;
+}
+
+.purchase-tooltip, .purchase-tooltip-footer {
+    background-image: url("[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif");
+    background-repeat: no-repeat;
+    text-align: left;
+}
+
+.purchase-tooltip .arrow {
+    background: url("[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif") no-repeat scroll -56px -71px transparent;
+    height: 23px;
+    left: 50%;
+    margin: 0 0 0 -12px;
+    position: absolute;
+    top: -13px;
+    width: 25px;
+}
+
+.request-choice .left ul.errors
+{
+    margin-bottom: 0;
+}
+
+.request-purchase-tooltip {
+    width: 310px;
+}
+.request-purchase-tooltip .contact {
+    width: 50%;
+    padding: 0 0 20px 15px;
+}
+.request-purchase-tooltip .type-submit {
+    float: right;
+    margin: 0 15px 0 0;
+}
+
+.more-dealer-tooltip {
+    width: 250px;
+    font-size:  11px;
+    padding: 25px 0 0;
+}
+.more-dealer-tooltip .contact {
+    width: 50%;
+    margin: 0 0 0 10px;
+    padding: 0;
+}
+#request .more-dealer-tooltip .type-submit {
+    margin: 0 10px 0 0;
+    float: right;
+}
+
+#searchTextField {
+    margin: 45px 0 25px;
+}
+
+.image-request{
+    max-height: 210px;
+    max-width: 210px;
+}
+#error-city {
+    position: relative;
+    top: -20px;
+}
+
+.error, ul.errors {
+    list-style-type: none;
+    color: red;
+    display: block;
+    float: none;
+    font-size: 10px;
+    font-style: italic;
+    font-weight: normal;
+    height: auto;
+    margin: 2px 0 0 128px;
+    padding: 0;
+    width: auto;
+}
+
+ul.errors {
+    margin: -23px 0 12px;
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+.pac-container {padding: 10px 0 0;}
+.pac-item {
+    color: #555;
+    text-align:  left;
+    padding: 5px 15px;
+    font-size: 13px;
+}
+
+#request, #request-content {
+    height: 425px;
+    font: normal 14px "Century Gothic", Verdana, sans-serif;
+    color: #666;
+    text-align: left;
+    background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif');
+    background-repeat: no-repeat;
+}
+
+#request {
+    width: 790px;
+    padding: 10px 0 0;
+    background-position: 0 -226px;
+    background-color: #fff;
+    overflow: hidden;
+}
+#request .type-submit {
+    float: right;
+    margin: 6px 0 0;
+}
+
+#request-content {
+    width: 700px;
+    padding: 0 0 0 70px;
+    background-position: 0 395px;
+}
+
+.request-social {
+    margin: 0 50px 20px 0;
+    padding: 35px 0 15px;
+    font-size: 18px;
+    text-align: center;
+    border-bottom: #dadbdf solid 1px;
+}
+
+.request-choice .left {
+    width: 325px;
+    margin: 40px 0 0;
+}
+.request-choice .left .request-subtitle {margin: 0 0 15px;}
+.request-choice .left ul {
+    margin: 0 0 20px 10px;
+    list-style: none;
+}
+.request-choice .left li {margin: 0 0 5px;}
+.request-choice .right {
+    width: 210px;
+    margin: 10px 30px 0 0;
+    font-size: 11px;
+    text-align: center;
+}
+.request-choice .right table {
+    width: 210px;
+    height: 210px;
+    text-align: center;
+    vertical-align: middle;
+    background: url("[IMG_URL_DOMAIN]images_ne/layout/hatching-bkg-b.gif");
+}
+.request-choice .logo, .request-choice .name {margin: 0 0 15px;}
+.request-choice .ref {color: #999;}
+
+.identification-form input {margin: 0 0 25px;}
+.identification-form .request-title {padding: 40px 0 15px;}
+.identification-form .request-subtitle {margin: 0 0 25px;}
+.identification-form .left {width: 292px;}
+.identification-form .right {
+    width: 293px;
+    margin: 0 50px 0 0;
+}
+.identification-form #fakePhone {margin: 53px 0 0;}
+.more-dealers .left {
+    width: 33%;
+}
+.more-dealers .left .request-subtitle {
+    margin: 115px 0 25px;
+}
+.more-dealers .left p {
+    margin: 20px 0 25px;
+}
+.more-dealers .right {
+    margin: 50px 0 0;
+}
+
+.one-dealer .left, .one-dealer .right {
+    width: 45%;
+    margin: 15px 0 0;
+}
+.one-dealer .right {
+    margin: 15px 50px 0 0;
+}
+.one-dealer p {margin: 20px 0 25px;}
+.one-dealer .textarea {height: auto;}
+.one-dealer .textarea p {margin: 0 0 5px 20px;}
+
+.social-icon {
+    width: 342px;
+    height: 47px;
+    margin: 0 auto;
+    padding: 0 40px 0 0;
+    list-style: none;
+}
+.social-icon li {
+    float: left;
+}
+.social-icon li a {
+    width: 47px;
+    height: 47px;
+    margin: 0 5px;
+    display: block;
+    background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif');
+    background-repeat: no-repeat;
+}
+.social-icon li a.facebook {
+    background-position: 0 -157px;
+}
+.social-icon li a.twitter {
+    background-position: -64px -157px;
+}
+.social-icon li a.youtube {
+    background-position: -129px -157px;
+}
+.social-icon li a.pinterest {
+    background-position: -195px -157px;
+}
+.social-icon li a.googleplus {
+    background-position: -261px -157px;
+}
+.social-icon li a.instagram {
+    background-position: -327px -157px;
+}
+
+.icon-name, .icon-company {
+    width: 35px;
+    height: 35px;
+    background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/request-sprite.gif');
+    background-repeat: no-repeat;
+}
+
+.icon-name {
+    margin: 0 0 10px;
+    background-position: left -49px;
+}
+
+.icon-company {
+    margin: 8px 0 10px;
+    background-position: left -102px;
+}
+
+.icon-adress, .icon-phone, .icon-mail, .icon-website {
+    background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/contact-sprite.gif');
+    background-repeat: no-repeat;
+    padding: 0 0 0 20px;
+}
+
+.icon-adress {
+    background-position: 1px -92px;
+}
+
+.icon-phone {
+    background-position: 1px 0;
+}
+
+.icon-mail {
+    background-position: 0 -33px;
+}
+
+.icon-website {
+    background-position: 1px -125px;
+}
+
+.purchase-tooltip .infos p {
+    margin: 3px 0px;
+}
+
+.center {
+    text-align: center;
+}
+
+/*////FORMS////*/
+.input-design, input.type-text, select, .textarea {
+    font-size: 14px;
+    color: #666;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/input-sprite.gif') repeat-x left -45px #f7f7f7;
+    border-color: #c3c3c4 #efefef #f5f5f6 #e0e0e0;
+    border-style: solid;
+    border-width: 1px;
+}
+
+input.type-text {
+    width: 270px;
+    padding: 5px 10px;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -os-border-radius: 3px;
+    -ms-border-radius: 3px;
+}
+
+select {
+    width: 292px;
+    height: 28px;
+    padding: 4px 10px;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -os-border-radius: 3px;
+    -ms-border-radius: 3px;
+}
+
+.textarea {
+    width: 93%;
+    height: 125px;
+    padding: 5px 10px;
+    font: normal 12px "Century Gothic", Verdana, sans-serif;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -os-border-radius: 4px;
+    -ms-border-radius: 4px;
+}
+
+select {/*Chrome*/
+(-bracket-:hack;
+background: #f7f7f7;
+);
+}
+
+input.type-submit, button.type-submit, a.type-submit {
+    padding: 8px 15px;
+    font-size: 12px;
+    color: #666;
+    background: url([IMG_URL_DOMAIN]media/ps/images/common/request-form/input-sprite.gif) repeat-x left top #f1f1f2;
+    border-color: #dedee0 #d3d3d5 #a4a4a6 #cbcbce;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -os-border-radius: 4px;
+    -ms-border-radius: 4px;
+    cursor: pointer;
+}
+input.type-submit:hover, button.type-submit:hover, a.type-submit:hover {
+    background: #f1f1f2;
+}
+input.type-submit:active, button.type-submit:active, a.type-submit:active {
+    border-color: #a4a4a6 #d3d3d5 #dedee0 #cbcbce;
+}
+
+input.type-checkbox {
+    margin: 0 5px 0 0;
+    position: relative;
+    top: 3px;
+}
+
+input.type-radio {
+    margin: 0 5px 0 15px;
+    position: relative;
+    top: 1px;
+    border: none;
+}
+
+input.indicatif {
+    width: 46px;
+    border-right: none;
+    border-radius: 3px 0 0 3px;
+}
+
+input.phone {
+    width: 199px;
+    border-left: #c3c3c4 solid 1px;
+    border-radius: 0 3px 3px 0;
+}
+
+.tooltipRequestForm {
+    /* Il faut surcharger le max-width qui est définie dans le css par défaut de qTip 2 */
+    max-width: 850px;
+    min-height: 435px;
+    margin: 0;
+    padding: 0;
+    font: 11px Verdana, Arial, Helvetica, "Liberation Sans", sans-serif;
+    color: #cacaca;
+}
+
+.tooltipRequestForm .ui-tooltip-titlebar {
+    position: absolute;
+    top: -20px;
+    height: 30px;
+    padding: 0;
+    text-align: left;
+    font-weight: normal;
+    z-index: 15005;
+    cursor: default;
+    color: #caca;
+}
+
+.tooltipRequestForm .ui-tooltip-titlebar .ui-tooltip-title .left-tab {
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 20px;
+    height: 30px;
+    background: url("new-graphics/tooltip-product/tooltip-product-sprite.png") transparent no-repeat -584px 0;
+    z-index: 160001;
+}
+
+.ui-tooltip-content {
+    padding: 20px 0px;
+}
+
+.tooltipRequestForm .ui-tooltip-content {
+    position: relative;
+    margin: 0;
+    background-color: white;
+    padding: 0px 0px;
+}
+
+.tooltipRequestForm .clear {
+    clear: both;
+}
+
+
+.tooltipRequestForm .tooltip-title {
+    position: absolute;
+    top: -30px;
+    min-width: 100px;
+    height: 30px;
+    background-color: lightblue;
+}
+
+#qtip-overlay #map-layer {
+    width: 90%;
+    height: 90%;
+    top: 5%;
+    left: 5%;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/map-bkg.jpg') no-repeat center center;
+}
+
+#qtip-overlay{
+    position: fixed;
+    left: -10000em;
+    top: -10000em;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/stand/viewer/overlay.png');
+}
+
+/* Applied to modals with show.modal.blur set to true */
+#qtip-overlay.blurs{ cursor: default}
+
+#request #qtip-overlay div{
+    position: absolute;
+    left: 0; top: 0;
+    width: 100%;
+    height: 100%;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/stand/viewer/overlay.png');
+}
+
+#qtip-overlay div {
+    background: none;
+    opacity: 1;
+}
+
+#overlayTooltip {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    display: none;
+    opacity: 0;
+    background: url("new-graphics/tooltip-product/overlay-20-black.png") transparent repeat;
+}
+
+.tooltipRequestForm .closer {
+    z-index: 3;
+    height: 20px;
+    width: 25px;
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/request-form/contact-sprite.gif') no-repeat center -65px transparent;
+    cursor: pointer;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+
+}
+
+
+.tooltipRequestForm.size-10 { width: 790px; max-width: 790px; }
+.tooltipRequestForm.size-9 { width: 720px; max-width: 720px; }
+.tooltipRequestForm.size-8 { width: 650px; max-width: 650px; }

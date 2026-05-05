@@ -1,0 +1,159 @@
+.preview-catalog {
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+.preview-catalog .pdf-preview, .preview-catalog .center, .preview-catalog .company-logo {
+    float: left;
+}
+
+.preview-catalog .pdf-preview {
+    float: left;
+    width: 95px;
+    height: 137px;
+    text-align: center;
+}
+
+.preview-catalog .pdf-preview img {
+    border: 1px solid [SITE_GRAY];
+    width: 95px;
+}
+
+.preview-catalog .center {
+    float: left;
+    width: 195px;
+    margin: 0 10px;
+    color: [TEXT_GRAY];
+}
+
+.preview-catalog .center strong {
+    display:block;
+    font-size: [TEXT_SMALL_SIZE];
+    color: [TEXT_DARK_GRAY];
+    font-weight: bold;
+}
+
+.preview-catalog .company-logo {
+    float: left;
+    width: 140px;
+    text-align: center;
+}
+
+.stand-link {
+    clear: both;
+    text-align: right;
+    border-bottom: 1px solid [SITE_GRAY];
+    padding-bottom : 10px;
+}
+
+
+/*******************************************************************************
+ *   Responsive Design
+ *
+ * Il a été noté que le coté "responsive" pour les résolution < 704 px.
+ * C'est à 703px que l'agencement des  éléments devient non désirable.
+ ******************************************************************************/
+
+@media only screen and (max-width:703px){
+    .preview-catalog{
+        /* Reagencement des éléments */
+        display: -webkit-box;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        -webkit-box-direction: normal;
+        -moz-box-direction: normal;
+        -webkit-box-orient: vertical;
+        -moz-box-orient: vertical;
+        -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        -webkit-flex-wrap: nowrap;
+        -ms-flex-wrap: nowrap;
+        flex-wrap: nowrap;
+        -webkit-box-pack: start;
+        -moz-box-pack: start;
+        -webkit-justify-content: flex-start;
+        -ms-flex-pack: start;
+        justify-content: flex-start;
+        -webkit-align-content: stretch;
+        -ms-flex-line-pack: stretch;
+        align-content: stretch;
+        -webkit-box-align: start;
+        -moz-box-align: start;
+        -webkit-align-items: flex-start;
+        -ms-flex-align: start;
+        align-items: flex-start;
+
+        height:222px;
+        padding-bottom:15px;
+        border-bottom: 1px solid [SITE_GRAY];
+    }
+
+    .preview-catalog .pdf-preview,
+    .preview-catalog .center,
+    .preview-catalog .company-logo{
+        /* Reagencement des éléments */
+        -webkit-box-ordinal-group: 1;
+        -moz-box-ordinal-group: 1;
+        -webkit-box-flex: 0;
+        -moz-box-flex: 0;
+        -webkit-flex: 0 1 auto;
+        -ms-flex: 0 1 auto;
+        flex: 0 1 auto;
+        -webkit-align-self: center;
+        -ms-flex-item-align: center;
+        align-self: center;
+    }
+
+    .preview-catalog .pdf-preview{
+        height:137px;
+        margin:auto;
+
+        -webkit-order: 2;
+        -ms-flex-order: 2;
+        order: 2;
+    }
+
+    .preview-catalog .center  {
+        height:25px;
+        margin:auto;
+        width:100%;
+        text-align: center;
+        word-wrap: break-word;
+
+        /* Reagencement des éléments */
+        -webkit-order: 3;
+        -ms-flex-order: 3;
+        order: 3;
+    }
+
+    .preview-catalog .company-logo {
+        height:51px;
+        margin:auto;
+
+        -webkit-order: 1;
+        -ms-flex-order: 1;
+        order: 1;
+    }
+
+    .company-logo,
+    .preview-catalog .pdf-preview {
+        position: relative;
+    }
+    .company-logo img,
+    .preview-catalog .pdf-preview img {
+        position: absolute;
+        margin: auto;
+        padding: 0;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: 0;
+    }
+
+    .stand-link{
+        display:none;
+    }
+}

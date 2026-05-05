@@ -1,0 +1,94 @@
+div.resultset-header-wrapper {
+    border-bottom: 1px solid [SITE_GRAY];
+    width: 75%;
+    padding-bottom: 6px;
+}
+
+div.resultset-header-wrapper-video {
+    width: 100%;
+}
+
+h1.resultset-sub-title  {
+    color:[LINK_TITLE_COLOR];
+    display:inline;
+    font-size:15px;
+    font-weight:bold;
+    margin-right:2px;
+}
+
+.subcategories-grouplist {
+	float: left;
+	width: 49%;
+	margin-top:23px;
+}
+.subcategories-grouplist table{
+	width:100%;
+}
+.subcategories-grouplist table .col{
+	width:50%;
+}
+.subcategories-grouplist .group-list {
+	width: 90%;
+	margin-right: 4%;
+	border-top: none;
+	padding-top: 5px;
+}
+
+.subcategories-grouplist .group-list a{
+    padding: 3px 6px 3px;
+}
+
+.subcategories-grouplist .group-list span.count{
+    padding: 3px 0 0;
+}
+
+.preview-video-product-list {
+	float: right;
+	width: 49%;
+	margin: 36px 0 0;
+}
+
+.sponsors-list {
+	float: right;
+	width: 20%;
+}
+
+#standBottom{
+	margin: 20px auto;
+	padding: 0 10px;
+	width: 90%;
+    display:inline-block;
+}
+
+#standBottom h2 {
+	display: inline;
+	font-size: 12px;
+	font-weight: normal;
+	color: [TEXT_DARK_GRAY];
+}
+
+#standBottom h4 {
+	display: inline;
+	font-weight: normal;
+}
+
+#standBottom a{
+	*font-size: 11px;
+}
+
+.kwrefListFooter li, #subcatListFooter li, div#subCatList li {
+     display:inline;
+ 	list-style-type: none;
+ }
+
+/* ajout du style de la colonne des produits récemment ajoutés (comme en page d'accueil des produits) */
+.left-border-ne, .left-border-ae, .left-border-me{
+    min-height:700px;
+    margin-bottom:0px;
+}
+.recent-products-list {
+    overflow: visible;
+    float: right;
+    width: 20%;
+    margin-top: -25px;
+}

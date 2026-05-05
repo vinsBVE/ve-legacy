@@ -1,0 +1,37 @@
+SELECT
+    [ALL | DISTINCT | DISTINCTROW ]
+      [HIGH_PRIORITY]
+      [STRAIGHT_JOIN]
+      [SQL_SMALL_RESULT] [SQL_BIG_RESULT] [SQL_BUFFER_RESULT]
+      [SQL_CACHE | SQL_NO_CACHE] [SQL_CALC_FOUND_ROWS]
+    select_expr, ...
+    [FROM table_references
+    [WHERE where_condition]
+    [GROUP BY {col_name | expr | position}
+      [ASC | DESC], ... [WITH ROLLUP]]
+    [HAVING where_condition]
+    [ORDER BY {col_name | expr | position}
+      [ASC | DESC], ...]
+    [LIMIT {[offset,] row_count | row_count OFFSET offset}]
+    [PROCEDURE procedure_name(argument_list)]
+    [INTO OUTFILE 'file_name' export_options
+      | INTO DUMPFILE 'file_name'
+      | INTO @var_name [, @var_name]]
+    [FOR UPDATE | LOCK IN SHARE MODE]]
+
+
+
+table_references:
+    table_reference, table_reference
+  | table_reference [INNER | CROSS] JOIN table_reference [join_condition]
+  | table_reference STRAIGHT_JOIN table_reference
+  | table_reference LEFT [OUTER] JOIN table_reference join_condition
+  | table_reference NATURAL [LEFT [OUTER]] JOIN table_reference
+  | { OJ table_reference LEFT OUTER JOIN table_reference
+        ON conditional_expr }
+  | table_reference RIGHT [OUTER] JOIN table_reference join_condition
+  | table_reference NATURAL [RIGHT [OUTER]] JOIN table_reference
+
+table_reference:
+    tbl_name [[AS] alias] [index_hint)]
+

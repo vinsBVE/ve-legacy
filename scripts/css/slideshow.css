@@ -1,0 +1,51 @@
+#header-banner {
+    position: absolute;
+    left: 0px;
+    bottom: 12px;
+    width: 970px;
+    height: 250px;
+    display: block;
+}
+#header-banner img {
+    text-align: center;
+}
+
+#header-banner .display-ads-banner {
+    left: 0px;
+    bottom: 3px;
+    z-index: 9;
+    position : absolute;
+    margin-top: 0px;
+    width: 970px;
+    height: 250px;
+}
+
+#header-banner:hover {
+    cursor: default;
+}
+
+#display-ads-button-list {
+    z-index: 20;
+    position: absolute;
+    top: 0px;
+    right: 0;
+    height: 20px;
+}
+
+.display-ads-button:hover {
+    cursor: default;
+}
+
+#display-ads-button-list a{
+    background: url("[IMG_URL_DOMAIN]media/ps/images/common/buttons/header-banner-button.png") no-repeat scroll center top transparent;
+    display: block;
+    float: left;
+    height: 10px !important;
+    outline: medium none;
+    width: 10px;
+    text-indent: -10000px;
+}
+
+#display-ads-button-list a.activeSlideButton{
+    background: url("[IMG_URL_DOMAIN]media/ps/images/common/buttons/header-banner-button.png") no-repeat scroll center bottom transparent;
+}

@@ -1,0 +1,30 @@
+/*
+    Version: $Id$
+    Description:
+        Définit le style spécifique au site AG
+*/
+
+#headerWrapper, #footerWrapper {
+    background-color: #4356a6;
+}
+#headerWrapper {
+    background-image: url([IMG_URL]backoffice/header/monde.gif);
+}
+
+#footerWrapper div#divContactComm, #footerWrapper div#divContactPress {
+    background: url([IMG_URL]backoffice/footer/signature_top.gif) no-repeat left top #FFF;
+}
+
+#footerWrapper div#divContactComm div, #footerWrapper div#divContactPress div {
+    background: url([IMG_URL]backoffice/footer/signature_top.gif) no-repeat right top;
+}
+
+table#mainMenu td.mainMenuCol1, table#mainMenu tr:hover td, table.newsTableTitle td {
+    background-color: #8591c5;
+}
+table.newsTable {
+    border-bottom: #8591c5 solid 1px;
+}
+div.index div#mainInfosNews h3 {
+    color: #8591c5;
+}

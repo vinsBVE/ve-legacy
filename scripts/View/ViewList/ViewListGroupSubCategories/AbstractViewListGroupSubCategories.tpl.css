@@ -1,0 +1,14 @@
+.subcategories-grouplist .group-list {
+	margin-top: 5px;
+	margin-bottom: 38px;
+	border-top: none;
+}
+
+.group-list {
+	margin: 5px 2% 40px 0;
+}
+.subcategories-grouplist {
+	width: 79%;
+	margin-top: 23px;
+	padding-top: 5px;
+}

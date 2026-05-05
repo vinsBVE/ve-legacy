@@ -1,0 +1,207 @@
+.thumbnail-recent-product {
+    float: none;
+    text-align: center;
+    padding: 0;
+    margin: 10px 0 50px;
+    cursor: pointer;
+}
+
+.thumbnail-recent-product .logo img{
+    max-height:45px;
+}
+
+.thumbnail-recent-product a {
+    color: #000000;
+}
+
+.thumbnail-recent-product .picture {
+    position:relative;
+    padding:0;
+    border:none;
+    margin: 10px auto;
+    width:150px;
+    border: none;
+}
+
+.thumbnail-recent-product .picture .product{
+    display:block;
+    margin:auto;
+}
+
+.thumbnail-recent-product .picture .ico{
+    position:absolute;
+    left:-5px;
+    top:5px;
+    margin:0;
+}
+
+.thumbnail-recent-product .picture .ico img{
+    display: block;
+    margin: 0 0 5px;
+}
+
+.thumbnail-recent-product .product-zone-item {
+    margin:10px auto;
+    padding:0;
+    position:relative;
+    width:150px;
+    height:auto;
+}
+
+.thumbnail-recent-product .prod-desc {
+    margin:0.5em 0;
+}
+
+.thumbnail-recent-product .product-thumbnail {
+    width:150px;
+    position: relative;
+}
+
+.thumbnail-recent-product .product-thumbnail .prod-desc span {
+    font-weight:normal;
+}
+
+.thumbnail-recent-product .prod-img {
+    display: inline-block;
+    position: relative;
+    height: auto;
+    line-height: normal;
+    text-align: center;
+    vertical-align: middle;
+    width: auto;
+    #zoom: 1;
+    #display: inline;
+}
+
+.thumbnail-recent-product .prod-img span,
+.thumbnail-recent-product .no-js {
+    display:none;
+}
+.recent-products-list .thumbnail-list .product-toolip-container {
+    background-color: #FFF;
+    border: 1px solid [SITE_GRAY];
+    cursor: pointer;
+    padding: 10px;
+    width: 300px;
+    min-height: 160px;
+    position: absolute;
+    z-index: 9999;
+    display: none;
+    top: -75px;
+    left: -75px;
+}
+
+.inovo-icons {
+    background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/pictos/inovo-icons.png');
+    background-repeat: no-repeat;
+    margin-bottom: 2px;
+}
+.eco-big, .design-big, .techno-big, .new-big, .video-big {
+    width: 54px;
+    height: 24px;
+}
+.eco-small, .design-small, .techno-small, .new-small, .video-small {
+    width: 42px;
+    height: 19px;
+}
+
+.eco-big {background-position: 0 0;}
+.design-big {background-position: -54px 0;}
+.techno-big {background-position: -108px 0;}
+.new-big {background-position: -162px 0;}
+.video-big {background-position: -216px 0;}
+
+.eco-small {background-position: -270px 0;}
+.design-small {background-position: -312px 0;}
+.techno-small {background-position: -354px 0;}
+.new-small {background-position: -396px 0;}
+.video-small {background-position: -438px 0;}
+
+.product-inovo-pictos {
+    position: absolute;
+    top: 5px;
+    left: -5px;
+}
+
+.recent-products-list .thumbnail-list .product-toolip-container,
+.product-toolip-container .product-toolip {
+    text-align: left;
+}
+.product-toolip-container .product-toolip {
+    position: relative;
+}
+
+.product-toolip-container .product-toolip .product-toolip-image {
+    text-align: center;
+    position: relative;
+}
+.product-toolip-container .product-toolip .product-toolip-title {
+    margin: 0 0 10px;
+}
+.product-toolip-container .product-toolip .product-toolip-title .product-toolip-model {
+    color: [TEXT_GRAY];
+}
+.product-toolip-container .product-toolip .product-toolip-description {
+    position: relative;
+    display: block;
+    text-align: justify;
+    padding: 0 0 25px;
+}
+
+.product-toolip-container .product-toolip .link-more-info {
+    position: absolute;
+    right:0;
+}
+
+.link-more-info {
+    position: absolute;
+    bottom: -4px;
+    text-align: right;
+    background:url("[IMG_URL]new-graphics/main/picto-plus.gif") no-repeat scroll right 0 transparent;
+    color:[TEXT_DARK_GRAY];
+    padding:4px 25px 4px 0px;
+}
+.product-toolip-container .product-toolip .product-toolip-translate-button {
+    color:black;
+    height:20px;
+    position: absolute;
+    bottom: -7px;
+    left:0px;
+    text-align:left;
+    width: 200px;
+    background:transparent none repeat scroll 0 0;
+}
+
+.product-toolip-container .product-toolip .product-toolip-translate-button .fond {
+    line-height: 25px;
+    background: url("[IMG_URL]new-graphics/main/picto-voir-traduction.gif") no-repeat scroll right 0 transparent;
+    color:[TEXT_DARK_GRAY];
+    padding:4px 25px 4px 0px;
+}
+
+.product-toolip-container .product-toolip .product-toolip-translate-button,
+.product-toolip-container .product-toolip .product-toolip-translate-content,
+.product-toolip-container .product-toolip .product-toolip-company {
+    display: none;
+    font: normal 11px Verdana, Arial, Helvetica, "Liberation Sans", sans-serif;
+}
+
+
+/*******************************************************************************
+ ****                      Responsive Design                                ****
+ *******************************************************************************/
+
+/****************************
+ * Resolution <= 968
+ ****************************/
+
+@media only screen and (max-width: 968px){
+
+    /* Passage des nouveaux produits d'un panneau vertical au panneau horizontal*/
+    .thumbnail-recent-product{
+        float:left;
+        width:[RESPONSIVE_THUMBNAIL_RECENT_PRODUCT_WIDTH];
+        width:25%;
+    }
+
+}

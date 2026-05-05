@@ -1,0 +1,43 @@
+*{
+    font-family: Verdana, arial;
+    font-size: 11px;
+}
+img{
+    vertical-align: middle;
+    border: 0;
+}
+button{
+    cursor: pointer;
+    outline:none;
+}
+.buttons{
+    padding: 2px 8px;
+}
+.blue_button,
+.big_blue_button,
+.gray_button {
+    border: 1px solid;
+    margin: 1px;
+    padding: 1px 4px;
+    text-align: center;
+    background: white;
+    text-decoration: none;
+}
+.blue_button,
+.big_blue_button {
+    cursor: pointer;
+    color: DodgerBlue;
+}
+.gray_button {
+    cursor: not-allowed;
+    color: gray;
+}
+.big_blue_button {
+    font-size: 14px;
+    padding: 3px 10px;
+}
+.blue_button:hover,
+.big_blue_button:hover{
+    color: #E16F00;
+}
+

@@ -1,0 +1,45 @@
+.filter-list {
+	border-top: 1px solid [SITE_GRAY];
+	border-bottom: 1px solid [SITE_GRAY];
+	padding: 4px 0;
+	font-weight: bold;
+	text-align: center;
+	font-size: [TEXT_SMALL_SIZE];
+}
+
+.filter-list-by {
+	width: 260px;
+}
+
+.filter-list-by th {
+	padding: 0 5px;
+	background: [SITE_GRAY];
+	text-align: right;
+	line-height: 22px;
+}
+
+.filter-list-by tfoot {
+	font-size: [TEXT_SMALL_SIZE];
+}
+
+.filter-list-by td {
+	padding: 5px 3px 5px 10px;
+	border-bottom: 1px solid [SITE_GRAY];
+	vertical-align: top;
+}
+
+.filter-list-by .text {
+	text-align: left;
+}
+
+.filter-list-by .count {
+	color: [LINK_HOVER];
+	font-weight: bold;
+	text-align: right;
+}
+
+.filter-list-by .current * {
+	background: [LINK_HOVER];
+	color: #FFFFFF;
+	border-color: [LINK_HOVER];
+}

@@ -1,0 +1,79 @@
+.slider-wrapper {
+	width : 100%;
+	margin-bottom: 30px;
+}
+
+.slider-label {
+    border-bottom: 1px solid [SITE_GRAY];
+    font-size: 11px;
+    line-height: 23px;
+    margin-bottom: 8px;
+    padding-bottom: 3px;
+    font-weight: bold;
+    color: [TEXT_DARK_GRAY];
+}
+
+.slider-display {
+	position : relative;
+	height : 20px;
+	width : 100%;
+	margin :10px auto 0;
+}
+
+.slider-min, .slider-max {
+	position : absolute;
+}
+
+.slider-min {
+	left : 0%;
+	white-space: nowrap;
+}
+
+.slider-max {
+	right : 0%;
+	white-space: nowrap;
+}
+
+.slider-reset {
+	display: none;
+	margin-top : 7px;
+	cursor : pointer;
+	float: right;
+}
+
+.slider-bar {
+	float : left;
+	width : 80%;
+	margin-left : 10% !important;
+}
+
+.slider-bar .ui-slider-range {
+	background : [FILTER_BG_COLOR];
+	opacity: 1;
+	filter:Alpha(Opacity=100);
+}
+.slider-bar-wrapper {
+	background: url("images/ui-bg_flat_75_ffffff_40x100.png") repeat-x scroll 50% 50% #f0f0f0;
+	border: 1px solid #AAAAAA;
+	color: #222222;
+	height: 3px;
+	width: 260px;
+	margin:auto;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+}
+
+.slider-bar-wrapper .ui-widget-content {
+	border: none;
+	background: url("images/ui-bg_flat_75_ffffff_40x100.png") repeat-x scroll 50% 50% #f0f0f0;
+	height: 2px;
+}
+
+.ui-slider-horizontal .ui-slider-range {
+    height: 3px;
+}
+
+.ui-slider .ui-slider-handle {
+    width: 9px;
+    height: 9px;
+}

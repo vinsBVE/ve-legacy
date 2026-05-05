@@ -1,0 +1,157 @@
+*{
+	font-family: Verdana,Arial,Helvetica,sans-serif;
+	font-size: 12px;
+}
+body{
+	text-align:center;
+	background-color: #E6E6FA;
+	padding:0px;
+	margin:0px;
+}
+div,table{
+	margin:auto;
+	border-collapse: collapse;
+}
+input{
+	text-align: center;
+}
+.logout{
+	line-height:20px;
+	vertical-align:middle;
+	text-align:right;
+	float:right;
+}
+.user{
+	text-align:center;
+	float:right;
+}
+.user div{
+	background-color: #FF0000;
+	text-align:center;
+}
+.dateFilter{
+	float:left;
+	width: 350px;
+	height: 50px;
+	line-height:50px;
+	text-align: center;
+	background-color: #CCCCCC;
+	border: 2px solid black;
+	font-size: 15px;
+}
+.dateFilter span{
+	vertical-align:middle;
+	position: relative;
+}
+#start,#finish{
+	vertical-align:middle;
+	width: 75px;
+	position: relative;
+}
+#reset{
+	vertical-align:middle;
+	height: 35px;
+	width:90px;
+	position: relative;
+}
+.tableTitle{
+	font-size: 26px;
+	font-weight: bold;
+	color: blue;
+	text-align: left;
+}
+#StatProduction{
+	width: 1250px;
+	text-align: center;
+	border-collapse: collapse;
+	border: 2px solid black;
+	font-size: 15px;
+}
+.history{
+	width: 1250px;
+	text-align: center;
+	border-collapse: collapse;
+	border: 2px solid black;
+	font-size:15px;
+}
+.editable{
+	width: 1250px;
+}
+.mainHeader{
+	background-color: #CCCCCC;
+}
+.mainHeader td{
+	border-right :2px solid black;
+	border-bottom :1px solid black;
+}
+.subHeader{
+	background-color: #CCCCCC;
+}
+.subHeader td{
+	border-right: 1px solid black;
+	border-bottom :2px solid black;
+}
+.first, .second, .main, .sub{
+	color: blue;
+}
+.first td{
+	font-size:14px;
+	font-weight:bold;	
+	background-color: #848484;
+}
+.third, .content{
+	color: black;
+}
+.second td{
+	width: 100px;
+}
+.third td{
+	width: 100px;
+	border-right: 1px solid black;
+}
+.content td{
+	border-bottom: 1px solid black;
+}
+.second .subTotal, .third .subTotal{
+	border-right: 2px solid black;
+}
+.second .total, .third .total{
+	width: 120px;
+}
+.sub .right, .content .right{
+	border-right: 2px solid black;
+}
+.content td{
+	border-right: 1px solid black;
+}
+.content input{
+	border: none;
+}
+.saved{
+	background-color: #C0FFC0;
+}
+.nameDetail{
+	width: 90px;
+}
+.birthday, .profil, .activation{
+	width: 100px;
+}
+.email, .company{
+	width: 140px;
+}
+.password, .motive{
+	width: 120px;
+}
+.language{
+	width: 50px;
+}
+.temps{
+	width: 70px;
+}
+
+.date{
+	width: 85px;
+}
+.calendar{
+	width:252px;
+}

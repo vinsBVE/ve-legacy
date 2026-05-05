@@ -1,0 +1,39 @@
+/**
+ * CSS associé à progressBar.php
+ * Uniquement à l'intérieur de l'iframe de la barre de progression
+ */
+
+body{
+    text-align : center;
+    font-family : Verdana;
+    font-size : 12px;
+    background-color: #FFFFFF;
+}
+
+#progressBarCadre{
+    height : 70px;
+    width : 300px;
+    position : absolute;
+    top : 50%;
+    left : 50%;
+    margin-top : -35px;
+    margin-left : -150px;
+}
+
+#progressBarText{
+    height : 19px;
+}
+
+#progressBarImg{
+    margin : 0px;
+    padding : 0px;
+    width : 120px;
+    height : 12px;
+    background-position : -125px;
+}
+
+#progressBarPercent{
+    height : 19px;
+    line-height : 19px;
+    color : #C0C0C0;
+}

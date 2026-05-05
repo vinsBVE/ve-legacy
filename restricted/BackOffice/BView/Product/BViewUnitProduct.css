@@ -1,0 +1,235 @@
+
+.productText{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.productText td{
+    border-bottom: 1px solid #DDDDDD;
+    padding: 2px;
+}
+
+.productText th{
+    font-weight: bold;
+    text-align: left;
+}
+
+.leftPanel td{
+    text-align: center;
+    background-color: #E6E6E6;
+    vertical-align: middle;
+}
+
+#ui-datepicker-div{
+    z-index: 1000;
+}
+
+
+.productWithCompanyInfo{
+    margin: 4px auto;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.productWithCompanyInfo td{
+    border: 1px solid #CCCCCC;
+}
+
+.productInfoButton{
+    margin: auto;
+}
+
+.productInfoButton td{
+    border: none;
+}
+
+.productIDPTxtNotice{
+    border:1px solid #000000;
+    background-color:#FCFCFC;
+    padding:2px;
+    font-family:arial;
+    font-size:9pt;
+    text-align:left;
+    width:400px;
+}
+
+.company-specialty {
+    display: block;
+    color: grey;
+    margin: 0 5px 0 0;
+}
+
+
+.productText .idpLien{
+    width: 268px;
+}
+
+ul.techSpec {
+    margin: 5px 0.5%;
+    width:99%;
+    background-color: #E6E6E6;
+    letter-spacing: -4px;
+    padding: 0;
+}
+
+ul.techSpec li {
+    display:inline-block;
+    width:32%;
+    background-color: #FFF;
+    margin: 5px 1%;
+    letter-spacing: normal;
+}
+
+ul.techSpec li:first-child { margin: 5px 0 5px 1%; }
+ul.techSpec li:nth-child(3) { margin: 5px 1% 5px 0; }
+
+ul.techSpec p {
+    text-decoration: none;
+    margin: 2px 5px;
+    font-size: 11px;
+}
+ul.techSpec p.title { font-weight: bold; }
+
+ul.techSpec li {
+    vertical-align: top;
+}
+
+.product_detail {
+    text-align: center;
+}
+
+.product_detail > table, .new-product {
+    background-color: #E6E6E6;
+    border-collapse: collapse;
+    border-bottom: 4px solid #E6E6E6;
+}
+
+.product_detail > table .nopadding {
+    padding: 0;
+}
+
+.product_detail .first-column,
+.new-product .first-column {
+    border-right: 1px solid #F9F9F9;
+}
+
+.product_detail .defineProduct,
+.new-product .defineProduct {
+    text-align: center;
+    margin: 15px;
+}
+
+.product_detail .allProductActions,
+.new-product .allProductActions {
+    background-color: #F9F9F9;
+    padding: 10px;
+}
+
+.product_detail .allProductActions .productActions,
+.new-product .allProductActions .productActions {
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.product_detail .allProductActions .productActions .helpzoneClass,
+.new-product .allProductActions .productActions .helpzoneClass {
+    display: inline-block;
+}
+
+.product_detail .allProductActions .productActionsRight,
+.new-product .allProductActions .productActionsRight {
+    width: 50%;
+    display: inline-block;
+    text-align: left;
+    vertical-align: top;
+    margin-top: 0px;
+}
+
+.product_detail .allProductActions .productActions > div,
+.product_detail .allProductActions .productActionsRight > div,
+.new-product .allProductActions .productActions > div,
+.new-product .allProductActions .productActionsRight > div {
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+#ladivhelp {
+    max-width: 500px;
+    margin-right: 20px;
+}
+
+.colIdpLien.en input.empty,
+.iconWww.en img.empty{
+    border-style: solid;
+    border-width: 1px;
+    border-color: red;
+}
+
+.productPrice > .price {
+    font-weight: bold;
+}
+
+span.managePrices {
+    margin-right: 5px;
+}
+
+.productPrice .message-content {
+    display: none;
+    border: 1px solid #e2e2e2;
+    margin: 5px 0;
+    padding: 5px;
+    width: 400px;
+    position: absolute;
+    background-color: #fff;
+    z-index: 1;
+}
+.productPrice .message-content div {
+    margin: 5px 0;
+}
+
+.highlightProductButton > .BIcon {
+    display: none!important;
+}
+
+.popup-alert {
+    position: fixed;
+    top: 30%;
+    left: 20%;
+    right: 20%;
+    background-color: white;
+    width: 60%;
+    border: 4px solid #ff0000;
+    border-radius: 10px;
+    box-shadow: 6px 6px 3px #aaa;
+    padding: 40px 30px;
+    font-size: 16px;
+    text-align: center;
+    box-sizing: border-box;
+    cursor: pointer;
+    z-index: 99999;
+}
+
+.popup-alert .BIcon {
+    top: 5px;
+    right: 5px;
+    position: absolute;
+    background-position: -120px -33px;
+    width: 24px;
+    height: 24px;
+    border: none;
+    vertical-align: middle;
+}
+
+.productText .more {
+    color: gray;
+    text-align: left;
+    font-style: italic;
+    cursor: pointer;
+}
+.productText .more td {
+    border: 0;
+}
+.productText .hidden {
+    display: none;
+}

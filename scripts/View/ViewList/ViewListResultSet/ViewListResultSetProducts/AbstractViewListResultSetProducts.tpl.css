@@ -1,0 +1,24 @@
+.resultset-products-list .product-description {
+	border-bottom: 1px solid [SITE_GRAY];
+}
+
+.resultset-products-list .resultset-footer-link  {
+	margin: 10px 0;
+	text-align: right;
+	clear:both;
+}
+
+.resultset-footer-link span {
+	color: [SITE_DIM_GRAY];
+	font-weight: bold;
+}
+
+.resultset-footer-link span.more-products {
+    padding: 2px 0 4px 25px;
+    background: url([IMG_URL]new-graphics/main/picto-plus.gif) no-repeat scroll 0 0 transparent;
+}
+
+.resultset-footer-link span.no-more-products {
+    padding: 2px 0 4px 25px;
+    background: url([IMG_URL]new-graphics/main/picto-moins.gif) no-repeat scroll 0 0 transparent;
+}

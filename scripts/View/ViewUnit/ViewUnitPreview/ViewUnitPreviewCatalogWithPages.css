@@ -1,0 +1,19 @@
+.previewCatalogWithCatalog {
+	width: 60%;
+}
+.cataloglogo {
+	float: left;
+	width: 15%;
+	text-align:center;
+}
+.catalogPages {
+	float: left;
+	width: 85%;
+}
+.catalogPages .resImg {
+	padding: 0 3px;
+	float: left;
+}
+.clear {
+	clear: both;
+}

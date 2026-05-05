@@ -1,0 +1,40 @@
+.container {
+	width: 455px;
+}
+
+.label {
+	margin: 0px;
+	padding: 20px, 5px;
+	text-align: left;
+}
+
+.img {
+	width: 55px;
+	height: 55px;
+	position: relative;
+	top: -40px;
+	border: 1px solid grey;
+}
+
+.line {
+	width: 375px;
+}
+
+.list {
+	width: 375px;
+	position: relative;
+	padding-right: 15px;
+}
+
+.pos_left {
+	position: relative;
+	width: 245px;
+	word-wrap: break-word;
+	word-break: normal;
+	padding-left: 10px;
+}
+
+.pos_right {
+	float: right;
+	margin-right: 10px;
+}

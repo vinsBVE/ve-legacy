@@ -1,0 +1,146 @@
+body{
+	text-align:center;
+}
+div{
+	margin:auto;	
+}
+#searchInterFace{
+	margin-left : auto;
+	margin-right : auto;
+	background-color:#EEEEEE;
+	padding:5px 5px 5px 5px;
+	border: 1px solid #B8B8B8;
+}
+.searchInterFaceTitle{
+	font-weight:bold;
+	font-family: Verdana;
+	font-size:11px;
+	min-width:100px;
+}
+.rechercher{
+	height:30px;
+	min-width:1024px;
+	//width:580px;
+	text-align:center;
+	border: 1px solid #B8B8B8;
+	padding: 9px 0 0 0;
+	//padding:10px 0 10px 0;
+	background-color:#FFFFFF;
+}
+#pays{
+	width:140px;
+}
+#salon,#nomSociete,#refFiche #commercial{
+	width:180px;
+}
+#hall{
+	width:30px;
+}
+#unique{
+	width:200px;
+}
+.rdv{
+	font-family:arial;
+	font-weight:bold;
+	font-size:11px;
+	min-width:100px;
+}
+#searchInterFaceContainer{
+padding: 20px 0px 0px 0px;
+    margin-left : auto;
+    margin-right : auto;
+    max-width : 1024px;
+
+
+z-index:-1;
+}
+#resultsInterfaceTbl td{
+	text-align:center;
+	width:150px;
+}
+#date,#statucom, #commercial{
+	width:120px;
+	}
+#resultsInterFaceContainer{
+	padding: 20px 0 0 0;
+	z-index:-1;
+}
+.rstbl{
+	border-collapse:collapse;
+	border: 1px solid #B8B8B8;
+	background-color:#B8B8B8;
+	width:100%;
+}
+.rstbl th, .rstbl td{
+	border: 1px solid #B8B8B8;
+}
+.resultsInterFaceTitle{
+	font-weight:bold;
+	font-family: Verdana;
+	font-size:11px;
+	background-color:#EEEEEE;
+	height:50px;
+}
+.result-cell{
+	font-family: Verdana;
+	font-size:11px;
+	text-align:center;
+}
+.modif{
+	font-family:verdana;
+	font-size:10px;
+}
+.result-row{
+	background-color:#FFFFFF;
+	height:58px;
+}
+#sortButton,#full-read{
+	display:none;
+}
+#exportContainer{
+	 background-color:#EEEEEE;
+	 border: 1px solid #B8B8B8;
+}
+#exporter-right{
+	width:624px;
+	
+}
+#exporter-left{
+	width:300px;
+	//width:100px;
+	margin-left:500px;
+}
+.clickRead{
+	font-weight:bold; 
+	font-size:1; 
+	//font-size:10;
+	cursor:pointer
+}
+#modifTable{
+	width:400px;
+	z-index:10;
+	position:absolute;
+	background-color:#EEEEFF;
+	border:1px solid red;
+	display:none;
+	font-family:arial;
+}
+#modtbl{
+	font-size:11;
+	font-weight:bold;
+	}
+#screenblock{
+	opacity: .5;
+	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+	filter: alpha(opacity=50);
+}
+#resultsInterfaceTbl-hidden,#Modifier{
+ display:none;
+}
+#resultsCount{
+	width:400px;
+	margin-bottom:20px;
+	font-size:14px;
+	font-family:verdana;
+	text-align:center;
+}

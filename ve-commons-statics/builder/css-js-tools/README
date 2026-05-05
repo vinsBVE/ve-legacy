@@ -1,0 +1,7 @@
+Pour builder les statics Legacy, il faut lancer ces commandes dans l'ordre : 
+
+1 - Aggrégation des fichiers CSS et JS (commande par default)
+ant merge-css-js-files
+
+2 - Minification des fichiers CSS et JS avant MEP
+ant minify

@@ -1,0 +1,39 @@
+.recent-products-list .title {
+	margin-bottom: 30px;
+	font: normal [TEXT_LARGE_SIZE] "Century Gothic", Verdana, sans-serif;
+	color: [TEXT_DARK_GRAY];
+	text-align: center;
+	border-bottom: 1px solid [SITE_GRAY];
+	padding-bottom: 6px;
+}
+/*******************************************************************************
+ ****                      Responsive Design                                ****
+ *******************************************************************************/
+
+/****************************
+ * Resolution <= 1024
+ ****************************/
+
+@media only  screen and (max-width: 1024px){
+    .recent-products-list{
+        max-width : 20%;
+        width: initial;
+    }
+}
+
+/****************************
+ * Resolution <= 968
+ ****************************/
+
+@media only screen and (max-width: 968px){
+    .recent-products-list {
+        width:100%;
+        max-width: 100%;
+    }
+    .recent-products-list {
+        margin: 32px 0;
+    }
+    .recent-products-list > .title {
+        text-align: left;
+    }
+}

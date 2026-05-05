@@ -1,0 +1,78 @@
+
+table#ProductPreview {
+	width: 300px;
+	margin: 10px auto;
+}
+table#CallOnPhone {
+	margin: 5px auto;
+}
+table#CallOnPhone td {
+	padding: 2px;
+}
+table#ProductPreview td {
+	border-top: 1px solid [SITE_GRAY];
+	border-bottom: 1px solid [SITE_GRAY];
+	padding: 5px 0;
+	text-align: left;
+	_font-size: 11px;
+}
+table#ProductPreview td img {
+	margin: 5px;
+}
+table#ProductPreview td div {
+	margin: 5px;
+	padding: 5px;
+	color: [TEXT_DARK_GRAY];
+}
+table#ProductPreview td div span{
+	color: [TEXT_GRAY];
+}
+div#SpecificRequestArea {
+	text-align: left;
+	margin: 0 auto;
+}
+div#SpecificRequestArea small {
+	_font-size: 10px;
+}
+div#RedirectMessageArea {
+	text-align: center;
+	margin: 0 auto;
+}
+td#VisitorFormArea {
+	vertical-align: top;
+	background-color: white;
+	padding: 0 20px;
+	margin-bottom:20px;
+	width: 425px;
+	border-right: 1px solid [SITE_DARK_GRAY];
+	_font-size: 11px;
+}
+td#IdentificationArea {
+	vertical-align: top;
+	padding: 0px 0px 0px 10px;
+	_text-align: center;
+	_font-size: 11px;
+}
+.field-dernierdevis {
+	font-size: 13px;
+	width: 420px;
+}
+.field-text {
+	color: rgb(128, 128, 128);
+	margin: 3px 0;
+	word-wrap: break-word;
+}
+/*jquery ui modification*/
+.ui-widget {
+	font-size:10pt;
+}
+.ui-widget-overlay {
+	background: #666666 50% 50% repeat;
+	opacity: .50;
+	filter:Alpha(Opacity=50);
+}
+#specificRequestQuestion{
+	margin:0 auto;
+	color:#bb2222;
+	font-style:italic
+}

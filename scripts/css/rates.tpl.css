@@ -1,0 +1,100 @@
+#tableRates{
+	margin:auto;
+	border-bottom:1px solid #948B54;
+	border-right:1px solid #948B54;
+}
+#tableRates td{
+	border-top:1px solid #948B54;
+	border-left:1px solid #948B54;
+}
+.footerRates{
+	margin:auto;
+	margin-top:30px;
+	width:650px;
+	text-align:center;
+	font-family: verdana,Arial;
+	font-size:10px;
+	font-weight:bold;
+}
+.subtitleRates{
+	color:#000000;
+	font-family:verdana,arial,sans-serfi;
+	font-weight:bold;
+	font-size:10px;
+}
+.tdbigtitleRates{
+	text-align:center;
+	background-color:#EAE8D9;
+	color:#000000;
+	font-family:verdana,arial,sans-serif;
+	font-weight:bold;
+	font-size:12px;
+	width:120px;
+}
+.tdmultibigtitleRates{
+	text-align:center;
+	background-color:#EAE8D9;
+	color:#000000;
+	font-family:verdana,arial,sans-serif;
+	font-weight:bold;
+	font-size:12px;
+}
+.titleRates{
+	color:#948B54;
+	font-family:verdana,arial,sans-serfi;
+	font-weight:bold;
+	font-size:12px;
+}
+.textRates{
+	color:#000000;
+	font-family:verdana,arial,sans-serfi;
+	font-weight:normal;
+	font-size:10px;
+}
+.tdTar1Rates{
+	text-align:center;
+	width:120px;
+}
+.tdTar1Rates img{
+	width:26px;
+	height:21px;
+	border:0px;
+}
+.thumbnailsRates{
+	background-color:#F0F0F0;
+	text-align:center;
+}
+.thumbnailsRates img{
+	border:#c0c0c0 1px solid;
+	margin:5px;
+	margin-bottom:3px;
+	resize: none;
+}
+.price{
+	text-align:center;
+	background-color:#DDD9C3;
+    font-family:verdana,arial,sans-serif;
+    font-weight:bold;
+	font-size:16px;
+}
+.tdPriceRates{
+	background-color:#DDD9C3;
+	vertical-align:text-top;
+}
+
+.BannerRates{
+	text-align:center;
+	margin:10px;
+}
+.headerRates{
+	margin:auto;
+	height:60px;
+	line-height:60px;
+	vertical-align:middle;
+	width:650px;
+	color:#948B54;
+	text-align:center;
+	font-family: verdana,Arial;
+	font-weight:bold;
+	font-size: 16px;
+}

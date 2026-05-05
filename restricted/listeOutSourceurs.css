@@ -1,0 +1,214 @@
+/* ------------------------------------------- général */
+body{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#333333;
+	margin:0px;
+	padding:2px;
+}
+a{
+	color:black;
+	text-decoration:none;
+}
+a:hover{
+	color:blue;
+	text-decoration:underline;
+}
+select{
+	font-size:10px;
+	border:1px solid #C0C0C0;
+}
+.selectIdOutSourceur{
+    width:95%;
+}
+.divReinitialiser{
+	text-align:center;
+	padding:2px;
+}
+.boutonReinitialiser{
+	float:center;
+	font-size:10px;
+}
+/* -------------------------------------------  */
+#menu{
+	position:fixed;
+	width:100%;
+	left:0px;
+	right:0px;
+	bottom:0px; 	
+	text-align:center;
+	border:0;
+	border-top:4px solid #DDDDDD;
+	background:#F3F3FF;
+}
+#menu td{
+	background-color:#F3F3FF;
+}
+.menuItem{
+	text-align:right;
+	width:500px;
+	padding:7px;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+
+/* ------------------------------------------- Tableau */
+.tabListe{
+	cellpadding:0px;
+	background-color:#C0C0C0;
+	border:1px solid #C0C0C0;
+}
+.tdListeUrl{
+	background-color:#FAFAFA;
+}
+.tdListeOk{
+	background-color:#AAEEAA;
+}
+.tdListePasOk{
+	background-color:#EEAAAA;
+}
+.tdListeBlue{
+    background-color:#6ECDDD;
+}
+.tdListeGrey{
+    background-color:#C0C0C0;
+}
+.tdListeRed{
+    background-color:#EEAAAA;
+}
+.tdListeDeactivated{
+	background-color:#CCCCCC;
+}
+.tdEntete{
+	background-color:#FAFAFA;
+	vertical-align:bottom;	
+	font-weight:bold;
+	border-bottom:1px solid #C0C0C0;
+}
+.petiteColone{
+	width:60px;
+}
+/* tr */
+.trEntete{
+	text-align:center;
+}
+.trListe:hover{
+	background-color:#CCCCCC;
+}
+.trListe{
+    text-align:center;
+	background-color:#FAFAFA;
+}
+
+.light {
+	background-color:#FAFAFA;
+}
+
+.dark {
+    background-color:#EEEEEE;
+}
+
+/* ------------------------------------------- liste */
+.ulErreur{
+	padding:0px;
+	margin:0px;
+	margin-left:21px;
+}
+.ulErreur li{
+	list-style-image: url(/images_'.$SITE_ID.'/2ai/demandes/left-arrow.png)
+}
+
+/* ------------------------------------------- divs */
+.options{
+	position:absolute;
+	right:50px;
+	top:5px;
+}
+.lienPaginateur{
+	color:grey;
+	cursor:pointer;
+	font-weight:bold;
+	font-size:10px;
+}
+.lienPaginateur:hover{
+	color:orange;
+	font-weight:bold;
+	font-size:10px;
+}
+.liensOutsourceurs{
+	text-align:left;
+	width:600px;
+	padding:7px;
+
+}
+.infos{
+	font-weight:bold;
+	font-size:12px;
+	color:orange;
+	text-align:center;
+}
+
+/* -------------------------------- Cadre FckEditor #FckDoc */
+#FckDoc {
+	display: block;
+	position: absolute;
+	top: 4px;
+	right: 50px;
+	padding: 0 5px;
+	border: 2px solid #FF9600;
+	background-color: #FFFFFF;
+	z-index: 150;
+	font: bold 1.2em/150% Verdana, Arial, Helvetica, sans-serif;
+	color: #FF9600;
+	text-decoration: none;
+}
+
+div.N_files_update_period_choice {
+    background: none repeat scroll 0 0 #EFEFEF;
+    border: 1px solid #DDDDDD;
+    border-radius: 5px 5px 5px 5px;
+    display: inline-block;
+    height: 25px;
+    padding: 5px;
+    width: 100px;
+}
+	
+div.select_input_div {
+    display: inline-block;
+    float: left;
+    height: 25px;
+    line-height: 25px;
+    padding-top: 3px;
+    width: 50px;
+}
+
+div.submit_input_div {
+    float:right;
+    width:40px;
+    line-height:20px;
+    height:20px;
+}
+    
+div.update_period_title {
+    color:#333333;
+    font-weight: bold;
+    width: 130px;
+}
+
+div.N_files_update_period_choice_block {
+    width:130px;
+    text-align: center;
+    font-size:11px;    
+    position: absolute;
+}
+
+div.update_success {
+    color:#339933;
+    font-weight:bold;
+}
+
+div.update_error {
+    color:#990000;
+    font-weight:bold;
+}

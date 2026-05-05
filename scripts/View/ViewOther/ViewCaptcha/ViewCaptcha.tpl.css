@@ -1,0 +1,22 @@
+img.captcha-img {
+	height:20px;
+}
+
+div.ad-field-name {
+	width:140px; 
+	height:25px; 
+	line-height:20px; 
+	text-align:right; 
+	font-weight:bold; 
+	float:left;
+}
+
+
+div.ad-field-captcha-input {
+	width:240px; 
+	height:60px; 
+	line-height:20px; 
+	padding-left:10px;  
+	text-align:left; 
+	float:left;
+}

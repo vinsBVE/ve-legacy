@@ -1,0 +1,26 @@
+.products_bycompany{
+	float:left;
+}
+
+.productImageID{
+	height: 90px; 
+	width: 90px; 
+	padding:10px;
+}
+
+.productImageFrame{
+	border:1px solid black; 
+	height:80px; 
+	text-align:center; 
+	display:block;
+	cursor: pointer;
+}
+
+/*.productImageFrame a:hover{
+	opacity: -75;	
+}*/
+
+img{
+	border:0 none;
+	vertical-align:middle;
+}

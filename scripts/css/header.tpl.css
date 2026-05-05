@@ -1,0 +1,61 @@
+body {
+    overflow:hidden;
+}
+
+#page_navigation_div {
+    background-color:[SITE_BGCOLOR];
+    height:1500px;
+    width:197px;
+    top:0px;
+    left:0px;
+    position:absolute;
+    background-repeat:no-repeat;
+    z-index:12;
+}
+
+#page_pub_div {
+    padding-top:9px;
+    width:[WIDTH];
+    background-color:[SITE_BGCOLOR];
+    height:73px;
+    top:0px;
+    left:198px;
+    position:absolute;
+    background-image:url([IMG_URL]2ai/fond-ban.gif);
+    background-repeat:repeat-x;
+    z-index:12;
+}
+
+#page_search_div {
+    width:[WIDTH];
+    text-align:center;
+    padding-top:5px;
+    background-image:url([IMG_URL]2ai/fond-rech.gif);
+    height:40px;
+    top:73px;
+    left:198px;
+    position:absolute;
+    background-repeat:repeat-x;
+    z-index:12;
+}
+
+
+#page_content_div{
+    width:[WIDTH];
+    top:117px !important;
+    top:135px;
+    left:198px;
+    position:absolute;
+    overflow:auto;
+    height:100%;
+    text-align:center;
+    z-index:11;
+}
+
+/* Opera */ @media all and (-webkit-min-device-pixel-ratio:10000), not all and (-webkit-min-device-pixel-ratio:0)
+{ 
+	#page_content_div { 
+		height: 98%;
+		margin-top: 10px;
+	}
+}

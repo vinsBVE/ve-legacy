@@ -1,0 +1,20 @@
+#about * {
+	margin:auto;
+}
+
+blockquote {
+	padding:10px 30px;
+}
+
+#about {
+	text-align:center;
+
+}
+#onglets {
+	width: auto;
+}
+#onglets #liste_onglets {
+	margin-top:20px;
+	margin-bottom:10px;
+	width: auto;
+}

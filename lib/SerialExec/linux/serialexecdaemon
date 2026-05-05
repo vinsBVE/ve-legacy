@@ -1,0 +1,51 @@
+#!/bin/sh
+# Script de lancement de serialexec, avec surveillance de son etat et relance en cas de defaillance
+
+#CMD="/home/dirind/www/www/lib/SerialExec/linux/serialexec | /usr/sbin/rotatelogs2 /var/log/serialexec/server.log 86400"
+CMD="/home/dirind/www/www/lib/SerialExec/linux/serialexec_withlog"
+PIDFILE="/var/run/serialexec.pid"
+SLEEP=300
+MSGOK="server serialexec is still running"
+MSGKO="server serialexec is not running : restarting ..."
+MAILTO="technical@directindustry.com"
+LOGDAEMON="/usr/sbin/rotatelogs2 /var/log/serialexec/daemon.log 86400"
+
+#Premier demarrage "normal" du service serialexec
+start-stop-daemon --start --exec $CMD
+# --background --make-pidfile --pidfile $PIDFILE
+echo "`date +'%Y-%m-%d %H:%M:%S'` : server serialexec has been (re)started" | $LOGDAEMON
+
+while true
+do
+	#On attend SLEEP secondes
+	sleep $SLEEP
+	# On verifie que le service est toujours a l'ecoute ou connecté
+	if netstat -apn | grep 7412 | grep "\(LISTEN\|ESTABLISHED\)" > /dev/null
+	then
+		#OK, on logue juste que tout va bien
+		echo "`date +'%Y-%m-%d %H:%M:%S'` : $MSGOK" | $LOGDAEMON
+	else
+		#on refait la demande une deuxieme fois avant de declarer qu'il y a un souci
+		sleep $SLEEP
+		if netstat -apn | grep 7412 | grep "\(LISTEN\|ESTABLISHED\)" > /dev/null
+		then 
+			echo "`date +'%Y-%m-%d %H:%M:%S'` : $MSGOK (2)" | $LOGDAEMON
+		else
+			#Le service n'est plus a l'ecoute !!!
+			#On logue
+			echo "`date +'%Y-%m-%d %H:%M:%S'` : $MSGKO" | $LOGDAEMON
+			#On prepare un mail
+			echo "From: serialexec@directindustry.com" > /tmp/serialexec.mail
+			echo "Subject: Relance de SerialExec" >> /tmp/serialexec.mail
+			echo "Server `hostname` - `date +'%Y-%m-%d %H:%M:%S'` : $MSGKO" >> /tmp/serialexec.mail
+			echo "cf. `$LOGDAEMON` on `hostname` for more info" >> /tmp/serialexec.mail
+			echo "." >> /tmp/serialexec.mail
+			echo "" >> /tmp/serialexec.mail
+			#On envoie un mail
+			sendmail $MAILTO < /tmp/serialexec.mail
+			#On redemarre le service
+			start-stop-daemon --start --exec $CMD
+			#--background --make-pidfile --pidfile $PIDFILE
+		fi
+	fi
+done

@@ -1,0 +1,27 @@
+.breadcrumbs {
+	font: 11px Verdana;
+	padding: 0;
+	color: [TEXT_GRAY];
+	margin:20px 0 10px;
+	height: 20px;
+}
+.breadcrumbs a {
+	color: [TEXT_GRAY];
+}
+
+.breadcrumbs .last,
+.breadcrumbs .last a{
+	font-weight: bold;
+	color: [TEXT_GRAY];
+	display:inline;
+}
+
+/****************************
+ * Resolution <= 480
+ ****************************/
+
+@media only screen and (max-width: 480px){
+    .breadcrumbs{
+        display : none;
+    }
+}

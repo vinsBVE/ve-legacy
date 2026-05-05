@@ -1,0 +1,34 @@
+<!DOCTYPE cross-domain-policy
+  SYSTEM "http://www.macromedia.com/xml/dtds/cross-domain-policy.dtd">
+<cross-domain-policy>
+        <allow-access-from domain="*.directindustry.com" />
+        <allow-access-from domain="*.directindustry.fr" />
+        <allow-access-from domain="*.directindustry.es" />
+        <allow-access-from domain="*.directindustry.de" />
+        <allow-access-from domain="*.directindustry.it" />
+        <allow-access-from domain="*.archiexpo.com" />
+        <allow-access-from domain="*.archiexpo.fr" />
+        <allow-access-from domain="*.archiexpo.es" />
+        <allow-access-from domain="*.archiexpo.de" />
+        <allow-access-from domain="*.archiexpo.it" />
+        <allow-access-from domain="*.nauticexpo.com" />
+        <allow-access-from domain="*.nauticexpo.fr" />
+        <allow-access-from domain="*.nauticexpo.es" />
+        <allow-access-from domain="*.nauticexpo.de" />
+        <allow-access-from domain="*.nauticexpo.it" />
+        <allow-access-from domain="*.medicalexpo.com" />
+        <allow-access-from domain="*.medicalexpo.fr" />
+        <allow-access-from domain="*.medicalexpo.es" />
+        <allow-access-from domain="*.medicalexpo.de" />
+        <allow-access-from domain="*.nauticexpo.it" />
+        <allow-access-from domain="*.agriexpo.com" />
+        <allow-access-from domain="*.agriexpo.fr" />
+        <allow-access-from domain="*.agriexpo.es" />
+        <allow-access-from domain="*.agriexpo.de" />
+        <allow-access-from domain="*.nauticexpo.it" />
+        <allow-access-from domain="*.aeroexpo.com" />
+        <allow-access-from domain="*.aeroexpo.fr" />
+        <allow-access-from domain="*.aeroexpo.es" />
+        <allow-access-from domain="*.aeroexpo.de" />
+        <allow-access-from domain="*.medicalexpo.it" />
+</cross-domain-policy>

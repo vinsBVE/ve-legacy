@@ -1,0 +1,251 @@
+#header {
+    position: relative;
+    background: url("[IMG_URL_VENG]header/header-bkg.png") no-repeat center top [NEW_BG_COLOR];
+    width: 100%;
+    min-width: 1024px;
+    border-bottom: 1px solid [SITE_MIDDLE_GRAY];
+    z-index: 10;
+}
+#header-content {
+    height: 365px;
+    width: 970px;
+    margin: 0 auto;
+    position: relative;
+}
+
+#header-baseline {
+    color: [HEADER_BASELINE_COLOR];
+    font: normal 18px "Century Gothic", Verdana, sans-serif;
+    letter-spacing: 1px;
+    text-align: center;
+    position: absolute;
+    top: [HEADER_BASELINE_TOP];
+    left: [HEADER_BASELINE_LEFT];
+}
+#header-logo {
+    position: absolute;
+    top: [HEADER_LOGO_TOP];
+    left: -15px;
+}
+
+/* BARRE DE NAVIGATION */
+
+#nav {
+    position: absolute;
+    left: 20px;
+    bottom: -1px;
+    z-index: 10;
+}
+#nav li {
+    width: 98px;
+    height: 30px;
+    position: relative;
+    float: left;
+    margin: 0 10px 0 0;
+    text-align: center;
+    background: url('[IMG_URL_VENG]header/menu-nav.png') no-repeat left -30px;
+}
+#nav a {
+    color: #fff;
+    font: normal 13px "Century Gothic", Verdana, Geneva, sans-serif;
+    line-height: 28px;
+}
+#nav a:hover, #nav .actif a {
+    color: [TEXT_DARK_GRAY];
+}
+#nav .actif {
+    background: url('[IMG_URL_VENG]header/menu-nav.png') no-repeat left top;
+    border-right: [SITE_MIDDLE_GRAY] solid 1px;
+}
+.header-nav-tooltip-container {
+    background: url('[IMG_URL_DOMAIN]media/ps/images/common/tooltips/header-tooltip-arrow.gif') no-repeat transparent left 30px;
+    display: none;
+    position: absolute;
+    padding: 0 0 15px;
+    bottom: 25px;
+    left: 0;
+    cursor: default;
+}
+
+.header-nav-tooltip-content {
+    white-space: nowrap;
+    border-left: 1px solid [TEXT_LIGHT_GRAY];
+    border-top: 1px solid [TEXT_LIGHT_GRAY];
+    border-right: 1px solid [TEXT_LIGHT_GRAY];
+    background: #FFFFFF;
+    color: [TEXT_DARK_GRAY];
+    padding: 8px 10px;
+    z-index: 9999;
+    font: normal 11px Verdana,sans-serif;
+}
+
+.header-nav-tooltip-content strong {
+    font-weight: bold;
+}
+
+/* LANGUAGE */
+
+#header-language {
+    width: 130px;
+    position: absolute;
+    top: 0px;
+    right: 0;
+    z-index: 10;
+}
+#header-language ul {
+  width: 130px;
+  height: auto;
+  float: left;
+  background-color: [HEADER_LANGUAGES_LIST_BG];
+}
+#header-language #header-language-list {
+    display: none;
+    width: 110px;
+}
+
+#header-language .ui-icon {
+    height: 18px;
+}
+#header-language  .ui-icon-triangle-1-s {
+    background-position: -64px -14px;
+}
+
+#header-language li {
+  color: #FFF;
+  font-size: 10px;
+  line-height: 20px;
+  text-align: center;
+  cursor: pointer;
+  background-color: [HEADER_LANGUAGES_LIST_BG];
+}
+
+#header-language-list li {
+    border-top: 1px solid #FFF;
+}
+#header-language-list a {
+    color: #fff;
+}
+
+.header-flag {
+  padding: 0 22px 0 0;
+  background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/flags/flags.gif');
+  background-repeat: no-repeat;
+}
+
+.en {
+  background-position: right 2px;
+}
+
+.de {
+  background-position: right -14px;
+}
+
+.fr {
+  background-position: right -30px;
+}
+
+.es {
+  background-position: right -46px;
+}
+
+.it {
+  background-position: right -62px;
+}
+
+/* SOCIAL */
+
+#header-social {
+  width: 87px;
+  padding: 5px 0;
+  background: url('[IMG_URL_DOMAIN]media/ps/images/common/socialmedia/header/header-social.png') no-repeat 0 top;
+  position: absolute;
+  top: 155px;
+  left: -70px;
+  z-index: 10;
+}
+
+#header-social ul {
+  padding: 0 0 3px;
+  background: url('[IMG_URL_DOMAIN]media/ps/images/common/socialmedia/header/header-social.png') no-repeat -107px bottom;
+}
+
+#header-social li {
+  height: 34px;
+  text-align: right;
+  margin: 0 0 1px;
+  background-color: #cccccf;
+}
+
+#header-social a {
+  height: 34px;
+  line-height: 34px;
+  color: #504343;
+  font-weight: bold;
+  padding: 0 19px 0 0;
+  display: block;
+  position: relative;
+}
+
+#header-social a:hover {
+  color: #030000;
+}
+
+#header-social span {
+  width: 30px;
+  height: 26px;
+  background-image: url('[IMG_URL_DOMAIN]media/ps/images/common/socialmedia/header/header-social.png');
+  background-repeat: no-repeat;
+  cursor: pointer;
+  position: absolute;
+  top: 4px;
+  right: -17px;
+  display: block;
+}
+
+#header-social .facebook {
+  background-position: -214px center;
+}
+#header-social .twitter {
+  background-position: -251px center;
+}
+#header-social .googleplus {
+  background-position: -288px center;
+}
+
+/* On force le style des listes */
+
+#nav,
+#header-language ul,
+#header-social ul {
+    list-style: none;
+}
+
+/* Style du bloc de liens */
+#header-links {
+    position: absolute;
+    top: 3px;
+    right: 160px;
+}
+
+#header-links,
+#header-links a,
+#header-links a:hover {
+    color: #FFF;
+}
+
+#header-trends a,
+#header-emag a {
+    font-style: italic;
+}
+
+/* Surcharge et redéfinition des styles MySpace non présents sur legacy */
+#myspace-header-authenticated-links {
+    list-style: none;
+}
+
+.myspace-form .error {
+    display: block;
+    margin: 0;
+    padding: 0 0 10px;
+    color: red;
+}

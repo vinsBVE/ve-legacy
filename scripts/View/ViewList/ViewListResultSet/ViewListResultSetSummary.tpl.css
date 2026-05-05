@@ -1,0 +1,126 @@
+.resultset {
+	margin-bottom:30px;
+	width: 259px;
+}
+
+ul{
+	list-style-type:none;
+	border-bottom: 0;
+}
+
+.resultset a {
+	text-decoration: none;
+	color: [TEXT_DARK_GRAY];
+	font-size: 11px;
+}
+
+.resultset .title {
+	text-align: left;
+	font-size: [TEXT_TITLE_SIZE];
+	color: [TEXT_DARK_GRAY];
+	font-weight: bold;
+	line-height: 23px;
+	border-bottom: 1px solid [SITE_GRAY];
+	width: 253px;
+	#width: 253px;
+	padding-bottom: 3px;
+	*margin: 0px 0px 0px 0px;
+	*white-space: nowrap;
+}
+
+.resultset .title .disable-filter {
+	margin-left: 10px;
+	cursor: pointer;
+	display: none;
+}
+
+.resultset .hide-on-search {
+	display: none;
+}
+
+.resultset-entry-hide {
+	display: none;
+	padding:7px 0px;
+	width: 253px;
+}
+
+.resultset-entry {
+	padding:7px 0px;
+	width: 253px;
+}
+
+.resultset-entry-highlight, .resultset-entry-hide-highlight {
+	border-bottom: 1px solid [SITE_GRAY];
+	padding:7px 3px;
+	width: 253px;
+	color: #FFFFFF;
+	background: [FG_COLOR];
+}
+
+.resultset-entry-highlight .resultset-entry-itemname,
+.resultset-entry-hide-highlight .resultset-entry-itemname {
+	 font-size: [TEXT_TITLE_SIZE];
+	 width:220px;
+}
+
+.resultset-entry-highlight .resultset-entry-itemname a,
+.resultset-entry-hide-highlight .resultset-entry-itemname a {
+	text-decoration: none;
+	color:#FFFFFF;
+}
+
+.resultset-entry-highlight .resultset-entry-itemname a:hover,
+.resultset-entry-hide-highlight .resultset-entry-itemname a:hover {
+	text-decoration: none;
+	color: [FG_COLOR];
+}
+
+.resultset-entry-highlight .resultset-entry-itemcount,
+.resultset-entry-hide-highlight .resultset-entry-itemcount {
+	 color:#FFFFFF;
+	 font-weight: bold;
+	 float:right;
+}
+
+.resultset-entry-itemname {
+	font-size: [TEXT_TITLE_SIZE];
+	color: [TEXT_DARK_GRAY];
+	width:220px;
+}
+
+.resultset-entry-itemcount {
+	color: [FG_COLOR];
+	float:right;
+	padding-right: 1px;
+}
+
+.resultset-more, .resultset-hide {
+	padding: 8px 3px;
+	text-align: right;
+	border-bottom: 1px solid [SITE_GRAY];
+	color: [TEXT_DARK_GRAY];
+	font-size: [TEXT_SMALL_SIZE];
+	font-weight: bold;
+	width: 253px;
+}
+
+.resultset-hide {
+	display: none;
+}
+
+span.more {
+    background: url([IMG_URL]new-graphics/main/picto-plus.gif) no-repeat right 0;
+    display: block;
+    height: 19px;
+}
+
+span.no-more {
+    background: url([IMG_URL]new-graphics/main/picto-moins.gif) no-repeat right 0;
+    display: block;
+    height: 19px;
+}
+
+.rolloverNoBorders a:hover {
+	text-decoration: none;
+	color: [LINK_HOVER];
+}

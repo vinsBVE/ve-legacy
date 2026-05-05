@@ -1,0 +1,53 @@
+.universes-list {
+	padding-top: 10px;
+	padding-bottom: 70px;
+	float: left;
+}
+
+.universes-list div.list-title {
+	padding: 15px 4px;
+}
+
+.list-title .sub-group-name {
+	font-size: 1.4em;
+	font-weight: bold;
+	color: [LINK_COLOR];
+	display: inline;
+	padding-right: 2px;
+}
+
+.list-title span.total-links {
+	font-size: 0.9em;
+	font-weight: bold;
+	border-left: 1px solid;
+	padding-left: 5px;
+}
+
+.universes-list div.list-filter {
+	width: 200px;
+	padding: 10px 0px;
+	text-align: center;
+	margin-left: 175px;
+	margin-bottom: 20px;
+	border-top: 2px dotted [SITE_GRAY];
+	border-bottom: 2px dotted [SITE_GRAY];
+}
+
+.universes-list div.list-filter font{
+	font-size: 14px;
+}
+
+.universes-list div.list-filter select{
+	width: 60px;
+}
+
+.universes-list div.validation {
+	width: 650px;
+	text-align: center;
+	padding: 10px 0px;
+}
+
+.universes-list div.validation input {
+	font-size: 12px;
+	color: #FF0000;
+}

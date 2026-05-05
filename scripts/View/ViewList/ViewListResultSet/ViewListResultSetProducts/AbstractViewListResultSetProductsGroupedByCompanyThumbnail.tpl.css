@@ -1,0 +1,34 @@
+.resultset-company-bloc {
+	width: 660px;
+	float: left;
+	border-bottom : 1px solid [SITE_GRAY];
+	
+}
+.resultset-company-bloc-2products{
+	width: 430px;
+	float: left;
+	border-bottom : 1px solid [SITE_GRAY];
+}
+
+.resultset-company-bloc-1products{
+	width: 210px;
+	float: left;
+	border-bottom : 1px solid [SITE_GRAY];
+}
+	
+.resultset-company-action {
+	width : 200px;
+	margin-top: 15px;
+	text-align: center;
+	height:75px;
+}
+
+.resultset-products-list {
+	margin-left: 0px;
+}
+
+.resultset-products-list .product-thumbnail {
+	height: 280px;
+	width: 200px;
+	margin-left: 0px;
+}

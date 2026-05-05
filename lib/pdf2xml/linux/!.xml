@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="base.xsl"?>
+<document>
+	<pdffile>!originalpdf</pdffile>
+	<pdfversion>!versionpdf</pdfversion>
+	<nbre>!nombrepages</nbre>
+!beginlooppage	<page>
+		<numero>!pagenumero</numero>
+		<taillex>!pagetaillex</taillex>
+		<tailley>!pagetailley</tailley>
+		<cropx>!cropx</cropx>
+		<cropy>!cropy</cropy>
+		<cropw>!cropw</cropw>
+		<croph>!croph</croph>
+!beginlooplayer!beginlooptext		<text>
+			<fontid>!textfontid</fontid>
+			<fontsize>!textfontsize</fontsize>
+			<posx>!textx</posx>
+			<posy>!texty</posy>
+			<chaine><![CDATA[!textstring]]></chaine>
+		</text>
+!endlooptext!beginloopimg		<img>
+			<fichier>!imgnomfichier</fichier>
+			<colorspace>!imgcolorspace</colorspace>
+			<posx>!imgposx</posx>
+			<posy>!imgposy</posy>
+			<width>!imglargeur</width>
+			<height>!imghauteur</height>
+			<rotx>!imgrotationx</rotx>
+			<roty>!imgrotationy</roty>
+			<matrice>!imgmatrix</matrice>
+			<pathclip>!imgclip</pathclip>
+		</img>
+!endloopimg!endlooplayer	</page>
+!endlooppage!beginloopfont	<font>
+		<id>!fontid</id>
+		<nom><![CDATA[!fontnom]]></nom>
+		<taille>!fonttaille</taille>
+		<attribus>!fontattribus</attribus>
+		<couleur>!fontcouleur</couleur>
+	</font>
+!endloopfont</document>

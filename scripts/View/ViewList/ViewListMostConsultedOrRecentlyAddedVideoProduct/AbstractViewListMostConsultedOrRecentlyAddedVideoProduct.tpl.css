@@ -1,0 +1,17 @@
+.preview-video-product-list .title {
+	padding-bottom: 6px;
+	font-size: 15px;
+	color: [TEXT_DARK_GRAY];
+	text-align: left;
+}
+
+.preview-video-product-list table {
+	width: 100%;
+	margin-top: 2px;
+	vertical-align: middle;
+}
+
+.preview-video-product-list td {
+	padding: 10px;
+	border: 1px solid [SITE_GRAY];
+}

@@ -1,0 +1,78 @@
+.jcarousel-skin .jcarousel-container-horizontal {
+    width: 801px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+.jcarousel-skin .jcarousel-clip {
+    overflow: hidden;
+}
+.jcarousel-skin .jcarousel-clip-horizontal {
+    width:  801px;
+    height: 132px;
+}
+.jcarousel-skin .jcarousel-item {
+    width: 92px;
+    height: 130px;
+    border: #d9d9d9 solid 1px;
+}
+.jcarousel-skin .jcarousel-item:hover,
+.jcarousel-skin .jcarousel-item:focus {
+    border-color: #bfbfbf;
+}
+.jcarousel-skin .jcarousel-item-horizontal {
+    margin-left: 0;
+    margin-right: 7px;
+}
+.jcarousel-skin .jcarousel-direction-rtl .jcarousel-item-horizontal {
+    margin-left: 7px;
+    margin-right: 0;
+}
+
+.jcarousel-skin .jcarousel-next-horizontal {
+    position: absolute;
+    top: 43px;
+    right: -20px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    background: transparent url('next-horizontal.gif') no-repeat 0 0;
+}
+.jcarousel-skin .jcarousel-next-horizontal:hover,
+.jcarousel-skin .jcarousel-next-horizontal:focus {
+    background-position: -32px 0;
+}
+
+.jcarousel-skin .jcarousel-next-horizontal:active {
+    background-position: -64px 0;
+}
+
+.jcarousel-skin .jcarousel-next-disabled-horizontal,
+.jcarousel-skin .jcarousel-next-disabled-horizontal:hover,
+.jcarousel-skin .jcarousel-next-disabled-horizontal:focus,
+.jcarousel-skin .jcarousel-next-disabled-horizontal:active {
+    cursor: default;
+    background-position: -96px 0;
+}
+.jcarousel-skin .jcarousel-prev-horizontal {
+    position: absolute;
+    top: 43px;
+    left: -20px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    background: transparent url('prev-horizontal.gif') no-repeat 0 0;
+}
+.jcarousel-skin .jcarousel-prev-horizontal:hover,
+.jcarousel-skin .jcarousel-prev-horizontal:focus {
+    background-position: -32px 0;
+}
+.jcarousel-skin .jcarousel-prev-horizontal:active {
+    background-position: -64px 0;
+}
+.jcarousel-skin .jcarousel-prev-disabled-horizontal,
+.jcarousel-skin .jcarousel-prev-disabled-horizontal:hover,
+.jcarousel-skin .jcarousel-prev-disabled-horizontal:focus,
+.jcarousel-skin .jcarousel-prev-disabled-horizontal:active {
+    cursor: default;
+    background-position: -96px 0;
+}

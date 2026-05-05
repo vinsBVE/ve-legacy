@@ -1,0 +1,217 @@
+body {
+	text-align: center;
+	font-family: verdana, arial, sans-serif;
+	font-size: 12px;
+}
+
+#blocGlobal {
+	width: 915px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#blocHeader {
+	float: left;
+	width: 915px;
+	margin-top: 20px;
+	text-align: center;
+}
+
+#blocReponse {
+	float: left;
+	width: 800px;
+	background-color: #FFFFFF;
+	margin-bottom: 10px;
+	text-align: center;
+}
+
+.demande {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#blocReponseContent {
+	margin: 50px 80px;
+}
+input.disabled{
+    color:#8A8D88;
+    cursor: default;
+}
+/*Hack IE6*/
+* html #blocReponseContent {
+	margin-left: 40px;
+	margin-right: 40px;
+}
+
+#blocHeader {
+	margin-left: 1px;
+}
+
+/*Hack IE6*/
+* html #blocHeader {
+	margin-left: auto;
+}
+
+.miniBlocHeader {
+	float: left;
+	height: auto;
+	text-align: center;
+	color: #000000;
+	margin-top: 20px;
+}
+
+.inputBloc {
+	float: left;
+	width: 505px;
+	border-style: solid;
+	border-color: #FFFFFF;
+	border-width: 1px 3px;
+	margin-bottom: 2px;
+	height: 18px;
+	line-height: 18px;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+}
+
+/*Hack IE6*/
+* html .inputBloc {
+	width: 497px;
+}
+
+/*Hack IE7*/
+*:first-child+html .inputBloc {
+	width: 503px;
+}
+
+.labelBloc {
+	float: left;
+	width: 80px;
+	text-align: left;
+	margin-left: 5px;
+	color: #000000;
+	height: 23px;
+	line-height: 23px;
+	vertical-align: middle;
+}
+
+.inputFile {
+	position: relative;
+	text-align: right;
+	z-index: 2;
+	left: 0px;
+	font-size: 28pt;
+	height: 25px;
+	cursor: pointer;
+	width: 195px;
+	clip: rect(auto, auto, auto, 200px);
+	-moz-opacity: 0;
+	opacity: 0;
+	filter: alpha(opacity =   0);
+}
+
+/*Hack Firefox*/
+.inputFile,x:-moz-any-link {
+	left: -400px;
+}
+
+/*Hack IE7*/
+*:first-child+html .inputFile {
+	left: 0px;
+	font-size: 19.8pt;
+}
+
+/*Hack IE6*/
+* html .inputFile {
+	left: 0px;
+	font-size: 19.8pt;
+}
+
+#filesList {
+	width: 512px;
+}
+
+/*Hack IE6*/
+* html #filesList {
+	width: 505px;
+}
+
+.multifile_row {
+	float: left;
+	width: 100%;
+	line-height: 25px;
+	vertical-align: middle;
+}
+
+.multifile_delete {
+	float: right;
+	z-index: 3;
+	height: 25px;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.multifile_delete_image {
+	float: right;
+	z-index: 3;
+	border-width: 0px;
+	cursor: pointer;
+}
+
+.multifile_row_content {
+	float: left;
+}
+
+#filesList {
+	margin-top: 30px;
+}
+
+/*Hack IE7*/
+*:first-child+html #filesList {
+	margin-top: 0px;
+}
+
+/*Hack IE6*/
+* html #filesList {
+	margin-top: 0px;
+}
+
+/*Hack IE6*/
+* html #filesList {
+	width: 505px;
+}
+
+#foot {
+	float: left;
+	width: 100%;
+	text-align: center;
+	color: #000000;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+#editablezone {
+	border: 0px;
+}
+
+#foot a:link {
+	color: #000000;
+}
+
+#foot a:visited {
+	color: #000000;
+}
+
+#foot a:hover {
+	color: #000000;
+}
+
+#foot a:active {
+	color: #000000;
+}
+div.info-message {
+    margin-top: 50px;
+    text-align: center;
+}
+div.error {
+    color: #FF0000;
+}

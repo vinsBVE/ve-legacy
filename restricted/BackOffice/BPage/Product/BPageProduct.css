@@ -1,0 +1,87 @@
+#fiche_societe{
+    width:1050px;
+}
+
+.fiche_societe_width{
+    *width:1050px;
+}
+
+.inlineClass{
+    display:inline;
+}
+
+.titre{
+    font-family: Verdana;
+    color: #000000;
+    font-size: 14px;
+    font-weight:bold;
+}
+
+.titre_2{
+    font-size: 12px;
+}
+
+input[type=text], textarea{
+    border:1px solid #CCCCCC;
+    background: white;
+}
+
+.blue ,.blue *{
+    color: DodgerBlue;
+    font-size: 12px;
+}
+
+.grey{
+    color: grey;
+}
+
+.bold_red{
+    color: 	red;
+    font-weight: bold;
+}
+
+.offlineOpacity{
+    filter: alpha(opacity=30);
+    opacity: 0.3;
+}
+
+/* Boite de Dialogue : selection des gammes */
+.groupChoicePopup {
+    width: 500px;
+}
+
+.groupChoicePopup table {
+    width: 100%;
+}
+
+.groupChoicePopup tr {
+    margin: 5px 0;
+}
+
+.groupChoicePopup tr.emptySelectedArea {
+    color: red;
+    display: none;
+    text-align: center
+}
+
+.groupChoicePopup td {
+    width: 33%;
+    vertical-align: middle;
+    padding-bottom: 5px;
+}
+
+.groupChoicePopup td input {
+    display: block;
+    margin: 0 auto;
+}
+
+.groupChoicePopup td select {
+    float: right;
+    height: 10em;
+    min-width: 100%;
+}
+
+div.productActionsRight {
+    margin-top: 10px;
+    text-align: center;
+}

@@ -1,0 +1,84 @@
+#menuInterface{
+    /* 	le position absolute c'est normal: c'est pour la fiche société en droit on et stag. Dans ce cas la fiche est 
+        bloquées par une div en absolue et il faut pouvoir etre au dessus. 	*/
+    position:fixed; 				
+    Z-INDEX: 151;
+    overflow:hidden;
+
+    top:0px;
+	left:0px;
+	right:0px;
+    margin:0px;
+    padding:10px;
+
+	color:#000000;
+	font-family:Arial, Helvetica, sans-serif;
+    text-align:left;
+    background-color:#F4F2FF;
+    border:3px solid #D4D2DF;	
+}
+#title{
+    font-size:16px;
+    font-weight:bold;
+}
+.discretText{
+    font-size:9px;
+	color:#7D84B9;
+}
+
+/*
+#boutonsInterface{}
+*/
+#spanRemarque{
+	margin-right:35px;
+	color:white;
+}
+#description{
+    font-size:12px;		
+    width:55%;
+	height:80%
+}
+#infosInterface{
+    border-left:1px solid black;
+  /*  font-size:10px;		*/
+    padding-left:15px;
+    width:35%;
+}
+
+
+.spanModifiable{
+	cursor:pointer;
+	font-weight: bold;
+}
+.styleTextEditable input, .styleTextEditable textarea{
+	padding:3px;
+	background:#FEFDFF;
+	border:1px dotted #AAAAAA;
+}
+.styleTextEditable select{
+	background-color:#FEFDFF;
+	border:1px solid #AAAAAA;
+}
+.styleTextEditable option{
+	background-color:#FEFDFF;
+}
+input[type="text"].text_Fr{
+	font-family: Verdana;
+	color: #0000FF;
+}
+input[type="text"].text_En{
+	font-family: Verdana;
+	color: #FF0000;
+}
+input[type="text"].text_De{
+	font-family: Verdana;
+	color: #000000;
+}
+input[type="text"].text_Es{
+	font-family: Verdana;
+	color: #FF6100;
+}
+input[type="text"].text_It{
+	font-family: Verdana;
+	color: #008080;
+}

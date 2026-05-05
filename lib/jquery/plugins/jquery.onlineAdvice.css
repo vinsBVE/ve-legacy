@@ -1,0 +1,97 @@
+/*******************************************************************************
+ * Mise en forme des conseils en lignes.
+ ******************************************************************************/
+
+.online-advice {
+    position: relative;
+    min-height: 75px;
+    margin: 25px 0 50px 0;
+    padding: 10px;
+    border: 1px solid #DADBDF;
+    font-size: 10px;
+    background-color: white;
+}
+.online-advice.is-close {
+    padding-bottom: 0;
+}
+
+.online-advice .online-advice-arrow {
+    background: url('[IMG_URL]new-graphics/main/online-advice-arrow.gif') no-repeat white center center;
+    display: block;
+    height: 8px;
+    left: -8px;
+    position: absolute;
+    top: -1px;
+    width: 8px;
+}
+
+.online-advice .online-advice-content {
+    overflow: hidden;
+}
+
+.online-advice.is-close .online-advice-content {
+    height: 564px;
+}
+
+.online-advice .online-advice-content h2 {
+    font: 17px "Century Gothic", Verdana,sans-serif;
+    margin: 25px 0 10px 0;
+    color: [BG_COLOR];
+}
+
+.online-advice .online-advice-content h2.online-advice-title {
+    text-align: right;
+    margin: 0;
+}
+
+.online-advice .online-advice-content img.online-advice-image {
+    width: 210px;
+    height: 120px;
+    margin: 10px 0;
+}
+
+.online-advice .online-advice-content p {
+    line-height: 14px;
+    text-align: justify;
+    color : [TEXT_DARK_GRAY];
+}
+
+.online-advice .online-advice-gradrien {
+    position: absolute;
+    width: 100%;
+    height: 50px;
+    left: 0;
+    bottom: 0;
+    text-indent: -10000px;
+    background: url('[IMG_URL]new-graphics/main/online-advice-fade.png') transparent repeat-x bottom center;
+}
+.online-advice.is-open .online-advice-gradrien {
+    display: none;
+}
+
+.online-advice .online-advice-toggle-button {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: 10px;
+    bottom: -10px;
+    cursor: pointer;
+    text-indent: -10000px;
+}
+.online-advice.is-close .online-advice-toggle-button {
+    background: url('[IMG_URL]new-graphics/main/picto-plus.gif') no-repeat white center center;
+}
+.online-advice.is-open .online-advice-toggle-button {
+    background: url('[IMG_URL]new-graphics/main/picto-moins.gif') no-repeat white center center;
+}
+
+
+.online-advice.not-load {
+    position: absolute;
+    left: 885px;
+    width: 211px;
+    margin-top: 48px;
+    z-index: 10;
+}
+
+

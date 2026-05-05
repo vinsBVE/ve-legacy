@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+	<CONFIGANALYSE>
+		<EXPRESSION>
+			<REGEXP><![CDATA[/(^[a-zA-Z0-9\.]+) ([0-9\.]+) - - \[(\d+\/[a-zA-Z]+\/\d+:\d+:\d+:\d+ [\+-]?\d+)\] "GET ([\/a-zA-Z\?&\.=\d_\-%]+) (HTTP\/\d+\.\d+)" (\d+) (\d+) "([^ ]*)" "(.*)"/i]]></REGEXP>
+			<LISTTOKEN>
+				<TOKEN>
+					<INDICE>1</INDICE>
+					<NOMCHAMP>DOMAIN</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>2</INDICE>
+					<NOMCHAMP>IP</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>3</INDICE>
+					<NOMCHAMP>DATE</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>4</INDICE>
+					<NOMCHAMP>REQUEST</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>5</INDICE>
+					<NOMCHAMP>PROTOCOL</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>6</INDICE>
+					<NOMCHAMP>STATUS</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>7</INDICE>
+					<NOMCHAMP>DATASIZE</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>8</INDICE>
+					<NOMCHAMP>REFERRER</NOMCHAMP>
+				</TOKEN>
+				<TOKEN>
+					<INDICE>9</INDICE>
+					<NOMCHAMP>USERAGENT</NOMCHAMP>
+				</TOKEN>
+			</LISTTOKEN>
+		</EXPRESSION>
+		<EXPRESSION>
+		  <REGEXP><![CDATA[/(\d+)$/]]></REGEXP>
+		  <LISTTOKEN>
+		      <TOKEN>
+		          <INDICE>1</INDICE>
+		          <NOMCHAMP>RESPONSETIME</NOMCHAMP>
+		      </TOKEN>
+		  </LISTTOKEN>
+        </EXPRESSION>
+	</CONFIGANALYSE>
+
+	<CONFIGALERTES>
+	<!-- Une alerte par mail -->
+		<ALERTE>
+		        <OR>
+			   <COND>
+				   <NOMCHAMP>REQUEST</NOMCHAMP>
+		         	   <TYPECOMP> == </TYPECOMP>
+				   <VALEUR> <![CDATA[/robots.txt]]> </VALEUR>
+			   </COND>
+			   <COND>
+			           <NOMCHAMP>REQUEST</NOMCHAMP>
+				   <TYPECOMP> Regexp </TYPECOMP>
+				   <VALEUR> <![CDATA[/alimentation/i]]> </VALEUR>
+			  </COND>
+		        </OR>
+			<ACTION>Mail</ACTION>
+			<ACTIONCONF>technical@directindustry.com</ACTIONCONF>
+			<OPTIONS>
+                <SUBJECT>[LogAnalyzer] Moteurs de Recherche trouvés</SUBJECT>
+            </OPTIONS>
+		</ALERTE>
+		<!-- Une alerte par log avec un dédoublonage sur certains champs -->
+				<ALERTE>
+		        <AND>
+			   <COND>
+				   <NOMCHAMP>REQUEST</NOMCHAMP>
+		         	   <TYPECOMP> == </TYPECOMP>
+				   <VALEUR> <![CDATA[/robots.txt]]> </VALEUR>
+			   </COND>
+			   <COND>
+			           <NOMCHAMP>REQUEST</NOMCHAMP>
+				   <TYPECOMP> Regexp </TYPECOMP>
+				   <VALEUR> <![CDATA[/alimentation/i]]> </VALEUR>
+			  </COND>
+		        </AND>
+			<ACTION>Log</ACTION>
+			<ACTIONCONF>RealAlarm.log</ACTIONCONF>
+			<OPTIONS>
+                <DEDOUBLE>
+                    <NOMCHAMP>USERAGENT</NOMCHAMP>
+                </DEDOUBLE>
+            </OPTIONS>
+		</ALERTE>
+		<!-- une alerte sur table bdd -->
+		<ALERTE>
+			   <COND>
+				   <NOMCHAMP>STATUS</NOMCHAMP>
+		         	   <TYPECOMP> == </TYPECOMP>
+				   <VALEUR> 301 </VALEUR>
+			   </COND>
+			<ACTION>bdd</ACTION>
+			<ACTIONCONF>masupertable</ACTIONCONF>
+		</ALERTE>
+	</CONFIGALERTES>
+</CONFIG>
+

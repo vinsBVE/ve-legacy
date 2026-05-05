@@ -1,0 +1,104 @@
+div.resultset-wrapper {
+    width : 100%;
+}
+
+div.resultset-header-wrapper {
+    margin: 0;
+    padding-top: 0px;
+    padding-bottom: 8px;
+}
+
+h1.resultset-sub-title {
+    font-size : [TEXT_LARGE_SIZE];
+    font-weight : bold;
+    color : [LINK_TITLE_COLOR];
+    margin-right : 2px;
+    display: inline;
+}
+
+span.resultset-label {
+    font-size : [TEXT_SMALL_SIZE];
+    font-weight : bold;
+    border-left : 1px solid;
+    padding-left : 5px;
+}
+
+.no-result-message {
+    margin: 0 0 20px 0;
+    font-size : 14px;
+    color: #CF0E0E; // Couleur rouge ferrari.
+}
+
+div.title{
+    width: 247px;
+    border-bottom: 1px solid [SITE_DARK_GRAY];
+}
+
+img#image-kw{
+    float:left;
+}
+
+.resultset-no-results span,
+.resultset-no-results-noborder span {
+    font-weight: bold;
+}
+
+.resultset-no-results a,
+.resultset-no-results-noborder a.no-result-search {
+    font-size: 12px;
+}
+
+.pagination-wrapper {
+    text-align: center;
+    font: 16px "Century Gothic",Verdana,sans-serif;
+    height: 80px;
+    margin: 20px 0 0 0;
+    padding: 20px 0px 12px;
+    overflow: hidden;
+    clear: both;
+}
+
+.pagination-wrapper a, .pagination-wrapper .current {
+    display: inline-block;
+    height: 25px;
+    margin: 0 3px;
+    padding: 8px 16px;
+    font-family: Arial, sans-serif;
+    font-size: 1.5em;
+    line-height: 1em;
+    color: #747474;
+    border: 1px solid #a9a9a9;
+}
+
+.pagination-wrapper a {
+    text-align: center;
+}
+
+.pagination-wrapper a.current:hover {
+    background: none repeat scroll 0 0 transparent;
+}
+
+.pagination-wrapper .previous {
+    font-size: 22px;
+    height: 20px;
+    line-height: 20px;
+    margin: 36px 5px 3px;
+    padding: 4px 0 5px 3px;
+    text-align: right;
+}
+
+.pagination-wrapper .previous span {
+    margin-right: 5px;
+    padding: 0 1px;
+}
+
+.pagination-wrapper .next span {
+    margin-left: 5px;
+    float: right;
+    line-height: 1.2em;
+}
+
+.pagination-wrapper a:hover, .pagination-wrapper .current {
+    color: #f6f6f6;
+    background-color: #a9a9a9;
+}

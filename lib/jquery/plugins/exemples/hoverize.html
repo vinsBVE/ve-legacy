@@ -1,0 +1,133 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">	
+<html>
+<head>
+    <title>Page d'exemple d'utilisation de hoverize</title>
+    <style>
+		body{font-family:Arial, Helvetica, sans-serif; background-color:#D7D8CB;}
+		h1{font-size:16px; margin-top:25px;}
+		h2{font-size:14px; color:darkgrey;}
+        table{background-color:grey;}
+        table td{width:50px; height:25px; padding:2px; color:grey}
+		table tr{background-color:lightgrey; }
+		div{width:40%}		
+		
+		
+        .rollovered{color: blue !important; text-decoration:underline !important; cursor:pointer !important;}
+        .divrollovered{border:2px solid black !important; background-color:#7A91A9 !important; color:black !important; font-weight:bold; cursor:pointer !important;}
+        .trRollovered{font-weight:bold !important; background-color:#86A888 !important; color:green !important; cursor:pointer !important;}
+        .classeSupplementaire{color:red !important;}
+        
+    
+    	.gris{	color:grey; }
+        .aptitdiv{ width:150px; border:2px solid grey; margin-right:20px; padding:15px; color:grey;}
+        .fond{ background-color:#AAAAAA;}
+        
+        .extraitCode{background-color:#FAFAFA; border:1px solid grey; margin:10px; color:darkgrey;}
+        .resultatCode{background-color:#FAFAFA; border:2px solid black; padding:30px; margin-bottom:130px;}
+    </style>
+</head>
+
+<body>
+
+	<script type="text/javascript" src="/lib/jquery/jquery.js"></script>
+    <script type="text/javascript" src="/lib/jquery/plugins/jquery.hoverize.js"></script>
+    
+    
+    <h1>Simple use: on a text<br /><span class="gris">Utilisation simple: sur un texte</span></h1> 
+    <h2>STYLE</h2>
+    <div class="extraitCode">rollovered{color: blue !important; text-decoration:underline !important; cursor:pointer !important;}</div>
+    <h2>HTML</h2>
+    <div class="extraitCode">&lt;div id=&quot;monTexte&quot;&gt;mon texte hoverisé&lt;/div&gt;</div>
+    <h2>JS</h2>
+    <div class="extraitCode">$('#monTexte').hoverize();</div>
+    <h2>RESULTAT</h2>
+    <div  class="resultatCode">
+        <span id="monTexte">mon texte hoverisé</span>
+    </div>
+    
+    
+    <h1>On a div, specifying wich class is used<br /><span class="gris">Sur une div, en précisant la classe utilisée</span></h1> 
+    <h2>STYLE</h2>
+    <div class="extraitCode">
+    	.divrollovered{border:2px solid black !important; background-color:#7A91A9 !important; color:black !important; font-weight:bold; cursor:pointer !important;}
+    </div>
+    <h2>HTML</h2>
+    <div class="extraitCode">  
+        &lt;div id=&quot;maDiv&quot;&gt;div avec hoverize&lt;/div&gt;
+    </div>
+    <h2>JS</h2>
+    <div class="extraitCode">$('#maDiv').hoverize({defaultOverCssClass:'divrollovered'});</div>
+    <h2>RESULTAT</h2>
+    <div class="resultatCode">
+        <div id="maDiv" class="aptitdiv fond">div avec hoverize</div>
+    </div>
+
+
+    <h1>On a table, specifying wich class is used<br /><span class="gris">Sur un tableau, en précisant la classe utilisée</span></h1> 
+    <h2>STYLE</h2>
+    <div class="extraitCode">.trRollovered{font-weight:bold !important; background-color:#86A888 !important; color:green !important; cursor:pointer !important;}</div>
+    <h2>HTML </h2>
+    <div class="extraitCode">  
+        &lt;table class=&quot;survol&quot;&gt;<br />
+        &lt;tr&gt;&lt;td&gt;case1&lt;/td&gt;&lt;td&gt;case2&lt;/td&gt;&lt;td&gt;case3&lt;/td&gt;&lt;/tr&gt;<br />
+        &lt;tr&gt;&lt;td&gt;case1&lt;/td&gt;&lt;td&gt;case2&lt;/td&gt;&lt;td&gt;case3&lt;/td&gt;&lt;/tr&gt;<br />
+        &lt;tr&gt;&lt;td&gt;case1&lt;/td&gt;&lt;td&gt;case2&lt;/td&gt;&lt;td&gt;case3&lt;/td&gt;&lt;/tr&gt;<br />
+        &lt;tr&gt;&lt;td&gt;case1&lt;/td&gt;&lt;td&gt;case2&lt;/td&gt;&lt;td&gt;case3&lt;/td&gt;&lt;/tr&gt;<br />
+        &lt;/table&gt;<br />
+    </div>
+    <h2>JS</h2>
+    <div class="extraitCode">$('.survol tr').hoverize({defaultOverCssClass:'trRollovered'});</div>
+    <h2>RESULTAT</h2>
+    <div class="resultatCode" style="height:100px">    
+        <table class="survol">
+        <tr><td>case1</td><td>case2</td><td>case3</td></tr>
+        <tr><td>case1</td><td>case2</td><td>case3</td></tr>
+        <tr><td>case1</td><td>case2</td><td>case3</td></tr>
+        <tr><td>case1</td><td>case2</td><td>case3</td></tr>
+        </table>
+    </div>
+    
+    
+    <h1>On a table, specifying the class used, but overloading the color, and indicating that only the last cell of each line must be affected<br/>
+    	<span class="gris">Sur un tableau, en précisant la classe utilisée, mais en surchargeant la couleur et en indiquant que seul la derniere cellule de chaque ligne doit être affectée</span></h1> 
+    <h2>STYLE</h2>
+    <div class="extraitCode">  
+        .trRollovered{font-weight:bold !important; background-color:#86A888 !important; color:green !important; cursor:pointer !important;}
+        .classeSupplementaire{color:red !important;}
+    </div>
+    <h2>HTML </h2>
+    <div class="extraitCode">  
+        &lt;table  id="monTableau"&gt;<br />
+        &lt;tr&gt;&lt;td&gt;case1&lt;/td&gt;&lt;td&gt;case2&lt;/td&gt;&lt;td&gt;case3&lt;/td&gt;&lt;/tr&gt;<br />
+        &lt;tr&gt;&lt;td&gt;case1&lt;/td&gt;&lt;td&gt;case2&lt;/td&gt;&lt;td&gt;case3&lt;/td&gt;&lt;/tr&gt;<br />
+        &lt;/table&gt;<br />
+    </div>
+    <h2>JS</h2>
+    <div class="extraitCode">  
+         $('#monTableau tr').hoverize({defaultOverCssClass:'trRollovered', additionnalOverCssClass:new Array('classeSupplementaire'), targetedElementSelector:'td:last'});				    </div>
+    <div class="resultatCode">
+        <table id="monTableau">
+        <tr>
+        <td>case1</td>
+        <td>case2</td>
+        <td>case3</td>
+        </tr>
+        <tr>
+        <td>case1</td>
+        <td>case2</td>
+        <td>case3</td>
+        </tr>
+        </table>
+    </div>
+
+	<script>
+        $(
+            function (){
+                $('#monTexte').hoverize();
+                $('#maDiv').hoverize({defaultOverCssClass:'divrollovered'});
+                $('.survol tr').hoverize({defaultOverCssClass:'trRollovered'});
+                $('#monTableau tr').hoverize({defaultOverCssClass:'trRollovered', additionnalOverCssClass:new Array('classeSupplementaire'), targetedElementSelector:'td:last'});				
+            }
+        )
+    </script>
+</body>

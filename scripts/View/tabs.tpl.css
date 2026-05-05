@@ -1,0 +1,13 @@
+ul.tabs {
+	overflow: hidden;
+	list-style: none;
+}
+
+ul.tabs li {
+	float: left;
+}
+
+ul.tabs li a {
+	display: block;
+	text-align: center;
+}

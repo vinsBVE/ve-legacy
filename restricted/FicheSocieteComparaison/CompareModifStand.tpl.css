@@ -1,0 +1,174 @@
+#ladivhelp {
+    border:2px dotted #000000;
+    background-color:#FFFFFF;
+    text-align:left;
+    margin:auto;
+    width:700px;
+    visibility:hidden;
+    position:absolute;
+    padding-left:5px;
+    padding-right:5px;
+}
+
+.scenario-id {
+    width: 100%;
+    margin: 5px auto;
+}
+
+.scenario-id span {
+    font-weight: bold;
+}
+
+.scenario-warning {
+    font-size: 10px;
+    margin: 10px auto;
+    color: red;
+    border-color: red;
+    width: 250px;
+}
+
+.scenario-warning legend {
+    font-weight: bold;
+}
+
+.scenario-comment {
+    font-size: 10px;
+    margin: 10px auto;
+    background-color: #EEE;
+}
+
+.scenario-comment .scenario-comment-content {
+    overflow: auto;
+    max-height: 50px;
+}
+
+.scenario-comment legend {
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+}
+
+/* Bloc Scenario complet */
+.product-detail-title {
+    margin: 30px 0 0;
+    padding: 10px 15px;
+    font: 16px 'Century Gothic',Verdana,sans-serif;
+    background-color: #F8F8F8;
+    color: #555659;
+    text-align: center;
+    width: 45%;
+}
+
+.product-detail {
+    padding: 5px;
+    background-color: #FFF;
+    overflow: hidden;
+    font-family: 'Century Gothic',Verdana,sans-serif;
+}
+
+.product-detail ul {
+    overflow: hidden;
+    margin: 5px 0;
+}
+
+.product-detail li {
+    list-style-position: outside;
+    list-style-type: square;
+    float: left;
+    width: 46%;
+    margin: 5px 2%;
+}
+
+.product-detail .feature-title,
+.product-detail .specification-title {
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.product-detail .feature-value {
+    text-align: left;
+    margin: 0;
+}
+
+.product-detail .specification-value {
+    margin: 0 0 2px;
+}
+
+.delete-product-container{
+    text-align: right;
+    cursor: pointer;
+}
+
+.delete-product-link span {
+    display: inline-block;
+    background-position: -120px -33px;
+    width:24px;
+    height:24px;
+    border: none;
+    background-image: url(http://img.directindustry.fr/images_di/backofficeIcons.png);
+    vertical-align: middle;
+}
+
+.product-detail ins{
+    background-color: #08db2b;
+}
+
+.product-detail del{
+    background-color: gray;
+}
+
+.permanent{
+    cursor: pointer;
+    display: table-cell;
+    font-weight: normal;
+    background: rgb(217, 217, 217);
+}
+
+#header{
+    height: 100px;
+    text-align: left;
+}
+
+.BIcon {
+    background: url(http://img.directindustry.fr/images_di/backofficeIcons.png);
+    vertical-align: middle;
+    cursor: pointer;
+    border: 0;
+}
+
+.expand-reduce-all {
+    position: fixed;
+    left: 0;
+    bottom: 45%;
+    text-align: left;
+}
+.expand-reduce-all div {
+
+}
+
+.expand-reduce-all button{
+    border: none;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-bottom: 3px;
+    width: 60px;
+    cursor: pointer;
+}
+
+.expand-reduce-all i{
+    font-size: 30px;
+}
+
+.expand-reduce-all .expand-all button {
+    background-color: #C0C0C0;
+}
+
+.expand-reduce-all .reduce-all  button {
+    background-color: #C0C0C0;
+}

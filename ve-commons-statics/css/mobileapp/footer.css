@@ -1,0 +1,9 @@
+/**
+ * Style spécifique pour adapter l'affichage pour l'application mobile''.
+ *
+ * @author Ghilès Ihaddadène <ghiles.ihaddadene@virtual-expo.com>
+ */
+
+body.mobile-app #footer {
+    display:none;
+}

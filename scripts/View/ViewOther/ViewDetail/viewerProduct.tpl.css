@@ -1,0 +1,191 @@
+#viewer {
+    margin: 0;
+    background-color: #000;
+    position: relative;
+    overflow:hidden;
+    box-shadow: 0 0 5px #000;
+    text-align: left;
+}
+.viewer-content {
+    position: relative;
+}
+#viewer-content-preload {
+    display: none;
+}
+.overlay {
+    background-color: #000000;
+    cursor: pointer;
+    display: block;
+    opacity : 0.85;
+    -moz-opacity : 0.85;
+    -ms-filter: "alpha(opacity=85)"; /* IE 8 */
+    filter : alpha(opacity=85); /* IE < 8 */
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    z-index: 100000;
+}
+.viewer-video-container {
+    position: absolute;
+    z-index: 100001;
+}
+#viewer-box {
+    z-index:100001;
+    position: absolute;
+}
+.viewer-content-zoom {
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left:0;
+    background-color: #FFF;
+    opacity : 0;
+    -moz-opacity : 0;
+    z-index:100002;
+    -ms-filter: "alpha(opacity=0)"; /* IE 8 */
+    filter : alpha(opacity=0); /* IE < 8 */
+}
+.zoom {
+    cursor: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/zoom.cur"), auto;
+}
+.hand {
+    cursor: move;
+}
+
+.active{
+    border: 1px solid #4E4443;
+    cursor: auto;
+}
+
+a.viewer-content-prev, a.viewer-content-next {
+    width: 150px;
+    height: 300px;
+    display: block;
+    position: absolute;
+    top: 70px;
+    margin: 0 0 0;
+    z-index: 100020;
+}
+a.viewer-content-prev {
+    background: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/view-previous.png") no-repeat 5px center;
+    left: 0;
+}
+a.viewer-content-next {
+    background: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/view-next.png") no-repeat 114px center;
+    right: 0;
+}
+a.viewer-content-close {
+    width: 15px;
+    height: 15px;
+    display: block;
+    background: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/view-sprite.png") no-repeat -153px center;
+    position: absolute;
+    top: 6px;
+    right: 5px;
+    z-index: 100030;
+}
+a:focus {
+	outline: none;
+}
+
+.viewer-header {
+    background: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/transparent.png") repeat scroll 0 0 transparent;
+    font: 13px "Century Gothic",Verdana,sans-serif;
+	text-align: center;
+    left: 0;
+    padding: 7px 1%;
+    position: absolute;
+    top: 0;
+    width: 98.3%; /* le ".3%" est pour un fonctionnement correct sous windows (IE + Chrome + Safari) qui calcule mal les 98% + les 1% de padding droite + gauche.*/
+    z-index: 100020;
+}
+.viewer-infos-title {
+    color: #FFF;
+    font-weight: bold;
+}
+.viewer-infos-descritpion {
+    color: #FFFFFF;
+    display: block;
+	padding: 0 0 0 2px;
+    text-align: left;
+    width: 96%;
+}
+.viewer-footer {
+    width: 100%;
+    height: 30px;
+    background: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/transparent.png") repeat scroll 0 0 transparent;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 100020;
+}
+
+.viewer-carousel {
+    width: 342px;
+    margin: 0;
+    padding: 0 15px;
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+}
+.viewer-carousel ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: block;
+}
+.viewer-carousel li {
+    padding: 0;
+    margin: 0 3px;
+    display: block;
+    float: left;
+    cursor: pointer;
+    border: 1px solid C0C1C4;
+}
+.viewer-carousel li img {
+    width: 60px;
+    height: 60px;
+	margin: 1px;
+}
+.viewer-carousel li .active{
+    border: 1px solid [BGCLAIR_FICHESOC];
+	margin: 0;
+}
+.prev, .next {
+    width: 15px;
+    height: 60px;
+    background-image: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/view-sprite.png");
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+}
+.prev {
+    background-position: -3px center;
+    left: 0;
+}
+.next {
+    background-position: -75px center;
+    right: 0;
+}
+.disabled {
+    background-position: 0 100px;
+}
+
+.viewer-video {
+    position: absolute;
+    right: 392px;
+    bottom: 6px;
+    cursor: pointer;
+}
+.viewer-logo {
+    background: url("[IMG_URL_DOMAIN]lib/jquery/themes/viewer/logo-bkg.gif") no-repeat top right;
+    border-left: #C0C1C4 solid 1px;
+    border-bottom: #C0C1C4 solid 1px;
+    padding: 20px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}

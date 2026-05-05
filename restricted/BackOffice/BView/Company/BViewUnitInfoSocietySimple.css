@@ -1,0 +1,13 @@
+ul.ui-autocomplete{
+    padding: 5px;
+}
+
+ul.ui-autocomplete li{
+    list-style: none;
+    text-align: left;
+    cursor: pointer;
+}
+
+ul.ui-autocomplete li a{
+    display: block;
+}

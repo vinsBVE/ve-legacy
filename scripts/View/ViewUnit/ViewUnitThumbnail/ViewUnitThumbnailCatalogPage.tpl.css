@@ -1,0 +1,45 @@
+.catalog-thumbnail {
+	float: left;
+	color: [TEXT_DARK_GRAY];
+	border:2px solid transparent;
+}
+
+.catalog-thumbnail a {
+	color: [TEXT_BODY_COLOR];
+}
+
+.searchedWordInResume{
+	color:[FG_COLOR];
+	font-weight:bold;
+}
+
+.thumbnail {
+	padding: 2px;
+}
+
+/* TipTip */
+#tiptip_holder.tip_top #tiptip_arrow_inner {
+	border-top-color: transparent;
+}
+
+#tiptip_holder.tip_bottom #tiptip_arrow_inner {
+	border-bottom-color: transparent;
+}
+
+#tiptip_holder.tip_right #tiptip_arrow_inner {
+	border-right-color: transparent;
+}
+
+#tiptip_holder.tip_left #tiptip_arrow_inner {
+	border-left-color: transparent;
+}
+
+/* Webkit Hacks  */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+	#tiptip_holder.tip_bottom #tiptip_arrow_inner {
+		border-bottom-color: transparent;
+	}
+	#tiptip_holder.tip_top #tiptip_arrow_inner {
+		border-top-color: transparent;
+	}
+}

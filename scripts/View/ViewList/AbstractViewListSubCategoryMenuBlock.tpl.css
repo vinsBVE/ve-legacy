@@ -1,0 +1,51 @@
+
+.sub-category-menu {
+	margin-bottom: 40px;
+	border-bottom: 1px solid [SITE_DARK_GRAY];
+	width: 259px;
+}
+
+.sub-category-menu td.menu-title {
+	padding: 0px 15px;
+	line-height: 23px;
+	background: url("[IMG_URL]layout/breakdown-title.png") no-repeat scroll 0 0 transparent;
+	width: 259px;
+}
+
+.sub-category-menu td.menu-title span {
+	font-weight: bold;
+}
+
+.sub-category-menu td.sub-category-title {
+	width: 260px;
+	padding: 6px;
+	border-top: 1px solid [SITE_DARK_GRAY];
+}
+
+.sub-category-menu td.sub-category-title a {
+	color: [TEXT_DARK_GRAY];
+}
+
+.sub-category-menu td.sub-category-title a:hover {
+	color: [LINK_HOVER];
+}
+
+.sub-category-menu td.sub-category-total-item {
+	width: 20px;
+	padding: 6px;
+	text-align: right;
+	border-top: 1px solid [SITE_DARK_GRAY];
+}
+
+.sub-category-menu td.sub-category-total-item span {
+	color: [FG_COLOR];
+	font-weight: bold;
+}
+
+.sub-category-menu .current {
+	background-color: [FG_COLOR];
+}
+
+.sub-category-menu .current td.sub-category-title a, .sub-category-menu .current td.sub-category-total-item span{
+	color: #FFFFFF;
+}
